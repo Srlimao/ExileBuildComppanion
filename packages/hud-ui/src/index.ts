@@ -44,6 +44,19 @@ export {
 } from "./features/theme/theme_persistence_storage.js";
 export { ThemeAppearanceControls } from "./features/theme/theme_appearance_controls.js";
 export { ThemeSelectorPopover } from "./features/theme/theme_selector_popover.js";
+export { StepDetailLevelControl } from "./features/step_detail/step_detail_level_control.js";
+export { STEP_DETAIL_MESSAGES, type StepDetailMessages } from "./features/step_detail/step_detail_messages.js";
+export { HudStepDetailProvider, useHudStepDetail } from "./features/step_detail/step_detail_provider.js";
+export {
+  CAMPAIGN_STEP_DETAIL_LEVELS,
+  DEFAULT_STEP_DETAIL_LEVEL,
+  HUD_STEP_DETAIL_STORAGE_KEY,
+  loadSavedStepDetailLevel,
+  parseSavedStepDetailLevel,
+  saveStepDetailLevel,
+  subscribeStepDetailLevelChanges,
+  type CampaignStepDetailLevel,
+} from "./features/step_detail/step_detail_storage_and_types.js";
 export {
   computeContrastRatio,
   computeRelativeLuminance,

@@ -1,6 +1,7 @@
 import { Languages, Palette } from "lucide-react";
 import { useHudI18n } from "../i18n/hud_i18n_provider.js";
 import type { HudLocale } from "../i18n/locale_storage_and_types.js";
+import { StepDetailLevelControl } from "../step_detail/step_detail_level_control.js";
 import { useHudTheme } from "./hud_theme_provider.js";
 import { HUD_ACCENT_SWATCHES, type HudAppearanceMode } from "./theme_tokens_and_palettes.js";
 
@@ -134,6 +135,10 @@ export function ThemeAppearanceControls() {
           />
         </span>
       </label>
+
+      <div className="pt-2 border-t border-hud-hairline">
+        <StepDetailLevelControl />
+      </div>
     </div>
   );
 }

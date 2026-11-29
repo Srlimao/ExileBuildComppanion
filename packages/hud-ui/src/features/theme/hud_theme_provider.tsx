@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { HudI18nProvider } from "../i18n/hud_i18n_provider.js";
+import { HudStepDetailProvider } from "../step_detail/step_detail_provider.js";
 import {
   applyHudThemeToDocument,
   loadSavedHudTheme,
@@ -85,7 +86,9 @@ export function HudThemeProvider({ children }: { children: ReactNode }) {
 
   return (
     <HudI18nProvider>
-      <HudThemeContext.Provider value={value}>{children}</HudThemeContext.Provider>
+      <HudStepDetailProvider>
+        <HudThemeContext.Provider value={value}>{children}</HudThemeContext.Provider>
+      </HudStepDetailProvider>
     </HudI18nProvider>
   );
 }

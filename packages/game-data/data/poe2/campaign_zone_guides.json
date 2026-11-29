@@ -1,0 +1,3913 @@
+{
+  "G1_1": {
+    "areaId": "G1_1",
+    "areaName": "The Riverbank",
+    "act": 1,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 1,
+        "title": "Kill the bloated Miller",
+        "note": "Ignore all other Monsters in this Zone, The Miller is a guranteed Level Up",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G1_11": {
+    "areaId": "G1_11",
+    "areaName": "Hunting Grounds",
+    "act": 1,
+    "layoutClues": [
+      "Hunting Grounds contains 3 Points of Interest and 2 Exits. We care for 2 of the 3 PoI. The 3rd PoI is a Ritual in the Middle of the Zone granting us no reward. So we only have to cover the Edges of the Zone to find everything we care about.",
+      "The Zone contains a Dirt Path connecting a fake Exit and the Ogham Farmlands Exit."
+    ],
+    "decisionSteps": [
+      "Follow the Edge of the Checkpoint until you find 3 Objectives [1-2 Edges of the Map still undiscovered? -> Checkpoint back to Entrance and follow the other Edge to find last Objective]",
+      "Follow the Edge of the Checkpoint until you find 3 Objectives [almost back at Entrance -> Faster to just continue the Edge, than to Checkpoint back to Entrance]"
+    ],
+    "pointsOfInterest": [
+      "Dryadic Ritual - Rare Dryad that drops LvL 1 Support Gem",
+      "Crowbell - Rewards 2 Passive & 2 Weapon Set Points",
+      "Ritual - Rewards nothing (not highlighted on the Layout Examples above)"
+    ],
+    "notes": [
+      "assumed Bug: The Overworld Position of Hunting Grounds to Freythorn and Ogham Farmlands does not align with the Zone Exits."
+    ],
+    "tasks": [
+      {
+        "order": 29,
+        "title": "Kill the Rare Monster from the Dryadic Ritual",
+        "note": "Drops LvL 1 Uncut Support Gem",
+        "optional": true
+      },
+      {
+        "order": 30,
+        "title": "Kill Crowbell",
+        "note": "+2 Weapon Set & Passive Points",
+        "optional": false
+      },
+      {
+        "order": 31,
+        "title": "Enter Freythorn",
+        "optional": false
+      },
+      {
+        "order": 33,
+        "title": "Enter Ogham Farmlands",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb",
+      "priority": "Recommended, Force if you see"
+    },
+    "simpleRead": "Walk along the Edge of the Zone in the opposite Direction of the Checkpoint."
+  },
+  "G1_12": {
+    "areaId": "G1_12",
+    "areaName": "Freythorn",
+    "act": 1,
+    "layoutClues": [
+      "Freythorn is a unsolved Zone, there is a 1/12 Chance to get a very good Layout with all Rituals close to the Entrance. Otherwise it is gona be finding 3 Needles in a Haystack.",
+      "2 minor Things that slightly help with the search.",
+      "1. The small Rituals are always on a square or rectangular Tile. Never on a Pathway or Circle Tile. 2. If you find the big Ritual before the small Rituals. Black smoke swirls split of the big Ritual in the rough direction of the small ones."
+    ],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "3 small Rituals",
+      "1 big Boss Ritual"
+    ],
+    "notes": [
+      "No proper Read: There is no true Read for this Zone, best we can do is a small Circle around the Waypoint and then a big Circle. Hoping we find all 4 Ritual Sites."
+    ],
+    "tasks": [
+      {
+        "order": 32,
+        "title": "Activate Waypoint and WP to Hunting Grounds",
+        "note": "Using the WP is faster than walking back",
+        "optional": false
+      },
+      {
+        "order": 37,
+        "title": "Find and activate the 4 Rituals, then Kill the King in the Mist",
+        "note": "+30 Spirit and LvL 4 Uncut Spirit Gem",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 1 Support Gem",
+      "priority": "Recommended"
+    }
+  },
+  "G1_13_1": {
+    "areaId": "G1_13_1",
+    "areaName": "Ogham Farmlands",
+    "act": 1,
+    "layoutClues": [
+      "The Zone orientation aligns with the Position of Ogham Farmlands to Ogham Village.",
+      "Ogham Farmlands has 2 Variants, direct Path or Fork. All Layouts can be categorized into these 2 Variants. There is a dirt road leading from Hunting Ground Entrance very close to the the Exit. From there go through the Fields until you find a new dirt Path to follow to the Exit to Ogham Village.",
+      "The Main Road also called Direct Path, will early on be blocked by a pile of Wagons, called Wagon Tile. To circle around it find the next opening into the fields and take the first opportunity walking back onto the mainroad.",
+      "At Una's Hut the Path Forks, one direction leading to a Dead End the other towards the Exit.",
+      "The Exit Tile is also always the same: A Dirt Path connecting 2 blocked Exits surrounded by Corn Fields. With a Crossroad in the middle. Leading to the Entrance to Ogham Village."
+    ],
+    "decisionSteps": [
+      "Follow Direct Path [Wagon Tile before reaching Una's Hut -> Circle around Wagon Tile to reach Una's Hut -> Check the Fork first]",
+      "Follow Direct Path [Una's Hut before Wagon Tile -> Find and circle Wagon Tile -> Follow the Road till it ends]"
+    ],
+    "pointsOfInterest": [
+      "Wagon Tile - Blocks Path, always near Una's Hut",
+      "Una's Hut - Una's Lute Quest Item to get +2 Weapon Set & Skill Points",
+      "Crop Circle - Rare Dog drops LvL 4 Skill Gem"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 34,
+        "title": "Find and get Una's Lute",
+        "optional": false
+      },
+      {
+        "order": 35,
+        "title": "Enter Ogham Village",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 4 Skill Gem"
+    },
+    "simpleRead": "The Exit aligns with Ogham Village Position to Ogham Farmlands and is at the opposite Edge of the Entrance in the Zone. Follow the Dirt Path, if you reach a Dead End. Return to Una's Hut, there is a split of the Path, follow that."
+  },
+  "G1_13_2": {
+    "areaId": "G1_13_2",
+    "areaName": "Ogham Village",
+    "act": 1,
+    "layoutClues": [
+      "Ogham Village is either going from Top Left(entrance) to Top Right(Exit) or Top Right(entrance) to Top Left(Exit). The Direction is based on the Overworld Position of Ogham Village to it's connected Zones.",
+      "Ogham Village also contains Renley Smith. The Smith is either along the top Edge or the Bottom Edge. If it is not at the Top Edge the position can be roughly determined based on if a Piece of Castle Wall was visible along the top Edge."
+    ],
+    "decisionSteps": [
+      "Follow the Top Edge [Tools along the Top Edge -> Continue along the Top Edge to Boss Arena]",
+      "Follow the Top Edge [No Tools, but Castle Wall visible -> Checkpoint back to Entrance and follow the Bottom Edge]",
+      "Follow the Top Edge [No Tools and no Castle Wall -> Walk Down from the Boss Arena Checkpoint and follow the Bottom Edge back to the Entrance]"
+    ],
+    "pointsOfInterest": [
+      "Smithing Tools & Blank Glyp - Unlocks Salvaging Bench"
+    ],
+    "notes": [
+      "Cyclon's Note: If you have a Filter with special Voicelines for Quest Items, or at least a loud Sound for the Quest Items. It is a lot easier to find Renley's Tools. (only works on Leagues where you haven't unlocked the Salvaging Bench yet)"
+    ],
+    "tasks": [
+      {
+        "order": 36,
+        "title": "Activate Waypoint and WP to Freythorn",
+        "optional": false
+      },
+      {
+        "order": 39,
+        "title": "Find Renley's Tools and Blank Rune",
+        "optional": false
+      },
+      {
+        "order": 40,
+        "title": "Kill the Executioner and free + talk to Leitis",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Artificer's Orb",
+      "priority": "Recommended, Force if you see"
+    },
+    "simpleRead": "Follow the top Edge into the direction of Manor Ramparts of Ogham Village. If you do not find the Smithing Tools, follow the bottom Edge to find it."
+  },
+  "G1_14": {
+    "areaId": "G1_14",
+    "areaName": "The Manor Ramparts",
+    "act": 1,
+    "layoutClues": [
+      "Manor Ramparts is a overall simple Zone with little variation. It consists of Outer Walls tiles, Building Tiles and Walkway Tiles.",
+      "Building Tiles contain a bigger Building and a forked Path that will connect again. Walkway Tiles are open Walkways decorated by small Hedges.",
+      "In a League Start Scenario we don't know if the Direction of the Waypoint or opposite to the Waypoint is a Dead End, but it is easy to figure out early. Simply walk in the direction opposite the Waypoint and if you see a Corner, it is the Dead End."
+    ],
+    "decisionSteps": [
+      "Follow Inner Edge behind the Checkpoint opposite the Waypoint [No Dead End -> Walk along the Inner Edge]",
+      "Follow Inner Edge behind the Checkpoint opposite the Waypoint [Dead End -> Turn around and take the direction of the Waypoint -> Walk along the Inner Edge]"
+    ],
+    "pointsOfInterest": [
+      "Gallows - Clicking the Rope drops LvL 1 Support Gem"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 42,
+        "title": "Activate the Gallows",
+        "note": "Drops LvL 1 Uncut Support Gem",
+        "optional": true
+      },
+      {
+        "order": 43,
+        "title": "Enter Ogham Manor",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 5 Skill Gem",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Follow the Inner Edge(behind Checkpoint) to find Manor Entrance directly. The Outer Edge will lead to the Gallows first. Go into the direction opposite to the Waypoint. If it's a Dead End turn around and go in direction of Waypoint."
+  },
+  "G1_15": {
+    "areaId": "G1_15",
+    "areaName": "Ogham Manor",
+    "act": 1,
+    "layoutClues": [
+      "Ogham Manor consist of 3 Layers connected by Staircases. The first andn second Layer Containa Bridge tile which connects the first and second Section of the Layers. While the Gamefiles contain a Top Left to Bottom Right facing Bridge Tile. All known Layout variants currently spawn with the Bottom Left top Top Right Bridge Tile. So we assume that each Layout has to contain that Tile. Which helps orientating the Layout.",
+      "The first Layer always contains the Chapel with the Candlemass Boss Fight. The Chapel can be identified by the Pillars in front of the Checkpoint on the Minimap. The Chapel is usualy behind the Bridge Tile, but can rarely appear before the Bridge Tile.",
+      "The Second Layer Direction is always opposite to the First Layer Direction. If first Layer was Left to Right, the second Layer will be Right to Left.",
+      "The Third Layer is always Top and Right to find the Boss Arena. To start orienting it always has a Pillar right next to Checkpoint, move opposite that Pillar. Then move Upwards if you can, otherwise move Right.",
+      "The Staircase from Layer 1 to Layer 2 is usualy in a big open Room with a Curved Wall next to 2 Stairs. The Staircase from the 2nd Layer to 3rd Layer is in a small Room that looks like a crippled Person (2 Pillars are the Eyes and can be flipped)"
+    ],
+    "decisionSteps": [
+      "Figure out if Zone is extending Left or Right -> Follow the Direction of the Zone along the Right Edge of the Waypoint [Chapel before Bridge Tile -> Fight Candlemass then continue along the Edge -> Follow the Top / Outer Edge to find Stairs to 2nd Layer]",
+      "Figure out if Zone is extending Left or Right -> Follow the Direction of the Zone along the Right Edge of the Waypoint [Bridge Tile before Chapel -> to find Fallen Altar check the Top Corner of the Bridge Tile]",
+      "Layer 2 -> Move in the opposite Direction of the First Layer [Can move in that Direction -> Continue -> Reached the Opposite Wall -> Follow the Zone in the direction it extends along the Edge]",
+      "Layer 2 -> Move in the opposite Direction of the First Layer [Can't move in that Direction -> Move Up or Down till you can move in that Direction again -> Reached the Opposite Wall -> Follow the Zone in the direction it extends along the Edge]",
+      "Layer 3 -> Follow the Zone opposite to the Pillar -> Move Upwards if you can, otherwise move Right"
+    ],
+    "pointsOfInterest": [
+      "Geonor - Unlocks access to Act 2 in Town & awakes the Hooded one if not done before",
+      "Fallen Altar - Kill Candlemass for +20 Maximum Life"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 44,
+        "title": "Kill Count Geonor",
+        "note": "During Death Dialog use the Elevator and go back to Checkpoint",
+        "optional": false
+      },
+      {
+        "order": 45,
+        "title": "Kill Candlemass, the living Rite",
+        "note": "+20 Max Life, It is faster to kill Candlemass 2nd, during Geonor death Dialog, BUT IF YOU DIE during Fight Geonor Loot disappears.",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Orb of Alchemy",
+      "priority": "Recommended, Force"
+    },
+    "simpleRead": "First and Second Layer contain a 'Bridge' connection 2 Maze Sections. Move towards the opposite Horizontal Edge then check Up and Down to find the Stair to the lower Level. On Third Floor always go Up and Right to find the Boss Arena."
+  },
+  "G1_2": {
+    "areaId": "G1_2",
+    "areaName": "Clearfell",
+    "act": 1,
+    "layoutClues": [
+      "Grelwood Exit aligns with the position of Grelwood to Clearfell in the Overworld",
+      "If you have Landscape Transparency not on 0, you can see the Devourer Path leading to Mud Burrows",
+      "Mud Burrows and the Mysterious Campsite will be opposite to each other. If one is along the Left Edge, the other will be along the Right Edge",
+      "The Mysterious Campsite and Exit to Grelwood are light up by orange Flames, this can help to identify their location.",
+      "Beira will have Voicelines that are audible from before she is vissible, I recommend having 'Output Dialog to Chat' enabled.",
+      "Beira's Arena, the Frostblood Ritual can also be identified by the frozen Logs surrounding it."
+    ],
+    "decisionSteps": [
+      "Grelwood Position to Clearfell? [Left -> Follow Left Edge -> Continue along the Edge]",
+      "Grelwood Position to Clearfell? [Right -> Follow Right Edge -> Continue along the Edge]"
+    ],
+    "pointsOfInterest": [
+      "Mysterious Campsite - LvL 1 Skill Gem",
+      "Waypoint near Mud Burrow Entrance",
+      "Frostblood Ritual - Kill Beira for 10% Cold Resistance Permanent Buff"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 3,
+        "title": "Open Chest in Mysterious Campsite",
+        "note": "2nd LvL 1 Uncut Skill Gem",
+        "optional": true
+      },
+      {
+        "order": 4,
+        "title": "Kill Beira of the Rotten Pack",
+        "note": "+10% Cold Resistance Perm. Buff",
+        "optional": false
+      },
+      {
+        "order": 5,
+        "title": "Enter Mud Borrow",
+        "optional": true
+      },
+      {
+        "order": 7,
+        "title": "Enter Grelwood",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Orb of Transmutation",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Grelwood and Mud Borrow Entrance align with their relative Position on the Overworld Map. If the Grelwood is left of Clearfell, the Exit will be to the Top Left. Stick to the Edge in the direction of the Exit."
+  },
+  "G1_3": {
+    "areaId": "G1_3",
+    "areaName": "Mud Burrow",
+    "act": 1,
+    "layoutClues": [],
+    "decisionSteps": [
+      "Tunnel Moving South [yes -> Zone is Vertical, move Down, at Crossroads, always go Down if able. Otherwise stick to Left Edge]",
+      "Tunnel Moving South [no -> Zone is Horizontal, move Left, at Crossroads, always go Left if able. Otherwise stick to Upper Edge]"
+    ],
+    "pointsOfInterest": [
+      "Hatchery - Couple 'Chests' and Enemies",
+      "Devourer - LvL 2 SKill Gem(Drop) & LvL 1 Support Gem(Quest Reward)"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 6,
+        "title": "Kill the Devourer",
+        "note": "Drops LvL 2 Uncut Skill Gem and Reward from Renly LvL 1 Uncut Support Gem",
+        "optional": true
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Orb of Augmentation",
+      "priority": "Recommended"
+    },
+    "simpleRead": "The Devourer Chamber is always at the opposite End of the Zone. The Zone either extends Horizontal or Vertical. Follow the Left Edge till you reach the Devourer."
+  },
+  "G1_4": {
+    "areaId": "G1_4",
+    "areaName": "The Grelwood",
+    "act": 1,
+    "layoutClues": [
+      "Areagne's Hut is roughly opposite to the Brambleghast Arena",
+      "Areagne's Hut is usualy the closest of the 4 Points of Interest to the Spawn",
+      "If you have Landscape Transparency not on 0, you can see the Roof of the Hut on the Minimap as you discover it.",
+      "If you have Landscape Transparency not on 0, you can see the Thorns of the Brambleghast Arena on your Minimap",
+      "The Tree of Souls and Grim Tangle Entrance are roughly opposite to each other.",
+      "Grim Tangle Entrance is surrounded by yellow glowing & exploding Mushrooms",
+      "When aproaching the Tree of Souls the camera zooms slightly out.",
+      "The Red Vale Entrance aligns with its relative Position to Grelwood. (If its Left of Grelwood it will be along the Left Edge)",
+      "The Red Vale Entrance is next to a River & lit up by a singular Torch",
+      "Waypoint at the Tree of Souls Witch Hut - Medium Life & Mana Flask & Kill Areagne for LvL 1 Support Gem Brambleghast - LvL 2 Skill Gem"
+    ],
+    "decisionSteps": [
+      "Follow Big Edge [Found Witch's Hut -> Move Diagonal Away from Entrance]",
+      "Follow Big Edge [Found Tangle or Tree -> Checkpoint to Entrance and follow other Edge]"
+    ],
+    "pointsOfInterest": [
+      "Waypoint at the Tree of Souls",
+      "Witch Hut - Medium Life & Mana Flask & Kill Areagne for LvL 1 Support Gem",
+      "Brambleghast - LvL 2 Skill Gem"
+    ],
+    "notes": [
+      "Cyclon's Note: I had the most success stickign to the big Edge(marked in the Variant Table Images), but the read is not optimal."
+    ],
+    "tasks": [
+      {
+        "order": 8,
+        "title": "Find the Witch Hut, open the Chest and kill the Witch",
+        "note": "The Witch is a Rare Monster with 2 Random Modifiers, Reward is LvL 1 Uncut Support Gem and Chest contains Medium Life + Mana Flask",
+        "optional": false
+      },
+      {
+        "order": 9,
+        "title": "Activate the Waypoint",
+        "optional": false
+      },
+      {
+        "order": 10,
+        "title": "Enter Grim Tangle",
+        "optional": false
+      },
+      {
+        "order": 12,
+        "title": "Enter Red Vale",
+        "optional": false
+      },
+      {
+        "order": 16,
+        "title": "Use Runed Spikes on Tree of Souls",
+        "note": "You can immediately leave after placing the 3rd Spike",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Orb of Transmutation",
+      "priority": "Recommended"
+    },
+    "simpleRead": "The Zone is roughly in a diamond Shape and you spawn in any of the 4 Corners. The Red Vale aligns with its overworld Position. If its left of Grelwood, it is also at the Left Edge of the Zone. Areagne'ss Hut is almost always the closest Point of Interest to the Entrance. From there check for the others in a Diamond Pattern for the others."
+  },
+  "G1_5": {
+    "areaId": "G1_5",
+    "areaName": "The Red Vale",
+    "act": 1,
+    "layoutClues": [
+      "Red Vale has 8 Layout Variants that can be mirrored across the X or Y Axis resulting in a total of 32 Variations of the Zone. When describing the Orientation keep in mind that the Zone can be rotated, so vague Terms have to be used. Zone inwards means the direction to the Edge opposite the Entrance, Zone outwards means the Direction of the Edge adjacent Exit.",
+      "Croche (Character is facing Bottom) (WP is below starting Path) (Tip opposite to WP looks like a Chrochehook)",
+      "Heart (Character is facing Bottom) (WP is above Starting Path) (Starting Section looks Heartlike / opens to smaller open Section then another Tunnel before Zoon actualy opens up)",
+      "Forced Path (Long Tunnel at Entrance before zone opens) (Similar to Croche but has a small open Section before 2nd Tunnel) (Checkpoint 1 is forced onto player)",
+      "Hook (Hook shaped Wall behind Waypoint) (Character is facing Bottom)",
+      "Bump (No Forced Path & No Hook) (Character is facing Bottom) (Bump in the Wall opposite of Waypoint)",
+      "Vertical Bowtie or Bowtie open (Wall Opposite checkpoint is Bow-Tie / W Shaped) (Character facing Bottom) (Zone behind Checkpoint is open)",
+      "Bowtie blocked (Wall Opposite checkpoint is Bow-Tie Shaped) (Character facing Bottom) (Wall behind Checkpoint)",
+      "No Tells (Facing Bottom) (No Key Tells)"
+    ],
+    "decisionSteps": [
+      "Hook: Follow Hook Edge to find first Checkpoint & Obelisk -> Opposite to Checkpoint is a Bridge, from Bridge move diagonaly away from the Wall Zone Iiwards to find Obelisk 2 -> Obelisk 3 is Parlale to Waypoint near a 2nd Bridge, follow the Wall next to Checkpoint 2 Zone Outwards",
+      "Bump: Follow Bumb Edge to find a Bridge follow inner Wall after crossing Bridge to find Checkpoint & Obelisk 1 -> Obelisk 2 is in a Alcove at the opposite Wall of Obelisk 1 -> And Obelisk 3 is at the opposite Edge of the Entrance",
+      "Bowtie Open: Imagine a Projectile being launched from the Bowtie. It accelerates Zone Inwards but it's velocity will decrease and it will 'fall'. Follow the Projectile Path to find Obelisk 1 near the Entrance -> Obelisk 2 is in the middle of the Projectile Path [Obelisk 3 at end of Projectile Path -> Continue to follow the Path till you reach the Edge of the Zone]",
+      "Bowtie Open: Imagine a Projectile being launched from the Bowtie. It accelerates Zone Inwards but it's velocity will decrease and it will 'fall'. Follow the Projectile Path to find Obelisk 1 near the Entrance -> Obelisk 2 is in the middle of the Projectile Path [Obelisk 3 not at the end -> Follow the Edge in direction of the Entrance to find Obelisk 3 after a Bridge near a 2nd Bridge]",
+      "Bowtie blocked: Follow the Bowtie Zone Inwards paralel to the Waypoint [Obelisk 1 near Entrance -> continue in that paralel to find a Bridge -> Move opposite to Waypoint Edge to find Obelisk 2 -> Travel the 2nd Island in the Center till you reach the Entrance Edge, Obelisk 1 if not found yet and Obelisk 3 will be on that Path]",
+      "Bowtie blocked: Follow the Bowtie Zone Inwards paralel to the Waypoint [No Obelisk 1 near Entrance, found Bridge -> cross the Bridge -> Move opposite to Waypoint Edge to find Obelisk 2 -> Travel the 2nd Island in the Center till you reach the Entrance Edge, Obelisk 1 if not found yet and Obelisk 3 will be on that Path]",
+      "Heart: Move straight down from the Funnel till you find Obelisk 1 -> Paralel to Waypoint is a bridge, move top left to find the Bridge. Obelisk 2 is next to it -> Obelisk 3 can be found in a straigth Line to the opposite Edge from Obelisk 2",
+      "Croche: Follow Tunnel Straigth, Obelisk 1 is in a Alcove at the inner Wall of the Zone -> return back to Entrance along the inner Wall to find a Bridge, paralel to Obelisk 1 at the opposite Edge of the Bridge is Obelisk 2 -> Center of the imaginary Line between Obelisk 1 and Obelisk 2, near the Bridge downwards to find Obelisk 3",
+      "Forced Path: Obelisk 1 is in a big Alcove right when the Zone opens, Checkpoint 1 is forced onto Player -> Follow Edge below Checkpoitn 1 to find a Bridge, from Bridge follow Inner Edge to find Obelisk 2 in a Alcove -> Obelisk 3 is at the Edge opposite to the Entrance",
+      "No tells: Follow the Edge opposite to the Waypoint till you find the Bridge, from there move diagonal Zone inwards to find Obelisk 1 -> Follow the Zone till you are paralel to the Entrance [Obelisk 2 along the inner Edge -> Check opposite of Obelisk 2 for Obelisk 3]",
+      "No tells: Follow the Edge opposite to the Waypoint till you find the Bridge, from there move diagonal Zone inwards to find Obelisk 1 -> Follow the Zone till you are paralel to the Entrance [No Obelisk 2 -> Obelisk 2 is at the other Side of the inner Wall, after finding Obelisk 3 return to Entrance and walk there]"
+    ],
+    "pointsOfInterest": [
+      "3 Obelisks scattered around the Zone"
+    ],
+    "notes": [
+      "Cyclon's Notes: I highly recommend comparing the written Instructions of the Flowchart with the visual Instructions of the Layout Examples! They make a lot more sense visualised. This is the 2nd best Zone to learn in Act 1. It is a complicated Zone with many variations, but the difference in time spend in Red Vale is insane between learned and not."
+    ],
+    "tasks": [
+      {
+        "order": 13,
+        "title": "Find and activate the 3 Obelisk of Rust",
+        "optional": false
+      },
+      {
+        "order": 14,
+        "title": "Kill the Rust King",
+        "note": "Drops LvL 3 Uncut Skill Gem",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 2 Skill Gem"
+    },
+    "simpleRead": "Cover the Map in a Spiral try to barely uncover the Edges of the Zone, keep an eye out for Red Veins in the Ground or Checkpoints to spot Obelisks."
+  },
+  "G1_6": {
+    "areaId": "G1_6",
+    "areaName": "The Grim Tangle",
+    "act": 1,
+    "layoutClues": [
+      "There are 4 Layout Categories, based on Angormus definition of the Zone. Regardless if Zone goes from Left to Right, Right to Left, Top to Bottom or Bottom to Top, All Layouts fit into on of the Categories.",
+      "Spiral (The Checkpoint Edge leads to Boss Arena behind the Entrance and the Exit is Diagonal in the Direction of the Cemetery)",
+      "Hook (Zone starts similar to Spiral, but doesnt loop behind Entrance, continues in the Direction of the Cemetery)",
+      "V-Shaped? (Takes a V ur U Curve depending on Perspective and the Druid can be found in a Split Path near the Exit)",
+      "Straight (Long straight Wall at the Beginning of the Zone before first Branching of the Path. Stick to Waypoint Edge.)"
+    ],
+    "decisionSteps": [
+      "Is Straight Wall at Start? [yes -> Straigth Variant, follow the WP Edge -> Move into the Direction of Cemetery to Grim Tangle, if Path Splits stick to the Edge]",
+      "Is Straight Wall at Start? [no -> Follow the Checkpoint Edge -> Move into the Direction of Cemetery to Grim Tangle, if Path Splits stick to the Edge]"
+    ],
+    "pointsOfInterest": [
+      "Waypoint at the Entrance from Grelwood",
+      "Ervig, the Rotten Druid - LvL 1 Support Gem"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 11,
+        "title": "Activate Waypoint then return to Grelwood",
+        "optional": false
+      },
+      {
+        "order": 18,
+        "title": "Summon and talk to Una",
+        "note": "You can skip the Song Animation by using 'Respawn at Checkpoint'",
+        "optional": false
+      },
+      {
+        "order": 19,
+        "title": "Kill Ervig, the rotten Druid",
+        "note": "Drops LvL 1 Uncut Support Gem",
+        "optional": true
+      },
+      {
+        "order": 20,
+        "title": "Enter Cemetery of the Eternals and activate Waypoint",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 3 Skill Gem",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Follow the Edge behind the Checkpoint in the relative Direction of the Cemetery of Grim Tangle"
+  },
+  "G1_7": {
+    "areaId": "G1_7",
+    "areaName": "Cemetery of the Eternals",
+    "act": 1,
+    "layoutClues": [
+      "Cemetery of the Eternals is one of the few non-solved Zones in Act 1.",
+      "Tomb of the Consort can be either in a Alcove along the Edge of the Zone or in the Center alongside a fenced Grass Area with Trees and Tombstones.",
+      "Mausoleum of the Praetor can either be in a open Alcove along the Edge or inwards, but still in close proximation to the edge.",
+      "The Ancient Ruin is at a Random Edge other than the one adjacent to the Waypoint.",
+      "Based on the behaviour of each Point of Interest the best aproach is to run the Zone always in the same pattern. Run Clockwise or Counterclockwise paralel to the Edge along the Edge of the Zone. I preffer Clockwise due to what I call the Early find Variant."
+    ],
+    "decisionSteps": [
+      "run Clockwise paralel to the Edge [Found early Ancient Ruin -> Is the Tomb or Mausoleum close by]",
+      "run Clockwise paralel to the Edge [No Early Find -> Continue walking clockwise]"
+    ],
+    "pointsOfInterest": [
+      "Tomb of the Consort Entrance",
+      "Mausoleum of the Praetor",
+      "Ancient Ruin - Normal Lapis or Iron Ring"
+    ],
+    "notes": [
+      "Cyclon's Note: I recommend doing a couple practice runs on a fresh Character to get acustomed to the Light / Discover Radius and how to identify the Enviromental Clues for the Tomb & Mausoleum."
+    ],
+    "tasks": [
+      {
+        "order": 21,
+        "title": "Open Sarcophagus in Ancient Ruin",
+        "note": "Normal Lazuli or Iron Ring",
+        "optional": true
+      },
+      {
+        "order": 22,
+        "title": "Activate Checkpoint at Tomb of Consort",
+        "note": "It is recommended to find both Entrances first",
+        "optional": false
+      },
+      {
+        "order": 23,
+        "title": "Activate Checkpoint at Mausoleum of the Praetor",
+        "optional": false
+      },
+      {
+        "order": 27,
+        "title": "Kill Lachlann of Endless Lament",
+        "note": "You can skip the Dialog by using 'Respawn at Checkpoint after opening the Gate. Pick up Lachlanns Ring",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Regal Orb",
+      "priority": "Recommended, Force"
+    },
+    "simpleRead": "Run the Zone clockwise or counterclockwise along the Edges so they are just barely in view and keep an eye out on the Minimap for Checkpoints and Book Icons."
+  },
+  "G1_8": {
+    "areaId": "G1_8",
+    "areaName": "Mausoleum of the Praetor",
+    "act": 1,
+    "layoutClues": [
+      "The Mausoleum is a 6x7 Rectangle and the Entrance is always near a Map Corner. In the Center of the Zone is a Room with a round Center and 4 Exits. It is either called the Wheel or + Room.",
+      "The Boss Room is in 70% of the Cases Diagonal opposite to the Entrance and in 30% paralel opposite, with the Wheel Room as the Middle Point. The Boss Room is further identifiable by its Border, both with and without Landscape Transparency."
+    ],
+    "decisionSteps": [
+      "Look for Zone Edges -> Head Inwards of the Zone [found Wheel Room -> Head to diagonal opposite Corner]"
+    ],
+    "pointsOfInterest": [
+      "Forgotten Riches - Hidden Room with Gold Piles and Rare Chest",
+      "Draven - Drops Key Piece for Main Quest Progression"
+    ],
+    "notes": [
+      "Cyclon's Note: Best Zone to learn in Act 1!"
+    ],
+    "tasks": [
+      {
+        "order": 26,
+        "title": "Kill Draven, the eternal Praetor",
+        "note": "After killing Draven, a Portal to the Entrance of the Mausoleum opens",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Random Lesser Rune"
+    },
+    "simpleRead": "Find the Center of the Zone, the Wheel or + Room (same Room, just diffrent Naming). Find the Boss Arena opposite of Entrance to the Wheel Room."
+  },
+  "G1_9": {
+    "areaId": "G1_9",
+    "areaName": "Tomb of the Consort",
+    "act": 1,
+    "layoutClues": [
+      "Tomb of the Consort has many Variants, but they can be sorted into 4 Categories.",
+      "Dead End",
+      "Early Ambush",
+      "Reverse",
+      "No Indicator",
+      "There are also the Inner Boss room Variants which are a Subcategorie of either Early Ambush or no Indicator Categories.",
+      "Tomb of the Consort has very linear smooth Walls, this Pattern is only broken for the two Point of Interest. This is even more visible when having Landscape Transparency not on 0.",
+      "Due to many different Variants the Flowchart is a bit convoluted, consider Zooming in with 'CTRL + Mouse Wheel Forward' to 200%"
+    ],
+    "decisionSteps": [
+      "Check Both Sides of the T Section [Either Side is a Dead-End -> Follow the Other Path, stick to the Dead End Edge at Cross Sections]",
+      "Check Both Sides of the T Section [Ambush Checkpoint at either Side -> Follow the other Path]",
+      "Check Both Sides of the T Section [Ambush Checkpoint at either Side & Path continues paralel to Entrance -> Return to Entrance Checkpoint & Follow opposite Path of Ambush to find Boss Room]",
+      "Check Both Sides of the T Section [Both Path continue & no Ambush is visible -> Follow the Path that leads in the same Direction as the small Apendex near the Waypoint]"
+    ],
+    "pointsOfInterest": [
+      "Embattled Trove - Ambush by Death Knight - Drops LvL 1 Support Gem",
+      "Asinia - Drops Key Piece for Main Quest Progression"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 24,
+        "title": "Open Haunted Treasure and kill Rare Eternal Knight",
+        "note": "Drops LvL 1 Uncut Support Gem",
+        "optional": true
+      },
+      {
+        "order": 25,
+        "title": "Kill Asinia, the Praetor's Consort",
+        "note": "After killing Asinia, a Portal to the Entrance of the Tomb opens",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Amulet",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Follow the Edge of the tiny Alcove at Spawn, about 80% accurate to find the Boss Room."
+  },
+  "G1_town": {
+    "areaId": "G1_town",
+    "areaName": "Clearfell Encampment",
+    "act": 1,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 2,
+        "title": "LvL 1 Uncut Skill Gem",
+        "note": "Get your first Uncut Gem from talking to Renley and accepting the Quest",
+        "optional": false
+      },
+      {
+        "order": 15,
+        "title": "Get Runed Spikes from Renly",
+        "optional": false
+      },
+      {
+        "order": 17,
+        "title": "Talk to Una and WP to Grim Tangle",
+        "optional": false
+      },
+      {
+        "order": 28,
+        "title": "Bring Lachlann's Ring to Una to unlock Hooded One",
+        "note": "This is only recommended if you need to identify several Items or Respec during Act 1",
+        "optional": true
+      },
+      {
+        "order": 38,
+        "title": "WP to Ogham Village",
+        "note": "+2 Weapon Set & Pasive Points from Una for handing in her Lute",
+        "optional": false
+      },
+      {
+        "order": 41,
+        "title": "LvL 5 Uncut Skill Gem and unlock Salvage Bench",
+        "note": "Leitis Rewards LvL 5 Uncut Skill Gem, Renley unlocks Salvage Bench and rewards Artificer's Orb + Lesser Rune of Choice",
+        "optional": false
+      },
+      {
+        "order": 46,
+        "title": "Talk to the Hooded One to travel to Act 2",
+        "optional": false
+      }
+    ],
+    "townNpcs": [
+      {
+        "npc": "Una",
+        "role": "Una sells Wands,Sceptres,Foci, Jewellery & Flasks."
+      },
+      {
+        "npc": "Renly",
+        "role": "Renly sells Armour & Weapons."
+      },
+      {
+        "npc": "Finn",
+        "role": "Finn offers Gambling."
+      },
+      {
+        "npc": "Hooded One",
+        "role": "The Hooded One allows Respecilisation and Identifies Items · Unlocks after bringing Count Lachlann's Ring to Una OR killing Count Geonor"
+      },
+      {
+        "npc": "Leitis",
+        "role": "Quest Reward upon unlocking · Umlocks after killing Execuitoner and freeing her"
+      }
+    ]
+  },
+  "G2_1": {
+    "areaId": "G2_1",
+    "areaName": "Vastiri Outskirts",
+    "act": 2,
+    "layoutClues": [
+      "Vastiri Outskirts has 8 Layout Variants that can be categorized in 3 Groups:",
+      "Straight",
+      "U-Shaped",
+      "S-Shaped",
+      "A clear Way to read and identify the Layout Variant or Group has not been discovered yet. It is recommended to follow the Simple Read for now.",
+      "The correct Tunnel / Passage leading to Rathbreaker is always a 'handsome Macaroni' (name yoinked from Crimson Casts). The width at the beginning and end of the entrance curve into the Tunnel is the same distance and it is at a 90° Angle.",
+      "The Abandoned Camp will always be somewhat near the Waypoint. The Waypoint Edge will not guranteed lead to it!"
+    ],
+    "decisionSteps": [
+      "Follow the Waypoint Edge -> Kill Rathbreaker"
+    ],
+    "pointsOfInterest": [
+      "Abandoned Camp - Level 2 Support Gem",
+      "Raider's Cliff - Killing Rathbreaker unlocks Ardura Caravan"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 1,
+        "title": "Kill Rathbreaker",
+        "note": "You can portal the moment Rathbreaker dies",
+        "optional": false
+      },
+      {
+        "order": 2,
+        "title": "Talk to Zarka",
+        "note": "Zarka Rewards LvL 5 Uncut Skill Gem and Unlocks Town",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb",
+      "priority": "Recommended, Force"
+    },
+    "simpleRead": "Follow the Direction the Zone opens up along the Waypoint Edge"
+  },
+  "G2_10_1": {
+    "areaId": "G2_10_1",
+    "areaName": "Mawdun Quarry",
+    "act": 2,
+    "layoutClues": [
+      "Mawdun Quarry consist of a Series of Tunnel Sections connecting 2 open Sections. The open Areas are roughly squares. The Exit to the next Tunnel Section is marked by a Checkpoint. When entering a open Area, look where the two Walls are and walk Diagonal into the opposite Corner.",
+      "When a tunnel Section forks, imagine the Entire Zone being in a Big squared Diamond. Move into the direction of the Diamond you haven't discovered yet.",
+      "The Farridun Cache can be adjacent to any Open Area or Tunel Section. There is not a consistent Way to find it."
+    ],
+    "decisionSteps": [
+      "Follow the Tunnel [Zone opens up -> Cross the Open Square Diagonal]",
+      "Follow the Tunnel [Found Exit -> Enter Mawdun Mine]"
+    ],
+    "pointsOfInterest": [
+      "Farridun Cache - Drops an Artificer Orb"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 4,
+        "title": "Open the Faridun War Cache",
+        "note": "Artificer's Orb",
+        "optional": true
+      },
+      {
+        "order": 5,
+        "title": "Enter Mawdun Mine",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 5 Spirit Gem"
+    },
+    "simpleRead": "Follow the Path during the Tunnel Sections and cross the Open Sections Diagonal. The Checkpoints are at the Entrance to the next Tunnel Sections"
+  },
+  "G2_10_2": {
+    "areaId": "G2_10_2",
+    "areaName": "Mawdun Mine",
+    "act": 2,
+    "layoutClues": [
+      "Mawdun Mine is a Diamond shaped Zone. You spawn in one Corner of the Diamond and the Boss Room is in the opposite Corner. The Spawn is not always directly in the Corner but connected to a Tunnel System before opening up. The Spawn Area and Initial tunnel system make up the Corner of the Zone. A Checkpoint is at the end of the initial Tunnel Area.",
+      "Left of the Boss Room Checkpoint is always a Circle Section with Light shining through ona pile of Wagon Rubble. It is slightly easier to find the Boss Room when sticking to the Let Side of the Middle Section of the Zone whenever coming to a Fork as the Circle Tile is easy to identify.",
+      "The Area contains a currently unused Landmark Checkpoint, which is assumed to be the Accesspoint for a future Leauge Mechanic."
+    ],
+    "decisionSteps": [
+      "Follow the Tunnel [Zone opens up -> Take the Left Path]"
+    ],
+    "pointsOfInterest": [
+      "Munition Bunker - Killing Rutja unlocks Risu as a Town NPC (Gambling & required for Main Quest Progression)"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 6,
+        "title": "Kill Rudja, Dread Engineer and free + talk to Risu",
+        "note": "Drops LvL 6 Uncut Skill Gem",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 2 Support Gem",
+      "priority": "Recommended"
+    },
+    "simpleRead": "The Boss Room is diagonall Opposite to the Entrance Tunnel Section. Always move in that direction if you can."
+  },
+  "G2_11": {
+    "areaId": "G2_11",
+    "areaName": "The Dreadnought's Wake",
+    "act": 2,
+    "layoutClues": [
+      "Very linear simple zone. Zone is going in a snake pattern. Exit and Entrance are paralel."
+    ],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [
+      "Cyclon's Note: Do not overextend, clear ahead of you. If you get swarmed you die!"
+    ],
+    "tasks": [
+      {
+        "order": 50,
+        "title": "Enter Dreadnought Vanguard",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "simpleRead": "Semi-Static Zone, follow the Path."
+  },
+  "G2_12": {
+    "areaId": "G2_12",
+    "areaName": "Dreadnought",
+    "act": 2,
+    "layoutClues": [
+      "Very linear simple zone. Zone is going in a snake pattern. Exit and Boss Arena are paralel."
+    ],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [
+      "Cyclon's Note: Do not overextend, clear ahead of you. If you get swarmed you die!"
+    ],
+    "tasks": [
+      {
+        "order": 51,
+        "title": "Kill Jamanra, the Abomination",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "simpleRead": "Semi-Static Zone, follow the Path."
+  },
+  "G2_13": {
+    "areaId": "G2_13",
+    "areaName": "Trial of the Sekhemas",
+    "act": 2,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 23,
+        "title": "Activate Waypoint. Clear the Trial",
+        "note": "The Trail can be delayed till Level 26 (Highest Level to still get decent XP here)",
+        "optional": true
+      }
+    ],
+    "townNpcs": []
+  },
+  "G2_2": {
+    "areaId": "G2_2",
+    "areaName": "Traitor's Passage",
+    "act": 2,
+    "layoutClues": [
+      "Traitor's Passage has technicaly 8 Layout Variants, however 4 can be summized as \"Standard\". A fairly linear Path with the Big Staircase leading to the Decree and then Exit & Balbala Arena splitting of at the Decree. 3 of those 4 are fairly rare on top.",
+      "The other 4 Layouts have distinct indicators based on which Point of Interest is the first One encountered.",
+      "The Decree of Inprisoment is always before the Prison of the Disgraced, where you can fight Balbala for a Barya, which unlocks the Trial of Sekhema for your 1st Ascendancy Point.",
+      "Each Zone contains a big Quarter Circle Staircase around several Statues, this Point of Interest is called Stairs.",
+      "The last Point of Interest is a rare Bell Chest with piles of Gold and a Blue Pack next to it, it drops a LvL 6 Skill Gem and is called Gem.",
+      "The Zone extends opposite to the Entrance and only the early Traitor Variant forces a Twist in a different direction. The Zone is sepperated in several Layers connected by Stairs, including the Stairs PoI. The correct Path to the Exit will always take Stairs upwards, but never downwards.",
+      "The last Section right before the Exit is in most cases a Grid of Rooms. Following the Left Edge from the Charaters perspective when entering is usualy the shortest Path to the Exit."
+    ],
+    "decisionSteps": [
+      "Move Zone inwards till you find a PoI [Stairs]",
+      "Move Zone inwards till you find a PoI [Traitor -> Follow Zone till you find Stairs]",
+      "Move Zone inwards till you find a PoI [Gem -> Sub Variant of Late Stairs, continue to move Zone inwards]"
+    ],
+    "pointsOfInterest": [
+      "Stairs - Long Quarter-Circle Staircaise along a set of Statues",
+      "Decree & Traitor - Lore Object & Balbala Boss Arena, Balbala drops Barya for Trial of Sekhema",
+      "Gem - Rare Bell Chest drops LvL 6 Skill Gem, guarded by Magic Pack"
+    ],
+    "notes": [
+      "Cyclon's Note: Due to the difficulty & length of the Bossfight for most builds it is currently recommended to get your Barya in Deshar from the Rare Fight PoI."
+    ],
+    "tasks": [
+      {
+        "order": 10,
+        "title": "Kill Balbala, the Traitor and collect Barya",
+        "note": "Drops LvL 6 Uncut Skill Gem",
+        "optional": false
+      },
+      {
+        "order": 11,
+        "title": "Enter Halani Gates",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Artificer's Orb",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Move as far into the Zone opposite to entrance as possible. Stairs upwards are always correct Path. At Decree(In Images I named it Declaration) go opposite to Seals."
+  },
+  "G2_3": {
+    "areaId": "G2_3",
+    "areaName": "The Halani Gates",
+    "act": 2,
+    "layoutClues": [
+      "Halani Gates is a Semi-Static Layout, a Set of 3 closed Gates. At the end of the Zone Jamanra awaits with a unwinnable Boss Fight. It will end when Jamanra gets to 1/3 HP after a short Dialog.",
+      "Following the inner Edge of the Zone, as in the Edge closer to the Valley, is the shortest Path from one Gate to the next. Opposite to the 2nd Gate is a Outpost with a Checkpoint and a Rare Miniboss. If Asala got stuck, you can respawn at Checkpoint to force summon her to you.",
+      "After the Jamanra Fight, take the Stairs down and move into the same direction the Zone has been extending, to trigger the Quest State for the Main Quest."
+    ],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 8,
+        "title": "Trigger Quest State",
+        "note": "To Trigger the Quest State walk towards Asala",
+        "optional": false
+      },
+      {
+        "order": 12,
+        "title": "Complete the Jamanra fight. Trigger Quest State",
+        "note": "To Trigger, walk towards the Sand Wall",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb",
+      "priority": "Recommended, Force"
+    },
+    "simpleRead": "Follow the Inner Edge of the Zone."
+  },
+  "G2_3a": {
+    "areaId": "G2_3a",
+    "areaName": "The Halani Gates",
+    "act": 2,
+    "layoutClues": [
+      "Halani Gates is a Semi-Static Layout, a Set of 3 closed Gates. At the end of the Zone Jamanra awaits with a unwinnable Boss Fight. It will end when Jamanra gets to 1/3 HP after a short Dialog.",
+      "Following the inner Edge of the Zone, as in the Edge closer to the Valley, is the shortest Path from one Gate to the next. Opposite to the 2nd Gate is a Outpost with a Checkpoint and a Rare Miniboss. If Asala got stuck, you can respawn at Checkpoint to force summon her to you.",
+      "After the Jamanra Fight, take the Stairs down and move into the same direction the Zone has been extending, to trigger the Quest State for the Main Quest."
+    ],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 8,
+        "title": "Trigger Quest State",
+        "note": "To Trigger the Quest State walk towards Asala",
+        "optional": false
+      },
+      {
+        "order": 12,
+        "title": "Complete the Jamanra fight. Trigger Quest State",
+        "note": "To Trigger, walk towards the Sand Wall",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb",
+      "priority": "Recommended, Force"
+    },
+    "simpleRead": "Follow the Inner Edge of the Zone."
+  },
+  "G2_3s": {
+    "areaId": "G2_3s",
+    "areaName": "The Halani Gates",
+    "act": 2,
+    "layoutClues": [
+      "Halani Gates is a Semi-Static Layout, a Set of 3 closed Gates. At the end of the Zone Jamanra awaits with a unwinnable Boss Fight. It will end when Jamanra gets to 1/3 HP after a short Dialog.",
+      "Following the inner Edge of the Zone, as in the Edge closer to the Valley, is the shortest Path from one Gate to the next. Opposite to the 2nd Gate is a Outpost with a Checkpoint and a Rare Miniboss. If Asala got stuck, you can respawn at Checkpoint to force summon her to you.",
+      "After the Jamanra Fight, take the Stairs down and move into the same direction the Zone has been extending, to trigger the Quest State for the Main Quest."
+    ],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 8,
+        "title": "Trigger Quest State",
+        "note": "To Trigger the Quest State walk towards Asala",
+        "optional": false
+      },
+      {
+        "order": 12,
+        "title": "Complete the Jamanra fight. Trigger Quest State",
+        "note": "To Trigger, walk towards the Sand Wall",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb",
+      "priority": "Recommended, Force"
+    },
+    "simpleRead": "Follow the Inner Edge of the Zone."
+  },
+  "G2_4_1": {
+    "areaId": "G2_4_1",
+    "areaName": "Keth",
+    "act": 2,
+    "layoutClues": [
+      "The Exit to Lost City is always diagonal opposite to the Entrance and WP. The Top Corner of the Zone not containing the Waypoint has no Point of Interests!",
+      "Kabala's Venom Pit is always in the 2nd Third of the Zone, BEFORE the Sand Ground gets replaced by Stone Tiles. The Venom Pit is also always adjacent to a Wall Section with raised Ground and a Sand Roof in a V-Shape.",
+      "The Snake / Lamia Type Enemies have a Chance to drop the Kabala's Clan Relic, they spawn in the 3rd Third of the Map on Stone Tile Ground.",
+      "The only other Wall Tile with raised Ground is the correct Reward Room Entrance next to a Building in the 3rd Section of the Zone. The fake Room is always a Hole in the Ground in the 2nd Section."
+    ],
+    "decisionSteps": [
+      "Follow the Waypoint Edge [found Venom Pit -> Move directly to Exit in diagonal Path to opposite Edge of the WP Edge -> Follow Edge till reaching Exit]",
+      "Follow the Waypoint Edge [See Stone Tiles on the Ground -> Search for Kabala away from the WP Edge in the 2nd Third of the Zone,after head to opposite Edge of the WP Edge -> Follow Edge till reaching Exit]"
+    ],
+    "pointsOfInterest": [
+      "Abandoned Shrine - Blue Pack & Rare Chest with Amulet",
+      "Venom Pit - Kill Kabala for +2 Weapon Set & Passive Point",
+      "Kabala Clan Relic - Drops of Snake Type Enemies in the 3rd Section of the Zone"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 14,
+        "title": "Kill Kabala, Constrictor Queen",
+        "note": "+2 Weapon Set & Passive Points",
+        "optional": false
+      },
+      {
+        "order": 15,
+        "title": "Collect the Kabala Clan Relic (can also be dropped in Lost City)",
+        "note": "Part of a Perm. Buff, drops randomly from Snake Enemies",
+        "optional": false
+      },
+      {
+        "order": 16,
+        "title": "Enter Lost City",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Gemncutter's Prism",
+      "priority": "Recommended, Force"
+    },
+    "simpleRead": "Follow the WP Edge till you reach the Exit, then go back and search the Middle Section for the Boss"
+  },
+  "G2_4_2": {
+    "areaId": "G2_4_2",
+    "areaName": "The Lost City",
+    "act": 2,
+    "layoutClues": [
+      "Lost City consists of 2 maze-like Sections made of diffrent Rooms and Hallways connected by a Bridge. The Room Tile connected to the Bridge is formed like a Funnel or Shield.",
+      "The Exit Tile is formed Like a Winged Bident and is always at the Edge opposite to the Entrance, it will always have a straigth Entrance from the maze Section.",
+      "The 2 Point of Interest, the Golden Tomb and Gallery, can be found in either Maze Section of the Zone and have no clear indicator as to where. However the rooms have a easily identifiable Tile.",
+      "The Golden Tomb is always in the middle of a Big open Room with 4 winged Ends, similar to Exit Tile, forming a Cross.",
+      "The Gallery is the only Room with clearly uneven Walls.",
+      "Parallel to the Entrance at the Middle Point of the Map is a broken Bridge, indicating the Middle Wall of the Zone. To either End is a Diagonal Bridge connecting the 2 Maze Sections. If you have Landscape Transparency not set to 0, you can also identify the Middle Wall from the Landscape near it."
+    ],
+    "decisionSteps": [
+      "Move opposite to the Entrance [found Bridge -> continue to move opposite to the Entrance]",
+      "Move opposite to the Entrance [found Middle Wall -> Check both ends of it for the Bridge -> continue to move opposite to the Entrance]"
+    ],
+    "pointsOfInterest": [
+      "Gallery - 7th Treasure of Keth Rare Gilded Beetle Enemy drops random Jewel",
+      "Golden Tomb - LvL 6 Spirit Gem"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 17,
+        "title": "Open the Golden Tomb",
+        "note": "Drops Lvl 7 Uncut Spirit Gem",
+        "optional": true
+      },
+      {
+        "order": 18,
+        "title": "Enter Buried Shrines",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Orb of Alchemy",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Follow either outer Edge till you reach the Exit"
+  },
+  "G2_4_3": {
+    "areaId": "G2_4_3",
+    "areaName": "Buried Shrines",
+    "act": 2,
+    "layoutClues": [
+      "Buried Shrine has 2 Layout Sets that can be generated based on World Seed. The Key Identifier is the Starting Room orientation.",
+      "Entrance Room tilting Right or Entrance Orientation is 90° shifted to Exit Orientation",
+      "Entrance Room tilting Left or Entrance Orientation is same as Exit Orientation",
+      "Based on that orientation we follow a different Edge leading out of the Entrance Room Tile. Each Layout Set contains 4 Layout Variants which varieng Position of the Point of Interests. It is to be noted that the Point of Interest location can be swapped. So if the Pathing doesn't lead to the expected Point of Interest, simply follow the Pathing to the other PoI.",
+      "Similar to Lost City, Buried Shrine is 2 Maze-like Room & Hallway Sections connected by 2 paralel Bridges. The Point of Interest can appear on either Side, but this time there is a optimized Pathing that will always go past 1 Point of Interest. Usualy the Elemental Offering, but the Point of Interest can be swapped within the same Layout. In which case we just go and follow the other Edge. A alternative to the simplified Pathing I use below, you can also learn all Layout Variants and their respective PoI possitions. The Campaign Codex Discord contains all Layout Variants.",
+      "The Exit to the Heart of Keth with the Azarian Boss Fight is always along the Top Right Edge of the Zone. This Tile is quite big and looks kinda like a Portrait of a Person. It can easily be identified if you learn the Wall Shape of the Exit Tile for the Transition Rooms.",
+      "The Elemental Offering Room is always adjacent to a wide L-Piece Hallway. Depending on the Orientation it can also look like a (inverted) Heart.",
+      "The Guarded Sarcophagus is either a big open Room that is mirrored along the Y-Axis, kinda looks like a Butterfly. Or is a long Alcove with several Layers of Stairs. Either can be generated for each Layout Variant.",
+      "Do note that the Pathing tries to always find Elemental Offering, but skips the Sarcophagus."
+    ],
+    "decisionSteps": [
+      "Figure out Entrance Orientation [Entrance orientation same as Exit -> Follow the smooth Edge -> Move along the Edge till you find a PoI or Bridge]",
+      "Figure out Entrance Orientation [Entrance orientation not same -> Follow the jagged Edge]"
+    ],
+    "pointsOfInterest": [
+      "Guarded Sarcophagus - Drops LvL 2 Support Gem",
+      "Elemental Offering - Drops Element related Magic Ring",
+      "Heart of Keth - Killing Azarian and doing the 'RPG' drops Main Quest Item."
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 19,
+        "title": "Open the Sarcophagus",
+        "note": "LvL 2 Uncut Support Gem and activates an Army of Terracotta Soldiers",
+        "optional": true
+      },
+      {
+        "order": 20,
+        "title": "Find the Elemental Offering Shrine",
+        "note": "Based on the Pot you get a Magic Ruby, Sapphire or Topaz Ring",
+        "optional": true
+      },
+      {
+        "order": 21,
+        "title": "Kill Azarian, the forsaken Son. Talk and kill Halani, the Water Goddes. Collect Essence of Water",
+        "note": "Azarian can be damaged even before his Boss Health Bar appears",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Lesser Jeweller's Orb",
+      "priority": "Recommended, Force"
+    },
+    "simpleRead": "If Entrance Room tilts right follow the Smooth Edge If Entrance Room tilts left follow the Jagged Edge"
+  },
+  "G2_5_1": {
+    "areaId": "G2_5_1",
+    "areaName": "Mastodon Badlands",
+    "act": 2,
+    "layoutClues": [
+      "Mastodon Badlands is a unsolved Zone, it has 12 different Layouts, which Layout indicators have not been solved yet. Multiple Layout Variants also can have multiple Exit Locations. That said the Overworld Orientation of Bone Pits & Mastodon Badlands can tell us a little bit about the Exit location.",
+      "Bone Pits is always diagonal to Mastodon Badlands, the Exit will be along either of the 2 Edges. So if Bone Pits is Top Left of Mastodon Badlands, the Exit can be along the Top or Left Edge of the Zone.",
+      "This sadly does not mean we can blindly run into that direction though. Some Layouts are C-Shaped and Entrance & Exit are along the same Edge!",
+      "The best aproach is to follow the Waypoint Edge! If you want to find the Effigy and Lightless Passage and they were not on the Path to Bone Pits exit, just continue to follow the Edge.",
+      "Lightless Passage: Lightless Passage is a Semi-Static Layout. There is only 1 Variant but the Enemy Wave Encounter at the fake Well can be in 2 different Locations & the Tunnels are randomly generated.",
+      "Lightless Passage: The Exit is always in the far opposite Corner to the Entrance, right now all Layouts generated place the Entrance in the Bottom Right Corner and Exit to Well of Souls in the Top Left. Though theoretically the Layout could be mirrored."
+    ],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "Effigy - Rare Bone Effigy drops LvL 2 Support Gem",
+      "Lightless Passage - Leads to Well of Souls to unlocks Abyss Crafting",
+      "Lightless Passage: Fake Well Enemy Wave Fight - No special Reward"
+    ],
+    "notes": [
+      "Lightless Passage: Cyclon's Note: Unless you want to use Desecrate Crafting during Campaign, you can also just get a Guild Mate or Buddy to give you Well of Souls Waypoint and completly skip this Zone."
+    ],
+    "tasks": [
+      {
+        "order": 25,
+        "title": "Enter Ligthless Passage",
+        "note": "The Well of Souls might not be Part of 0.4.",
+        "optional": true
+      },
+      {
+        "order": 26,
+        "title": "Lightless Passage: Enter Well of Souls",
+        "optional": false
+      },
+      {
+        "order": 27,
+        "title": "Well of Souls: Activate Waypoint and WP to Mastodon Badlands",
+        "optional": false
+      },
+      {
+        "order": 28,
+        "title": "Click the Bone Effigy at Fossilised Memorial",
+        "note": "Drops a LvL 2 Uncut Support Gem",
+        "optional": true
+      },
+      {
+        "order": 29,
+        "title": "Collect the Sun Clan Relic (can also be dropped in Bone Pits)",
+        "note": "Part of a Perm. Buff, drops randomly from Hyena Enemies",
+        "optional": false
+      },
+      {
+        "order": 30,
+        "title": "Enter Bone Pits",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Regal Orb",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Follow the Waypoint Edge | Lightless Passage: Well of Souls always in Top Left Corner of Zone"
+  },
+  "G2_5_2": {
+    "areaId": "G2_5_2",
+    "areaName": "The Bone Pits",
+    "act": 2,
+    "layoutClues": [
+      "Bone Pits has 4 Layout Variants and a fairly Simple Read. The Boss Arena is always opposite to the Entrance Edge. Depending on the Layout Variant it is better to stick to the Waypoint Edge or the Checkpoint Edge when searching for the Boss Room.",
+      "General Rule of Thumb is walk straigth till you reach the 'Bone Pit'. The inner Edge of the Zone that is a Pit filled with Bones. Well visible on the Minimap. From there walk around it and continue to the Far most opposite Point to Entrance to find the Boss Arena.",
+      "The Entrance of the Zone is always a Crecent Shape containing a Waypoint and a Checkpoint, then a small Funnel adorned with Banners and a massive Mastodon Skull with Tusks. Whichever Edge from the Funnel the Checkpoint is closer is the CP Edge and whichever Edge the Waypoint is closer is the WP Edge.",
+      "Depending if a Checkpoint is close or directly paralel to the Entrace at the Bone Pit we can determine the Layout Read from there.",
+      "The Boss Arena Tile is roughly paralel to the Entrance. In some Variants bit further off.",
+      "The Sun Clan Relic can drop of any Hyena Type Enemy, including the Hyena Centaurs."
+    ],
+    "decisionSteps": [
+      "Walk Straight from Funnel [No Checkpoint -> if Path Forks take WP Edge Side -> If able always move further opposite to Entrance, otherwise stick to above Rule]",
+      "Walk Straight from Funnel [Checkpoint -> if Path forks take CP Edge Side -> If able always move further opposite to Entrance, otherwise stick to above Rule]"
+    ],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 31,
+        "title": "Collect the Sun Clan Relic (can also be dropped in Mastodon Badlands)",
+        "note": "If you have not dropped it when reaching the Boss Room, 'reset at Checkpoint and kill Hyena Type Enemies till it drops.",
+        "optional": false
+      },
+      {
+        "order": 32,
+        "title": "Kill Ekbab, Ancient Steed and Iktab, the Deathlord. Collect Mastodon Tusks",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Walk straigth Opposite from Entrance through the Funnel, then stick to CP Edge and always go in that direction if you can."
+  },
+  "G2_6": {
+    "areaId": "G2_6",
+    "areaName": "Valley of the Titans",
+    "act": 2,
+    "layoutClues": [
+      "Valley of the Titans is a solved Zone with 12 Variants. The Variant can be distinguisehd by the Entrance Orientation and the Length of the Entrance Halway. There is a solved Solution for each Variant you can find here from Lundburgerr or on the Campaign Codex Discord.",
+      "Currently the Zone does not rotate or gets mirrored. So a static reading approach is viable. All 12 Variants can appear regardless of the World Seed.",
+      "The zone is roughly a big O with an outer Edge and an inner Edge. The Seals and Waypoint with the Medallion Pedestal are usualy along the outer Edges but in some Variants they can be on the inner Edge of the Zone.",
+      "The Waypoint and Medalion Pedestal are always connected by a small Tunnel to the rest of the Map.",
+      "Props to Crimson Cast for the Cheat Sheet made based on Lundburgerr Discovery.",
+      "Yellow Diamonds are seals.",
+      "Blue is Grotto Entrance.",
+      "Purple Triangle is the Waypoint.",
+      "If there's a four point star, the entrance path is long.",
+      "If you're in the curvy arrow variant, you will know.",
+      "Due to the existance of the visual Guide and the fact there are 12 Variants I will skipp writing a convoluted long Graph for now."
+    ],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "Titan Hand - Sealed Titan Grotto Entrance, unlocks after activating 3 Seals",
+      "3 Seals",
+      "1 Medallion Pedestal - +1 Charm Slot & either 30% Charm Duration or 30% Charm Charges gained if placing both Relics"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 34,
+        "title": "Activate Checkpoint at the Clasped Entry",
+        "note": "Activating the Checkpoint first is faster than walking back from the 3rd Seal",
+        "optional": false
+      },
+      {
+        "order": 35,
+        "title": "Activate the 3 Ancient Seals",
+        "optional": false
+      },
+      {
+        "order": 36,
+        "title": "Activate the Waypoint and place the 2 Clan Relics in the Medallion",
+        "note": "+1 Charm Slot and either Charm Duration or Charges gained",
+        "optional": false
+      },
+      {
+        "order": 37,
+        "title": "Enter Titan Grotto",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Random Unique"
+    },
+    "simpleRead": "Follow either Edge till you found all PoI"
+  },
+  "G2_7": {
+    "areaId": "G2_7",
+    "areaName": "The Titan Grotto",
+    "act": 2,
+    "layoutClues": [
+      "Titan Grotto is a long Rectangle Zone where you spawn in one corner and the Boss Arena is at the opposite Edge. In 3 of the 8 Layout Variants the Entrance and Boss Arena are along the same Edge. On all other Layouts the Arena is in the opposite Corner.",
+      "The Zone also contains a Titan's Sword which drops a random Lesser Rune, there is not a known Way to know its position.",
+      "At the Middlemark of the Zone 2 Bridges will have a Checkpoint and a Set of downward Stairs. The Bridges are along the Long Edge of the Zone",
+      "The zone will never do a Turn, unless you walked into a Dead End there won't be a need to walk towards the Entrance."
+    ],
+    "decisionSteps": [
+      "Follow the Checkpoint Edge [Initial Bridge Direction Dead End -> Follow the WP Edge]",
+      "Follow the Checkpoint Edge [Direction continues -> Continue]"
+    ],
+    "pointsOfInterest": [
+      "Titan's Sword - Drops a Lesser Rune",
+      "Dias of Reconing - Zalmarath drops Essence of Fire (Main Quest Item)",
+      "2 Bridges along the Long Edge of the Zone"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 38,
+        "title": "Activate Titan's Sword",
+        "note": "Drops a Random Lesser Rune",
+        "optional": true
+      },
+      {
+        "order": 39,
+        "title": "Kill Zalmarath, the Colossus. Collect the Flame Ruby",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Chance Shard"
+    },
+    "simpleRead": "Follow the Checkpoint Edge"
+  },
+  "G2_8": {
+    "areaId": "G2_8",
+    "areaName": "Deshar",
+    "act": 2,
+    "layoutClues": [
+      "Deshar is a fairly Simple Zone that is technically solved, with one Exception. The Position of the fallen Dekhara is completly random and not defined by the Layout Variant.",
+      "The Layout is split into two Sections, the Sand Passage Section and the Spire Section. The Sandpassage Section contains a Forgotten Corpse PoI which drops 1 Artificer Orb. There will always be a more or less linear path through the firs Section to the second Section. The Corpse can be along either Edge of the first Section with no clear indicator.",
+      "The Second Section contains the two other Point of Interest.",
+      "The Watchfull Twin Miniboss Encounter, 2 Vulture Rare Enemies with semi Random Modifiers. The drop a Level 28 Djinn Barya. The arena is indicated by green bile on the ground and is always at the start of the Spire Section.",
+      "The fallen Dekhara, which can be adjacent to any Spire with no clear Indicator as to which.",
+      "The Exit is always at the opposite Edge of the Entrance, usually to the Right Side of the Zone. The Opposite Edge is indicated by non Spire Buildings either forming a Line or being part of the Zone Edge. The Exit Building is the only Building with lit braziers."
+    ],
+    "decisionSteps": [
+      "Move Straitgh opposite to the Entrance [Reached Spire Section -> Look for green Bile around the Start of the Section to find Arena]"
+    ],
+    "pointsOfInterest": [
+      "Watchfull Twins - 2 Rare Vulture Miniboss Fight with semi random Mods, drops Djinn Barya",
+      "Forgotten corpse - Drops Artificer Orb",
+      "Fallen Dekhara - Drops Final Letter, can be handed to Shambrin for +2 Weapon Set & Passive Points"
+    ],
+    "notes": [
+      "Cyclon's Note: While not been able to recreate I had a Variant where the fallen Dekhara was in the far corner of the Map next to no Spire."
+    ],
+    "tasks": [
+      {
+        "order": 42,
+        "title": "Find the Fallen Dekhar. Collect Final Letter",
+        "optional": false
+      },
+      {
+        "order": 43,
+        "title": "Interact with the Unremembered Corpse",
+        "note": "Drops a Artificer's Orb",
+        "optional": true
+      },
+      {
+        "order": 44,
+        "title": "Enter Path of Mounring",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Random Lesser Rune"
+    },
+    "simpleRead": "Exit along the opposite Edge of Entrance, walk in straight Line, then check along the opposite Edge."
+  },
+  "G2_8a": {
+    "areaId": "G2_8a",
+    "areaName": "Deshar",
+    "act": 2,
+    "layoutClues": [
+      "Deshar is a fairly Simple Zone that is technically solved, with one Exception. The Position of the fallen Dekhara is completly random and not defined by the Layout Variant.",
+      "The Layout is split into two Sections, the Sand Passage Section and the Spire Section. The Sandpassage Section contains a Forgotten Corpse PoI which drops 1 Artificer Orb. There will always be a more or less linear path through the firs Section to the second Section. The Corpse can be along either Edge of the first Section with no clear indicator.",
+      "The Second Section contains the two other Point of Interest.",
+      "The Watchfull Twin Miniboss Encounter, 2 Vulture Rare Enemies with semi Random Modifiers. The drop a Level 28 Djinn Barya. The arena is indicated by green bile on the ground and is always at the start of the Spire Section.",
+      "The fallen Dekhara, which can be adjacent to any Spire with no clear Indicator as to which.",
+      "The Exit is always at the opposite Edge of the Entrance, usually to the Right Side of the Zone. The Opposite Edge is indicated by non Spire Buildings either forming a Line or being part of the Zone Edge. The Exit Building is the only Building with lit braziers."
+    ],
+    "decisionSteps": [
+      "Move Straitgh opposite to the Entrance [Reached Spire Section -> Look for green Bile around the Start of the Section to find Arena]"
+    ],
+    "pointsOfInterest": [
+      "Watchfull Twins - 2 Rare Vulture Miniboss Fight with semi random Mods, drops Djinn Barya",
+      "Forgotten corpse - Drops Artificer Orb",
+      "Fallen Dekhara - Drops Final Letter, can be handed to Shambrin for +2 Weapon Set & Passive Points"
+    ],
+    "notes": [
+      "Cyclon's Note: While not been able to recreate I had a Variant where the fallen Dekhara was in the far corner of the Map next to no Spire."
+    ],
+    "tasks": [
+      {
+        "order": 42,
+        "title": "Find the Fallen Dekhar. Collect Final Letter",
+        "optional": false
+      },
+      {
+        "order": 43,
+        "title": "Interact with the Unremembered Corpse",
+        "note": "Drops a Artificer's Orb",
+        "optional": true
+      },
+      {
+        "order": 44,
+        "title": "Enter Path of Mounring",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Random Lesser Rune"
+    },
+    "simpleRead": "Exit along the opposite Edge of Entrance, walk in straight Line, then check along the opposite Edge."
+  },
+  "G2_9_1": {
+    "areaId": "G2_9_1",
+    "areaName": "Path of Mourning",
+    "act": 2,
+    "layoutClues": [
+      "Path of Mourning is roughly in a triangle Shape with the Entrance and Exit forming the 2 Corners of the Long Edge. They are roughly paralel to each other. The Zone follows the Direction of the Overworld Position between Deshar & Path of Mourning and Path of Mourning and Spires of Deshar.",
+      "The Entrance direction will always mirror the first. And the Zone will later turn to mirror the later.",
+      "In the Middle of the zone is a Point of Interest with a couple of Rare Pots and a Miniboss dropping a LvL 8 Skill Gem. The PoI is always on a halfcircle Platform, but there is no clear indicator to identify the position. The Zone Pathing ususaly run past it."
+    ],
+    "decisionSteps": [
+      "Follow the Entrance Path [reached the opposite Edge -> Follow the Zone in the Direction of Path of Mourning to Spires of Deshar]"
+    ],
+    "pointsOfInterest": [
+      "Shifting Vases - Rare Pots and Rare Urnwalker Miniboss drops LvL 8 Skill Gem"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 45,
+        "title": "Interact with the rare Urn and kill the Urnwalkers",
+        "note": "Drops LvL 8 Uncut Skill Gem",
+        "optional": true
+      },
+      {
+        "order": 46,
+        "title": "Enter Spires of Deshar",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "simpleRead": "Follow the Zone in the Direction of the Entrance Path. When reaching the opposite Edge, turn 90° and head into the opposite Corner of the Entrance."
+  },
+  "G2_9_2": {
+    "areaId": "G2_9_2",
+    "areaName": "The Spires of Deshar",
+    "act": 2,
+    "layoutClues": [
+      "Spire of Deshar is a Grid made up of Towers connected by Bridges. The Grid consist of 7 Rows and 12 Columns. A tower Tile can be small or large.",
+      "The Boss Arena Entrance is always on Row 1 and the Arena is in Row 2 diagonal Top of the Entrance.",
+      "Any Large Tower tile can be the Sisters of Garukhan Point of Interest. However the Sisters of Garukhan follow a subset of rules. [Big Props to fireMCG from the Campaign Codex Discord for discovering the Ruleset of the Zone]",
+      "It cannot spawn on the outline of the Grid",
+      "It can only spawn on even numbered Columns and odd numbered Rows (Entrance & Boss Arena Entrance Row is Row 1)",
+      "The Entrance Tile is 2 Columns wide and blocks the Sisters PoI on Column 2.",
+      "The PoI consists of 1 Large Tower + 4 adjacent Small Towers to the 4 cardinal Directions. The Top and Left & Bottom Tower are diagonally connected and the Bottom and Right Tower connect to the Center Tower. Forming a G Shape",
+      "The small Towers can only be diagonally connected outside of the Center Tower",
+      "The PoI can be in the lower or upper half of the Zone",
+      "Given this Ruleset for the PoI and the Boss Arena the optimal Way to run the Zone is as follows:"
+    ],
+    "decisionSteps": [
+      "Move to opposite Edge along Row 1",
+      "diagonal Split Path: 50/50 on up/down unless Indicator for Sister PoI -> Take next Split Path back to Row 1",
+      "Found Arena [Sister PoI not found yet -> backtrack into the Zone check 2 Rows above and below Entrance Row]"
+    ],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 47,
+        "title": "Interact with the Sisters of Garukhan",
+        "note": "+10% Lightning Res",
+        "optional": false
+      },
+      {
+        "order": 48,
+        "title": "Kill Tor Gul, the Defiler",
+        "note": "Drops LvL 8 Uncut Skill Gem",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Gemcutter's Prism",
+      "priority": "Recommended, Force"
+    },
+    "simpleRead": "Entrance and Boss Arena Entrance are horizontal paralel to each other."
+  },
+  "G2_town": {
+    "areaId": "G2_town",
+    "areaName": "The Ardura Caravan",
+    "act": 2,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 3,
+        "title": "Talk to the NPCs. Travel to Mawdun Quarry",
+        "optional": false
+      },
+      {
+        "order": 7,
+        "title": "Travel to Halani Gates",
+        "optional": false
+      },
+      {
+        "order": 9,
+        "title": "Talk to Risu, then Asala. Travel to Traitor's Passage",
+        "optional": false
+      },
+      {
+        "order": 13,
+        "title": "Talk to Zarka. Travel to Keth",
+        "note": "Zarka Rewards a LvL 2 Uncut Support Gem",
+        "optional": false
+      },
+      {
+        "order": 22,
+        "title": "Talk to Zarka. Travel to Trial of the Sekhemas",
+        "note": "Zarka Rewards a LvL 2 Uncut Support Gem",
+        "optional": false
+      },
+      {
+        "order": 24,
+        "title": "Travel to Mastodon Badlands",
+        "optional": false
+      },
+      {
+        "order": 33,
+        "title": "Talk to Zarka. Travel to Valley of Titans",
+        "note": "Zarka Rewards a LvL 2 Uncut Support Gem",
+        "optional": false
+      },
+      {
+        "order": 40,
+        "title": "Talk to Zarka and collect the Horn of the Vastiri. Travel to Halani Gates",
+        "note": "Zarka Rewards a LvL 2 Uncut Support Gem",
+        "optional": false
+      },
+      {
+        "order": 41,
+        "title": "Activate the Horn at the front of the Ardura Caravan. Travel to Deshar",
+        "optional": false
+      },
+      {
+        "order": 49,
+        "title": "Talk to Shambrin(Give Letter). Travel to Dreadnought",
+        "note": "+2 Weapon Set & Passive Points",
+        "optional": false
+      },
+      {
+        "order": 52,
+        "title": "Talk to the Hooded One twice. Talk to Asala to Travel to Act 3",
+        "optional": false
+      }
+    ],
+    "townNpcs": [
+      {
+        "npc": "Zarka",
+        "role": "Una sells Wands,Sceptres,Foci, Jewellery & Flasks."
+      },
+      {
+        "npc": "Shambrin",
+        "role": "Shambrin sells Armour & Weapons."
+      },
+      {
+        "npc": "Risu, Faridun Defector",
+        "role": "Risu offers Gambling. · Unlocks after freeing her in Mawdun Mine"
+      },
+      {
+        "npc": "Hooded One",
+        "role": "The Hooded One allows Respecilisation and Identifies Items"
+      },
+      {
+        "npc": "Sekhema Asala",
+        "role": "Quest Progression"
+      }
+    ]
+  },
+  "G3_1": {
+    "areaId": "G3_1",
+    "areaName": "Sandswept Marsh",
+    "act": 3,
+    "layoutClues": [
+      "Sandswept Marsh has the unique Property of having dungeon based AND tile based terrain generation. The first Pathlike Section is the Dungeon Part mimicing dungeon corridors and the second section, the sand into jungle transition section is tile based. Noticable by its open tile terrain.",
+      "Another important Information about the Zone is, that the Orok Campfire and the Town Entrance are always in opposite Corners of the Jungle Section. And that the Hanging Tree and Rootdredge mark the middlepoint of Dungeon Section. There is no correlation between the Midpoint PoIs and the Exit Tile."
+    ],
+    "decisionSteps": [
+      "Move zone inwards paralel to Entrance Tile [Reach Jungle Area -> Find nearest Corner]"
+    ],
+    "pointsOfInterest": [
+      "Rootdrege - LvL 9 Skill Gem",
+      "Hanging Tree - Random Magic Ring",
+      "Orok Campfire - 2 Rares guarding a Rare Chest with a guranteed Lesser Jeweller Orb Drop"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 1,
+        "title": "Kill Rootdredge",
+        "note": "Drops LvL 9 Uncut Skill Gem",
+        "optional": true
+      },
+      {
+        "order": 2,
+        "title": "Kill the 2 Rares at the Orok Campfire",
+        "note": "Rare Basket drops Lesser Jeweller's Orb",
+        "optional": true
+      },
+      {
+        "order": 3,
+        "title": "Interact with Cropse at Hanging Tree",
+        "note": "Drops Random Magic Ring",
+        "optional": true
+      },
+      {
+        "order": 4,
+        "title": "Enter Ziggurat Encampment",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 3 Support Gem",
+      "priority": "Recommended, force"
+    },
+    "simpleRead": "Follow Paralel to the Entrance Tile zone Inwards till you reach the Jungle Section. The Exit is in one Corner and the Orok Campfire is in the opposite Corner."
+  },
+  "G3_10_Airlock": {
+    "areaId": "G3_10_Airlock",
+    "areaName": "The Temple of Chaos",
+    "act": 3,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 21,
+        "title": "Activate Waypoint then return to Chimeral Wetlands",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G3_11": {
+    "areaId": "G3_11",
+    "areaName": "Apex of Filth",
+    "act": 3,
+    "layoutClues": [
+      "The Apex of Filth is a worn down Variant of Aggorat, follow the Zone until you find the Checkpoint. After the checkpoint the Zone opens in to a bigger Square with the Boss in either Top Corner. Follow either Outer Edge until reaching the Top End of the Zone and check the Corners for the Boss Fight."
+    ],
+    "decisionSteps": [
+      "Follow the Zone [CP -> Follow either Edge]"
+    ],
+    "pointsOfInterest": [
+      "Bubbling Respite - Hand in Red, Blue and Green Mushroom for a Life and Mana Flask",
+      "Queen of Filth - Drops Golden Idol required to unlock next Zone"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 37,
+        "title": "Kill Queen of Filth and Collect Temple Door Idol",
+        "optional": false
+      },
+      {
+        "order": 38,
+        "title": "Checkpoint to Waypoint, then WP to Drowned City",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Vaal Orb"
+    },
+    "simpleRead": "First two Tiles are always the same, then Zone splits into 2 Paths and Queen of Filth is in a random Corner along the opposite Edge. Follow either Edge to find the Boss."
+  },
+  "G3_12": {
+    "areaId": "G3_12",
+    "areaName": "Temple of Kopec",
+    "act": 3,
+    "layoutClues": [
+      "The Temple of Kopec consist of 3 Layers with the 3rd one being the Boss Arena. On the first Layer the Staircase is always in a random Corner, there is no Enviromental Clue as to which one has the Staircase.",
+      "The Second Floor has the Staircase ALWAYS one the Side blocked by a Tear in the floor connecting to the Wall. The Gap is jumpable with any Movement Skill. Alternative move along the Inner Edge till you can move into that Corner."
+    ],
+    "decisionSteps": [
+      "Check one Corner [No Staircase -> Reset at Checkpoint]",
+      "Check one Corner [Staircase -> Follow along inner Edge to find 2nd Staircase]"
+    ],
+    "pointsOfInterest": [
+      "Ketzuli - Unlocks Roleplay Section to activate Time Travel Portal"
+    ],
+    "notes": [
+      "Cyclon's Note: I prefer to check behind the CP first, others like to go directly through the middle."
+    ],
+    "tasks": [
+      {
+        "order": 41,
+        "title": "Kill Ketzuli, High Pirest of the Sun",
+        "note": "Drops LvL 11 Skill Gem. Portal",
+        "optional": false
+      },
+      {
+        "order": 42,
+        "title": "Summon Alva, Place Portal. 'Interact' Dialog Option",
+        "note": "Leave via Portal once the Platform starts moving and Quest State updates",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 11 Spirit Gem"
+    },
+    "simpleRead": "Follow along the Edge till you find the Stairs to next Layer."
+  },
+  "G3_14": {
+    "areaId": "G3_14",
+    "areaName": "Utzaal",
+    "act": 3,
+    "layoutClues": [
+      "Utzaal is the prime Version of Drowned City. While the rules of Drowned City can be applied here, it is way simpler to just follow the Road and take Turns towards the Ambush / Viper Arena when the Road Forks. After the Viper Fight check if Bottom Right is a Dead End, if it isn't follow it."
+    ],
+    "decisionSteps": [
+      "Follow the Road [Road forks, but no down -> take the Right Path]",
+      "Follow the Road [Road forks -> take the down Path]",
+      "Follow the Road [Viper Fight -> Check if Bottom Right is Dead End]"
+    ],
+    "pointsOfInterest": [
+      "Viper - Blocks Passage towards next Zone"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 44,
+        "title": "Kill Viper Napuiatzi",
+        "note": "Drops LvL 3 Uncut Support Gem and LvL 11 Uncut Skill Gem",
+        "optional": false
+      },
+      {
+        "order": 45,
+        "title": "Enter Aggorat",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Random Jewel"
+    },
+    "simpleRead": "Follow the Road!"
+  },
+  "G3_16": {
+    "areaId": "G3_16",
+    "areaName": "Aggorat",
+    "act": 3,
+    "layoutClues": [
+      "The Aggorat is the prime Version of Apex of Filth. To get to the first Checkpoint it is recommended to have audio enabled and listen to the Chanting, alternative have Audio to Text Output and keep an Eye on Chat to notice when getting close to the first Checkpoint. The Entrance Tile has always 3 Dead End and one Corner that connects into the next Section leading up to the Plaza where the Vaals are chanting Atziris Name.",
+      "After reaching the Checkpoint you can find the Blood Sacrifice along either Edge in the first Alcove. They are in a direct diagonal Line from the Chokepoint. There is no enviromental Clue as to which Side contains the PoI.",
+      "The Exit is paralel to the Checkpoint at the opposite Edge. You can walk past the initial blockage and then straight up to find the Exit."
+    ],
+    "decisionSteps": [
+      "Follow Zone till you hear Chanting -> Follow Chanting to find CP -> Move around Blockage then head straight upwards to find Exit",
+      "Return to CP and follow outer Edge to check for Alcove along either Edge [Found no Alcove -> Return to CP and follow outer Edge to check for Alcove along either Edge]",
+      "Return to CP and follow outer Edge to check for Alcove along either Edge [Found Alcove -> Complete the Blood Sacrifice]"
+    ],
+    "pointsOfInterest": [
+      "Blood Sacrifice - +2 Weapon Set and Passive Point"
+    ],
+    "notes": [
+      "How to find the Heart: To complete the Blood Sacrifice, you have to find the Heart which drops of 1 type of Gargantuans. If you do not get the Heart randomly dropped, target farm Gargantuans in the 2nd Section of Aggorat. It contains only the type of Gargantuans that can drop the heart."
+    ],
+    "tasks": [
+      {
+        "order": 45,
+        "title": "Collect the Sacrifical Heart (Drops from Vaal Goliaths in Utzaal and Aggorat)",
+        "note": "This might take several 'Reset at Checkpoint'. Best done at the Middle Checkpoint",
+        "optional": false
+      },
+      {
+        "order": 45,
+        "title": "Place Heart and Sacrifical Dagger at Sacrificial Altar",
+        "note": "+2 Weapon Set & Passive Points",
+        "optional": false
+      },
+      {
+        "order": 45,
+        "title": "Enter Black Chambers",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 11 Skill Gem"
+    },
+    "simpleRead": "Listen to the Chanting till you reach the first Checkpoint, from there the Exit is direct opposite to the Entrance and the Blood Sacrifice to either Side."
+  },
+  "G3_17": {
+    "areaId": "G3_17",
+    "areaName": "The Black Chambers",
+    "act": 3,
+    "layoutClues": [
+      "The final Zone of Act 3 is a big rectangle. There is minimal Difference between the left and right Side of the Zone. The big rectengular Zone is made up of 3 Sections connected by Bridges with a Checkpoint between the 2nd and 3rd Section.",
+      "The Sections themself are a mix of connected Rooms and Floors. There are no Point of Interest outside the Doryani Boss Fight in this Area."
+    ],
+    "decisionSteps": [
+      "Stick to Either Side and move Upwards whenver you can -> When reaching a Fork take Path to stay roughly paralel to Bridge [Reached 3rd Section -> Move Zone Inwards paralel to Entrance to find Doryani Arena]"
+    ],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 46,
+        "title": "Kill Doryani, Royal Thaumaturge",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Vaal Orb"
+    },
+    "simpleRead": "Move towards the opposite Edge from the Entrance to find Doryani"
+  },
+  "G3_2_1": {
+    "areaId": "G3_2_1",
+    "areaName": "Infested Barrens",
+    "act": 3,
+    "layoutClues": [
+      "Infested Barrens has great Enviromental Tells to follow and identify the location of the Exits. The Troubled Camp is always bordering both the Jungle and the Hive Section of the Map, which forces it to be either near the Waypoint at the first Jungle Section of the Map or near the Chimera Wetlands Exit. The Ground will clearly transition from Jungle plant overgrown Terrain to barren Hive Stone Terrain. To differentiate between the Azak Bog and the Chimeral Wetlands exit. The Azak Bog Exit is always in a small chokepoint Entrance while the Transition around Chimeral Wetland is a wide open one.",
+      "Hive Transition",
+      "Swamp Transition",
+      "Jungle Transition"
+    ],
+    "decisionSteps": [
+      "Follow the Zone to Find WP [Found WP -> Move zone Inwards till you reach the Hive Section]"
+    ],
+    "pointsOfInterest": [
+      "Larva Hollow - Rare Enemie with several Minions",
+      "Troubled Camp - Normal 'Chest' drops guranteed Rare Boots"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 11,
+        "title": "Activate Waypoint",
+        "optional": false
+      },
+      {
+        "order": 12,
+        "title": "Troubled Camp",
+        "note": "Camp is attacked by 2 Rare Beasts. Great Spot to hunt for Companion. Keep 'Reset at Checkpoint', but DO NOT kill. They won't respawn if killed.",
+        "optional": true
+      },
+      {
+        "order": 13,
+        "title": "Enter Chimeral Wetlands",
+        "optional": false
+      },
+      {
+        "order": 15,
+        "title": "Enter Azak Bog",
+        "optional": false
+      },
+      {
+        "order": 29,
+        "title": "Place Large Soul Core and Enter Matlan Waterways",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Follow Zone till you reach the Waypoint. From there head Zone inwards to the Hive Section of the Zone. In the Hive Section follow the Edge to find all PoIs and Exits."
+  },
+  "G3_2_2": {
+    "areaId": "G3_2_2",
+    "areaName": "The Matlan Waterways",
+    "act": 3,
+    "layoutClues": [
+      "Matlan Waterways is a huge linear Zone with only ever one path forward, but a lot of snaking around. The first Section has some shortcuts from checkpoint to next checkpoint if you die. At the first Checkpoint is a Shaman's Hut, which contains a Rare that drops a guranteed Rare Staff."
+    ],
+    "decisionSteps": [
+      "Follow the Path -> Pull Level [Path continues forward -> Follow the Path]",
+      "Follow the Path -> Pull Level [Dead End -> Backtrack to last Splitpoint, where other Path was blocked by Water]"
+    ],
+    "pointsOfInterest": [
+      "Shaman's Hut - Rare Staff",
+      "Canal Lever - Main Quest Progression"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 30,
+        "title": "Activate Canal Lever then Portal to Town",
+        "note": "Portal first next to Lever. Then Activate Lever. Spam Click Portal as Animation Ends to leave Zone before Map opens",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 10 Spirit Gem",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Very large Snaking Linear Zone. Follow the Path from Lever to Lever."
+  },
+  "G3_3": {
+    "areaId": "G3_3",
+    "areaName": "Jungle Ruins",
+    "act": 3,
+    "layoutClues": [
+      "Jungle Ruins has several Layouts that can be categorized. In total there are 11 Layouts, although not all have yet been discovered due to Town Orientation currently being forced. If the Town Orientation is diffrent from previous Leagues, some rules might no longer apply.",
+      "There are 4 known North West Exit Layouts and 6 North East Exit Layouts. They can be further identified based on the Initial Zone Shape and Edges. The Starting Tile always has a Tip and a Wiggle Part along the Edge. Depending which Side has the Tip we can further identify the Layout. The final identification is based on the following Terrain. Noticably the Venom Crypt Entrance has 2 to 3 Possible Spots for each Variant.",
+      "The Graph is split into two for easier readability. Top Left Exit & Tip Left Edge",
+      "Top Right Exit"
+    ],
+    "decisionSteps": [
+      "Move Up till you hit an Edge [Split Path to the Right -> Follow Upper split Path till Zone opens again -> Move Up to find Camp -> Follow outer Edge till Exit CP -> Follow outer Edge till Jungle Grave -> Return to Exit CP and move down to find Silverfist -> Crypt WP should been near Travel Path]",
+      "Move Up till you hit an Edge [Single Path to the Right -> Follow Outer Edge Left]",
+      "Move Up till you hit an Edge [forced to go Left -> Follow the Edge Left to find Camp -> Follow Edge]",
+      "Move Up till you hit an Edge [found Silverfist -> Move up to find Exit CP -> Follow outer Edge Left to find Jungel Grave -> Return to Silverfist CP and move Up to find Camp]",
+      "Check Tip orientation [Tip Left -> Check Top-Left Corner near Entrance]",
+      "Check Tip orientation [Tip Right -> Check Left Edge of Entrance]"
+    ],
+    "pointsOfInterest": [
+      "Mighty Silverfist - 2 Weapon Set and Passive Skill Points",
+      "Jungle Grave - Rare Belt after quick Dialog",
+      "Troubled Camp - White 'Chest' drops guranteed Rare Gloves and Weapon Vendor"
+    ],
+    "notes": [
+      "Complex Zone Read: Due to having 11 Variants, all Variants being able to be mirrored AND the Zone not respecting overworld zone Connections, learning this Zone is currently not recommended beyond the Simple Rule. Once Overwolrd Orientation and Zone Exit align 100% of the Time the Graphs below apply with the exception of mirroring, which will be fixed in a future itteration. Additional Layout Images will also be added in the future."
+    ],
+    "tasks": [
+      {
+        "order": 6,
+        "title": "Kill Mighty Silverfist",
+        "note": "+2 Weapon Set & Passive Points",
+        "optional": false
+      },
+      {
+        "order": 7,
+        "title": "Interact with the Ravaged Corpse and Summon Servi",
+        "note": "Servi rewards a Rare Belt",
+        "optional": true
+      },
+      {
+        "order": 8,
+        "title": "Enter Venom Crypts",
+        "optional": false
+      },
+      {
+        "order": 10,
+        "title": "Enter Infested Barrens",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Orb of Alchemy"
+    },
+    "simpleRead": "The Exit is always in the same Orientation as Infested Barrens to Jungle Ruins and the Silverfist Bossfight is near the Exit. Due to Zone & Overworld Alignment Bugs, assume the Exit is opposite to Entrance at League Start! The other PoI are along the outer Edge of the Zone. Use the Brush Technique from Cemetery of the Eternals to find them"
+  },
+  "G3_4": {
+    "areaId": "G3_4",
+    "areaName": "The Venom Crypts",
+    "act": 3,
+    "layoutClues": [
+      "Venom Crypt is a maze like overgrown Crypta that follows roughly one rule. The Entrance and the Corpse are roughly paralel to each other. There is no clear enviromental Tell if the Corpse is horizontal or vertical paralel to the Entrance. The best aproach is to follow an Edge. Luckily we can determine which Edge to follow based on how many Connections the starting Tile has.",
+      "If the Starting Tile only connects opposite to the Entrance the Entrance is on the outer Edge and the Corpse is guranteed in the Center of the Zone. If the Starting Tile has two to three Connections, we can not determine if its on the outer Edge or inner Edge. We have to follow the Entrance Edge in either Direction until we find the Corpse. We do know that in this case the Starting Tile and Corpse Tile are always along the same Edge."
+    ],
+    "decisionSteps": [
+      "Check Both Sides of the Entrance [At least one Side isn't a Dead End -> Follow the Edge of the Entrance to find the Corpse]",
+      "Check Both Sides of the Entrance [Both are Dead Ends -> Follow the opposite Edge of Entrance to find the Corpse]"
+    ],
+    "pointsOfInterest": [
+      "Venom Drought - Side Quest Item for Permanent Buff",
+      "Priesthood Crypta - Rare Chest guarded by Snake Type Enemies"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 9,
+        "title": "Find the Serpent Priestess Corpse and Collect Corpse-snake Venom",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Magic Ring"
+    },
+    "simpleRead": "Follow Entrance Edge, if both Sides are Dead End, follow opposite Edge to Entrance instead."
+  },
+  "G3_5": {
+    "areaId": "G3_5",
+    "areaName": "Chimeral Wetlands",
+    "act": 3,
+    "layoutClues": [
+      "Chimeral Wetlands has 40 different Layouts and no clear Enviromental Tells at the Entrance to tell which one it is. The only rough rules for the zone we have right now are:",
+      "If The Trial of Chaos is left of Jiquani's Machinarium on the Overworld, we expect the Machinarium Entrance to be along the Top Edge towards the right Side.",
+      "The Trial of Chaos is always facing North",
+      "The Boss Arena including the Checkpoint Tile infront of it is always facing Left right now due to Act 3 'static' overworld"
+    ],
+    "decisionSteps": [
+      "Follow along the Left Edge [Found Boss Arena -> Continue to follow the Edge]",
+      "Follow along the Left Edge [Found Trial of Chaos -> Return to Entrance and follow Right Edge]"
+    ],
+    "pointsOfInterest": [
+      "Ravaged Camp - Rare Chest containing guranteed Rare Helmet",
+      "Toxic Bloom - Rare Plant Beast drops magic Amulet",
+      "Machinarium Entrance - Blocked till Xyclucian (Chimera) is defeated, also drops Zone LvL 40 Inscribed Ultimatum and a LvL 9 Skill Gem"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 14,
+        "title": "Activate Waypoint then return to Infested Barrens",
+        "optional": false
+      },
+      {
+        "order": 19,
+        "title": "Loot Chest in Ravaged Camp",
+        "note": "The Camp contains 2 Magic and 1 Rare Chest",
+        "optional": true
+      },
+      {
+        "order": 20,
+        "title": "Enter Temple of Chaos",
+        "optional": false
+      },
+      {
+        "order": 22,
+        "title": "Kill Xyclucian, the Chimera then enter Jiquani's Machinarium",
+        "note": "Drops a Inscribed Ultimatum and LvL 9 Uncut Skill Gem",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 9 Skill Gem"
+    },
+    "simpleRead": "Follow the Left Edge of the Zone till you find all Exits and PoIs"
+  },
+  "G3_6_1": {
+    "areaId": "G3_6_1",
+    "areaName": "Jiquani's Machinarium",
+    "act": 3,
+    "layoutClues": [
+      "To unlock the 2nd Secion find the Soul Core in either Corner of the first Section. There is no clear Tell for where it is.",
+      "Jiquani's Machinarium has a very simple Read for the Main Exit, but no clear Tell for the Blackjaw Boss Fight. To find the Exit simply follow along or paralel to the Main Tunnel. The Blackjaw Boss Arena is in either top Corner of the Zone. The Best Enviromental Tell, which is about 80% accurate, we have is: The Arena is in the Corner of the Last Turn of the Main Tunnel before the first Blockage.",
+      "If the Tunnel is taking a Left and then a Right Turn, we expect the Arena to be in the top Right Corner. If it is just a Left Turn, then we would expect the Arena in the Left Corner.",
+      "The Small Soul Cores are distributed across the Ruined Rooms making up the 2nd Section. There are 4 Soul Cores in Total, altough you can only use a maximum of 3. It is highly recommended to use a Loot Filter with a distinct Quest Item Drop Sound."
+    ],
+    "decisionSteps": [
+      "Follow along the Main Tunnel to find Sanctum Exit [Left Turn before 1st Blockage -> Expect Blackjaw to be in Top Left Corner]",
+      "Follow along the Main Tunnel to find Sanctum Exit [Right Turn before 1st Blockage -> Expect Blackjaw to be in the Top Right Corner]"
+    ],
+    "pointsOfInterest": [
+      "Blackjaw - 10% Fire Resistance Permanent Buff",
+      "Treasure Room - Gold Piles & Rare Chest"
+    ],
+    "notes": [
+      "Definitiv's Note: DO NOT RESET AT CHECKPOINT IN THIS ZONE WHiLE CARRYING A SOUL CORE! The Soul Cores are considered Local Quest Items and will drop upon Players Death or Resetting at Checkpoint. Only by placing them in their Socket will the Quest State update and Death / Reset won't reset the progression."
+    ],
+    "tasks": [
+      {
+        "order": 23,
+        "title": "Kill Blackjaw, the Remnant",
+        "note": "+10% Fire Resistance Perm. Buff",
+        "optional": false
+      },
+      {
+        "order": 24,
+        "title": "Loot Chest in Supply Room",
+        "note": "Supply Room contains 3 Rare Chests. Requires an additional Small Soul Core",
+        "optional": true
+      },
+      {
+        "order": 25,
+        "title": "Enter Jiquani's Sanctum",
+        "note": "You need a Total of 3 Small Soul Cores. 1 in the First Section, 2 in the Second. 1 for Progression and 1 for Blackjaw Side Room",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Artificer's Orb",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Follow along the Main Tunnel to find the Exit to Jiquani's Sanctum. Whenever the Path is blocked use a Movement Jump Skill to pass through the Blockage or move Paralel to the Main Tunnel. There are 4 Soul Cores in the 2nd Section of the Zone, you only need 2. Find them in the Maze Parts of the 2nd Section. Blackjaw Side Arena is either in the Top Left or Top Right Corner of the Zone."
+  },
+  "G3_6_2": {
+    "areaId": "G3_6_2",
+    "areaName": "Jiquani's Sanctum",
+    "act": 3,
+    "layoutClues": [
+      "Jiquani's Sanctum is a massive Zone where you actualy only have to discover about 40% of the Zone to complete all Objectives inside. Follow the Square Icons on the Ground towards the Generators and activate the Checkpoints. Clear around one of the two Generators in a Square Area and reset at Checkpoint to respawn Soul Cores until they spawn in reach.",
+      "The Middle Section contains a non itemizable Vaal Orb, however it is not guranteed to be connected to the other Side and as such it is recommended to return to Entrance to path towards the 2nd Generator after finding the first."
+    ],
+    "decisionSteps": [
+      "Follow the Path to first Generator -> Clear Area Around the Generator -> Reset at Checkpoint till ! Quest Icon near Generator, activate 1st Generator -> Return to entrance and find 2nd Generator -> Repeat Respawn at 1st Generator till Quest Icon near it -> Return to 2nd Generator and activate it -> Return to Entrance and fight Zicaotl"
+    ],
+    "pointsOfInterest": [
+      "Large Soul Core - Zicaotl Boss fight dropping Large Soul Core and LvL 10 Skill Gem Paquate's Mechanism - Non Itemizable Vaal Orb"
+    ],
+    "notes": [
+      "Definitiv's Note: DO NOT RESET AT CHECKPOINT IN THIS ZONE WHiLE CARRYING A SOUL CORE! The Soul Cores are considered Local Quest Items and will drop upon Players Death or Resetting at Checkpoint. Only by placing them in their Socket will the Quest State update and Death / Reset won't reset the progression."
+    ],
+    "tasks": [
+      {
+        "order": 26,
+        "title": "Find 2 Medium Soul Cores and activate Generators",
+        "note": "After activating 2nd Generator. Checkpoint to Boss Room. Then activate Checkpoint and 'Reset at Checkpoint' to skip waiting for Energy to reach Boss Room.",
+        "optional": false
+      },
+      {
+        "order": 27,
+        "title": "Kill Zicoatl, Warden of the Core and Collect Large Soul Core",
+        "note": "Drops Large Soul Core and LvL 10 Uncut Skill Gem",
+        "optional": false
+      },
+      {
+        "order": 28,
+        "title": "WP to Infested Barrens",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb"
+    },
+    "simpleRead": "Follow the squared Symbols on the ground to the Generators. Clear the Area around one Generator and reset at Checkpoint till Medium Soul Core Quest Icon appears. Place Soul Core in Generator and repeat for 2nd Generator."
+  },
+  "G3_7": {
+    "areaId": "G3_7",
+    "areaName": "The Azak Bog",
+    "act": 3,
+    "layoutClues": [
+      "The Ignaduk Boss Fight in the Azak Bog is always in the deepest Quadrant of the Zone. In most cases the Boss Arena is along the Outside Edge, however in 1 Variant the Boss Arena is facing inwards. It is identifiable by the Flameskin Ritual being along the outer Edge of the Zone. The Burning Man is always at the Middlemark of the Map. The best way to aproach the Zone is to move Zone inwards until you found the Flameskin Ritual or the furthest Point, then walk along the Outer Edge in the deepest Quadrant till you find the Boss Arena."
+    ],
+    "decisionSteps": [
+      "Move Zone Inwards till Flameskin Ritual [Flameskin Ritual in Center -> Traverse Outer Edge in deepest Quadrant for Boss]",
+      "Move Zone Inwards till Flameskin Ritual [Flameskin Ritual at Edge -> Boss in deepest Quadrant Zone inwards]"
+    ],
+    "pointsOfInterest": [
+      "Flameskin Ritual - temporary Buff 25% Rarity and Fire Resistance",
+      "Ignaduk - +30 Spirit and LvL 13 Spirit Gem + Ignaduk's Spear (Charm Quest Reward)"
+    ],
+    "notes": [
+      "Definitiv's Note: Resetting at the Checkpoint at the Flameskin Ritual is a great Source of Experience. Do not complete the Ritual, just kill the enemies and 'reset at Checkpoint'. We get 3-4 Packs of Enemies with decent odds of Blue or Rare Packs."
+    ],
+    "tasks": [
+      {
+        "order": 16,
+        "title": "Activate the Ritual totems at the Flameskin Ritual",
+        "note": "Ritual grants 25% Fire Resistance and 25% Item Rarity. Alternative 'Reset at Checkpoint' to farm Enemies here for Loot + Experience.",
+        "optional": true
+      },
+      {
+        "order": 17,
+        "title": "Kill Ignadgduk and Collect Gemrot Skull + Ignaduk's Ghastly Spear",
+        "note": "+30 Spirit and LvL 10 Uncut Skill Gem",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Random Rune"
+    },
+    "simpleRead": "The Ignaduk Boss Fight is always at the deepest Quadrant into the Zone, expect the Boss Arena in the furthest Corner of the Zone."
+  },
+  "G3_8": {
+    "areaId": "G3_8",
+    "areaName": "The Drowned City",
+    "act": 3,
+    "layoutClues": [
+      "The Drowned City is a mazelike Area where the exit to both the Molten Vault and Apex of Filth are connected to the Entrance by a long Road. The exact Location of both Exits can be determined by the Alignment of the Road in the first 2 Sections of the Zone.",
+      "Major Props to the Campaign Codex Discord, specifically to Angormus & GuyThatDies for the defined Read and Crimson Cast & Drayna for the visualisation",
+      "The Units can be easily measured by the Pillars on the Minimap , each Pillar is 1 Unit Away from the next Pillar.",
+      "To figure out the Apex of Filth Exit the following Parameters are important",
+      "A: Distance from Blockage to Canal Bridge",
+      "B: Distance from Canal Bridge to Height of Checkpoint2",
+      "C: Horizontal Distance between Checkpoint 1 and 2",
+      "D: Location near Checkpoint 2 is either a dropdown to a Water Canal or a raised Wall",
+      "The Molten Vault Exit can be determined based on the Location of the Apex of Filth Exit. Left-L -> Vault Right Left-R -> Vault Back Middle -> Vault Left",
+      "Right 6-3 -> Vault Back Right 6-5 -> Vault Left"
+    ],
+    "decisionSteps": [
+      "If A=8 [Yes -> Exit is Left]",
+      "If A=8 [No -> If B < A]"
+    ],
+    "pointsOfInterest": [
+      "Shinys - Idols selling for Gold in SideRooms across the Zone",
+      "Ambush - Several Normal and Magic Crawlers ambush the player"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 32,
+        "title": "Activate Waypoint",
+        "optional": false
+      },
+      {
+        "order": 33,
+        "title": "Find Entrance to Molten Vault, Summon + Talk to Oswald, then Enter Molten Vault",
+        "optional": false
+      },
+      {
+        "order": 36,
+        "title": "Enter Apex of Filth",
+        "optional": false
+      },
+      {
+        "order": 39,
+        "title": "Enter Town",
+        "note": "Returning to Town via Waypoint in Drowned City is faster than walking down the Stairs",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 3 Support Gem",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Follow the Road! Across a Bridge, then till it turns 90° to the Open Section with the Drowned Crawler Ambush. The Exit is at the End of the Road behind the Crawler Ambush. Along the Top or Right Edge."
+  },
+  "G3_9": {
+    "areaId": "G3_9",
+    "areaName": "The Molten Vault",
+    "act": 3,
+    "layoutClues": [
+      "The Molten Vault is a small Layout of connected Rooms and Pathways. Currently all Variants start along the Left Edge and extends towards the Right. There are 2 Checkpoints along the Top Edge and one at the Boss Entrance.",
+      "Continue to follow the path and take a Turn into the direction the Zone extends too whenever a split path is offered until reaching the Right Edge."
+    ],
+    "decisionSteps": [
+      "Follow the Path [Split Path -> take a 90° turn]"
+    ],
+    "pointsOfInterest": [
+      "Mektul - Unlocks 3 to 1 Reforging"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 34,
+        "title": "Kill Mektul, the Forgemaster. Collect Hammer of Kamasa.",
+        "optional": false
+      },
+      {
+        "order": 35,
+        "title": "Checkpoint to Entrance, then return to Drowned City",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Random Unique"
+    },
+    "simpleRead": "Snakelike Linear Layout, Follow the Path knowing that it will move up and down until you reach the End."
+  },
+  "G3_town": {
+    "areaId": "G3_town",
+    "areaName": "Ziggurat Encampment",
+    "act": 3,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 5,
+        "title": "Talk to Alva & Oswald. Enter Jungle Ruins",
+        "optional": false
+      },
+      {
+        "order": 18,
+        "title": "Talk to Servi then WP to Chimeral Wetlands",
+        "note": "Servi rewards Permanent Buff for Snake Venom and Ailment Charm for Ghastly Spear",
+        "optional": false
+      },
+      {
+        "order": 31,
+        "title": "Walk down the Stairs, talk to Alva, then enter Drowned City",
+        "optional": false
+      },
+      {
+        "order": 40,
+        "title": "Place Temple Door Idol and enter Temple of Kopec",
+        "optional": false
+      },
+      {
+        "order": 43,
+        "title": "Enter Gateway, then Enter Utzaal",
+        "optional": false
+      },
+      {
+        "order": 47,
+        "title": "Talk to Doryani in Past. Talk to Alva to Leave to Act 4",
+        "optional": false
+      }
+    ],
+    "townNpcs": [
+      {
+        "npc": "Servi",
+        "role": "Servi sells Wands,Sceptres,Foci, Jewellery & Flasks."
+      },
+      {
+        "npc": "Oswald",
+        "role": "Oswald sells Armour & Weapons."
+      },
+      {
+        "npc": "Alva",
+        "role": "Alva offers Gambling."
+      },
+      {
+        "npc": "Hooded One",
+        "role": "The Hooded One allows Respecilisation and Identifies Items"
+      },
+      {
+        "npc": "Doryani",
+        "role": "Allows Travel to Act 4 · Unlocks after defeating him in the Past"
+      }
+    ]
+  },
+  "G4_10": {
+    "areaId": "G4_10",
+    "areaName": "The Excavation",
+    "act": 4,
+    "layoutClues": [
+      "Excavation consist of 3 Sections 2 Large Rectengular ones and one Diamond or Square Shaped in the Middle. The Entrance to the Middle Section from the first is always in the opposite Corner of the Rectangle to the Entrance. The Exit in the middle Section is also always opposite. The Boss Arena in the Last Section is across either Edge of the Opposite Corner to the Entrance.",
+      "The Algorithm is from REEEHEEE from the Campaign Codex Discord. Visit the Discord for the full Explanation TL;DR: Start by going left/up whenever possible. At the diamond hub, the rule is simple: in ~95% of runs, leave it in the opposite direction you entered from (right in → left/up, left in → right/up), since the boss is almost always above the diamond. In the remaining ~5%, the boss is horizontally aligned with the diamond so if you entered from the right, go far right and if you entered from the left, go far left.",
+      "TL;DR²: • Start: left/up if possible. If not → right. • Diamond: exit opposite side you entered (~95% boss hit). • Rare ~5%: boss horizontal → enter right → far right, enter left → far left."
+    ],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "Excavated Cache - Rare Chest Shrine - Random Shrine Precursor Forge - Benedictus, First Herald of Utopia, main quest Progression."
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 38,
+        "title": "Open the Excavated Cache",
+        "note": "Rare Chest",
+        "optional": true
+      },
+      {
+        "order": 39,
+        "title": "Kill Benedictus, the First Herald of Utopia",
+        "optional": false
+      },
+      {
+        "order": 40,
+        "title": "Enter the Forge and follow along the RPG. Return to Town",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Rare Amulet",
+      "priority": "Recommended, Force if Amulet is weak"
+    },
+    "simpleRead": "Move into the opposite Corner from Entrance. If Dead End bounce of and move into adjacent corner. Go through the Middle Square and repeat for the Final Section. Seek opposite Corner if dead End find adjacent."
+  },
+  "G4_11_1a": {
+    "areaId": "G4_11_1a",
+    "areaName": "Ngakanu",
+    "act": 4,
+    "layoutClues": [
+      "Ngakanu is blocked at the Hall until getting the Queststate in Excavation, which is blocked until collecting the 3 Weapon Pieces.",
+      "Ngakanu is a somewhat Linear Zone with a mazelike Village. However the Path along the Edges is almost always clear. Thus it is highly recommended to just stick to the outside Edges. The zone has 4 Layout Variants and in 3 of the 4 it is equaly long or slightly shorter to stick to the Checkpoint Edge after the Hall. You do miss out on all Point of Interest by not checking the Center though."
+    ],
+    "decisionSteps": [
+      "Walk through the Hall [2nd CP -> Follow CP Edge]"
+    ],
+    "pointsOfInterest": [
+      "Medicine Circle - Rare Blood-fevered Brew-breather guarding Kaimana. Upon death Kaimana grants Blood Salve Buff",
+      "Mad Butcher - Forced Rare Miniboss at Zone Entrance drops LvL 13 Spirit Gem",
+      "Beast Pens - Several Magic Blood-fevered Tuskbeasts, no guranteed Drop",
+      "Abyss - A repeatable Abyss",
+      "League Mechanic - The current League Mechanic rewards gurantees a Greater Jeweller Orb"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 42,
+        "title": "Kill Harano, the Meat Carver",
+        "note": "Drops a LvL 13 Uncut Spirit Gem",
+        "optional": true
+      },
+      {
+        "order": 43,
+        "title": "Enter Heart of the Tribe",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Greater Jeweller's Orb",
+      "priority": "Recommended, Force"
+    },
+    "simpleRead": "Follow 2nd Checkpoint Edge"
+  },
+  "G4_11_1b": {
+    "areaId": "G4_11_1b",
+    "areaName": "Ngakanu",
+    "act": 4,
+    "layoutClues": [
+      "Ngakanu is blocked at the Hall until getting the Queststate in Excavation, which is blocked until collecting the 3 Weapon Pieces.",
+      "Ngakanu is a somewhat Linear Zone with a mazelike Village. However the Path along the Edges is almost always clear. Thus it is highly recommended to just stick to the outside Edges. The zone has 4 Layout Variants and in 3 of the 4 it is equaly long or slightly shorter to stick to the Checkpoint Edge after the Hall. You do miss out on all Point of Interest by not checking the Center though."
+    ],
+    "decisionSteps": [
+      "Walk through the Hall [2nd CP -> Follow CP Edge]"
+    ],
+    "pointsOfInterest": [
+      "Medicine Circle - Rare Blood-fevered Brew-breather guarding Kaimana. Upon death Kaimana grants Blood Salve Buff",
+      "Mad Butcher - Forced Rare Miniboss at Zone Entrance drops LvL 13 Spirit Gem",
+      "Beast Pens - Several Magic Blood-fevered Tuskbeasts, no guranteed Drop",
+      "Abyss - A repeatable Abyss",
+      "League Mechanic - The current League Mechanic rewards gurantees a Greater Jeweller Orb"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 42,
+        "title": "Kill Harano, the Meat Carver",
+        "note": "Drops a LvL 13 Uncut Spirit Gem",
+        "optional": true
+      },
+      {
+        "order": 43,
+        "title": "Enter Heart of the Tribe",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Greater Jeweller's Orb",
+      "priority": "Recommended, Force"
+    },
+    "simpleRead": "Follow 2nd Checkpoint Edge"
+  },
+  "G4_11_2": {
+    "areaId": "G4_11_2",
+    "areaName": "Heart of the Tribe",
+    "act": 4,
+    "layoutClues": [
+      "Heart of the Tribe is the final Zone in Act 4. It has 3 Variants that can be determined by the inital path. The Zone has several Dead End Paths that are always indicated by a Checkpoint near the Fork. The optimal Path has no Checkpoints except the first and final one. Only enter Buildings when forced to, stay outside of buildings whenever possible.",
+      "Images are from GuyThatDies from Campaign Codex Discord, pathing is based on his Images"
+    ],
+    "decisionSteps": [
+      "forced Straight Path: Follow Zone straigth [forced Diagonal -> Turn Left, follow Zone straight]",
+      "forced Diagonal Path: Follow Path outside of Buildings diagonal [forced Building -> Follow Path straigth]",
+      "Split Path: Take Left Turn, follow Path [Fork -> Turn Right, follow Path]"
+    ],
+    "pointsOfInterest": [
+      "Meeting House - Contains some Rare and Magic Chest",
+      "Campfire - Contains some Rare and Magic Chest",
+      "Farm Field - Nothing Notable",
+      "Sacred Interior - Tavakai, the Chieftain Boss Fight"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 44,
+        "title": "Open Chests in the Meeting House",
+        "note": "Drops Transcendent Life and Mana Flask",
+        "optional": true
+      },
+      {
+        "order": 45,
+        "title": "Kill Tavakai, the Chieftain. Talk to the Hodded One and return to Town",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 12 Spirit Gem"
+    },
+    "simpleRead": "Follow the Zone. Checkpoints are always at Dead Ends."
+  },
+  "G4_1_1": {
+    "areaId": "G4_1_1",
+    "areaName": "Isle of Kin",
+    "act": 4,
+    "layoutClues": [
+      "Volcanic Warrens can be disected into 2 Sections each containing a couple Point of Interest. The Exit and the Primal Arena are always located at the opposite Edge to the Entrance. The first Section of the Map has Suplhite Veins on the Ground, while the Second contains raised Rocks instead of Sulphite Veins on the Ground.",
+      "In the first Section you can find the Abandonded Delving Site, the Sulphite Spire and a Torn Map Piece.",
+      "The 2 Beast Pens, one Set of 3 smaller ones and one containing a Rare Miniboss are right after the Chockepoint starting the 2nd Section. Notably on all known Variants the Beast Pen with the Miniboss is always on the same Vertical Side of the Zone as the Exit."
+    ],
+    "decisionSteps": [
+      "Follow CP Edge [Found Beast Pen -> Follow Edge for Exit]",
+      "Follow CP Edge [Found 3 Beast Pen -> Opposite Edge for Exit & Beast Pen]"
+    ],
+    "pointsOfInterest": [
+      "Primal Arena - Blind Beast drops Blank Greater Rune",
+      "Beast Pen - Mimbok, the Enslaved Rare Subdued Behemoth drops LvL 4 Support Gem & LvL 12 Skill Gem Abandonded Delving Site - Rare Fossiled Formation drops Lesser Jeweller Orb",
+      "Wrecked Boat - Flayed Sailor interactible Object drops Torn Map Piece",
+      "Voltaxic Spire - Interactible Object grants Suplite Intoxication: 10% Movement Speed, 15% All Resistances and 30% Damage as Extra Lightning for the Zone"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 3,
+        "title": "Kill the Blind Beast",
+        "note": "+2 Weapon Set & Passive Points",
+        "optional": false
+      },
+      {
+        "order": 4,
+        "title": "open Rare Fossilised Formation",
+        "note": "Drops a Lesser Jeweller ORb",
+        "optional": true
+      },
+      {
+        "order": 5,
+        "title": "Kill Rare Subdued Behemoth at Beast Pen",
+        "note": "Drops a LvL 4 Uncut Support Gem and LvL 12 Uncut Skill Gem",
+        "optional": true
+      },
+      {
+        "order": 6,
+        "title": "Enter Volcanic Warrens",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Follow Checkpoint Edge. The Exit is alays on the Opposite End of the Zone to the Entrance"
+  },
+  "G4_1_2": {
+    "areaId": "G4_1_2",
+    "areaName": "Volcanic Warrens",
+    "act": 4,
+    "layoutClues": [
+      "Volcanic Warrens is a Semi-Static Layout where each VAriant has distinct Positions for all Points of Interest. Based on the Entrance Alignment and the Direction the Zone extends to it is possible to determine which Variant it is.",
+      "The Zone has 2 Horizontal Entrance Variants and 2 Vertical Entrance Variants. The Zone also contains a Miniboss Fight which rewards a Fire Qualitied Ruby Ring or a Lightning Qualitied Topaz Ring and a Shrine Encounter. The semi-optimized Pathing includes the Miniboss Fight, but not the Shrine.",
+      "Images taken from FireMCG from Campaign Codex Discord, big Props to him!"
+    ],
+    "decisionSteps": [
+      "Vertical or Horizontal Entrance [Vertical -> Follow WP Edge]",
+      "Vertical or Horizontal Entrance [Horizontal -> Follow WP Edge]"
+    ],
+    "pointsOfInterest": [
+      "Tyrant's Throne - Krutog, Lord of Kin progresses Main Quest or Unlocks Eye of Hinekora",
+      "Volcanic Nest - 2 Rare Volcanic Golem Miniboss, Magmanore, the Molten and Sulphirox , the Voltaxic. Killing the respective Boss First gurantees a Ring of the same Element with 10% Quality and 1 guranteed Mod of same Element",
+      "Shrine Room - Shrine surrounded by normal Enemies"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 7,
+        "title": "Kill Rares in Volcanic Nest",
+        "note": "Drops a 10% Quality Rare Ruby or Topaz Ring based on Rare killed Last",
+        "optional": true
+      },
+      {
+        "order": 8,
+        "title": "Kill Kurotg Lord of Kin",
+        "optional": false
+      },
+      {
+        "order": 9,
+        "title": "Talk to Matiki and return to Boat. Set Sail to Abandoned Prison",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Orb of Alchemy"
+    },
+    "simpleRead": "Follow the Waypoint Edge if Zone extends opposite to Entrance and follow Non-WP Edge if Zone extends into direction of Waypoint"
+  },
+  "G4_2_1": {
+    "areaId": "G4_2_1",
+    "areaName": "Kedge Bay",
+    "act": 4,
+    "layoutClues": [
+      "Kedge Bay is a long Linear Zone with slight Variations on the Curves and Point of Interest Tile Sets. You cannot get lost by simply following the Zone.",
+      "The Point of Interest don't drop anything Noteworthy outside the Torn Map Piece and are all along the Path."
+    ],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "Smuggler's Stash - Dead Man's Chest drops Torn Map Piece and nearby Cave with Gold Tidal Cay - Rare Bloated Ancorhman with no guranteed Drops Abandoned Ship - Rare chest and Gold Piles, spawns a Pack of Enemies when aproaching"
+    ],
+    "notes": [],
+    "tasks": [],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Gemcutter's Prism",
+      "priority": "Recommended, Force"
+    },
+    "simpleRead": "Follow the Zone"
+  },
+  "G4_2_2": {
+    "areaId": "G4_2_2",
+    "areaName": "Journey's End",
+    "act": 4,
+    "layoutClues": [
+      "Journey's End is a large somewhat linear Zone. Just like Kedge Bay it has a Waterside Edge, visual a Steep drop Cliff, and a Inland Edge visual Rocks and Broken Ship Pieces. The Waypoint is always on the Waterside Edge of the Zone and following that Edge will lead to a trapped Ship at the Halfway Point of the Zone. With some Experience it is faster to walk straight into the Zone instead of following a Edge."
+    ],
+    "decisionSteps": [
+      "Move zone Inwards [Top Edge Cliff -> Look for Boss Arena Entrance]"
+    ],
+    "pointsOfInterest": [
+      "Freya Hartlin - Starts Delirium Encounter once freed. Touching the Fracturing Mirrors spawns more Monsters. Omniphobia drops several Liquid Emotions and rewards +2 Weapon Set & Passive Point in Town",
+      "Booby-trapped Boat - Rare Chest on Boat, upon Opening more Chest, Gold Piles and Timer. Boat will explode at the End of Timer, creating unwalkable Terrain and killing any PLayer on the Boat",
+      "Captain's Chair - Captain Hartlin drops Verisium for Dark Mist Side-Questline"
+    ],
+    "notes": [],
+    "tasks": [],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 4 Support Gem",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Follow the Waypoint Waterside Edge"
+  },
+  "G4_3_1": {
+    "areaId": "G4_3_1",
+    "areaName": "Whakapanu Island",
+    "act": 4,
+    "layoutClues": [
+      "Whakapanu is a solved Zone with 8 Layouts. It is the Red Vale of Act 4 and has distinct indicators or their lack as a indicator to solve which variant it is. The Zone contains 4 Point of Interest or Enviromental Tells that Matter for the Zone Read",
+      "Hook or Claw Shaped Beach Tile near the Entrance",
+      "Crabshell Cavern if apearing near the Entrance",
+      "Square Corner",
+      "Shark Pit for one specific Layout",
+      "Each Indicator can be found by following the Non-CP Edge until you either find one or find the Exit. To fully understand the Zone Reads some amount of Practice Run is required.",
+      "In most layout variants the different Point of Interest are interchangable and they are not included in the Zone Read. For the Neither Layouts keep in Mind rotating and mirroring Layouts exist. The term Down is used due to lack of explanation otherwise. The Down is defined as the direction opposite to the Initial movement zone inwards along the non-cp edge.",
+      "Layout Images yoinked from Arko from Campaign Codex Discord and Zone Read based on Lundburgerrs. Big Props to those two!"
+    ],
+    "decisionSteps": [
+      "Follow Non-CP Edge [Hook -> Move Zone Inwards straight away from Hook]",
+      "Follow Non-CP Edge [Early Crab]",
+      "Follow Non-CP Edge [Neither -> Continue to follow Edge]"
+    ],
+    "pointsOfInterest": [
+      "Shark Pit - Great White One drops Shark Fin, which can be handed in for a LvL 4 Support Gem or LvL 11 Skill / Spirit Gem",
+      "Crabshell Cavern - Rare Miniboss CLawcrunch drops LvL 4 Support Gem",
+      "Petrified Pirate - Interactiable Object drops Torn Map Piece"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 18,
+        "title": "Kill the Great White One",
+        "note": "Sharkfin can be handed in at final Town Visit for a LvL 11 Gem or LvL 4 Support Gem",
+        "optional": true
+      },
+      {
+        "order": 19,
+        "title": "Kill Rare Crab at Crabshell Cavern",
+        "note": "Drops a LvL 4 Uncut Support Gem",
+        "optional": true
+      },
+      {
+        "order": 20,
+        "title": "Enter Singing Caverns",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Magic Charm"
+    },
+    "simpleRead": "Follow the Non-Checkpoint Edge"
+  },
+  "G4_3_2": {
+    "areaId": "G4_3_2",
+    "areaName": "Singing Caverns",
+    "act": 4,
+    "layoutClues": [
+      "Singing Cavern is a pleasant small Zone with 2 PoI and a Boss Fight. The Entrance is either Vertical or Horizontal. The Zone is one big circle Around a Lake. It can be split into 3 Sections. The Entrance is always the middle of the first 2 Sections and the Boss Entrance is always in the Third Section opposite to the Entrance.",
+      "In Horizontal Layouts the Boss Fight can be inside the Center Lake paralel to the Entrance. This is only possible if the Lake is paralel to the Entrance and the Center Lake is big enough. If the Lake is shifted or is to small, the Boss is in the Outer Edge.",
+      "In Vertical Layouts the Boss is always along the Outer Edge.",
+      "The Beckoning Clam and Egg Cave are in random positions along the Outer Edge. In theory those could be pinpointed by identifying the Layout Variant, there are only 4, but given the small and simplistic nature of the zone it is recommended to just force it when requiring a Amulet Upgrade and otherwise just focusing on Boss which is easily found.",
+      "The Beckoning Clam is shaped similar to a Mermaid Tail with a long Pathway before the Checkpoint",
+      "While the Egg Cave CP is directly along the outer Edge Path"
+    ],
+    "decisionSteps": [
+      "Entrance Alingment [Vertical -> Follow outer Edge]",
+      "Entrance Alingment [Horizontal -> Move opposite to Entrance]"
+    ],
+    "pointsOfInterest": [
+      "Beckoning Clam - Ambush Event, drops Humming Pearl, Quest Reward for Pearlescent Amulet",
+      "Egg Cave - Rare Brine Miaden, one random Egg contains LvL 4 Support Gem"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 21,
+        "title": "Open the Beckoning Clam",
+        "note": "Drops Humming Pearl, can be handed in for a Rare All Res Amulet",
+        "optional": true
+      },
+      {
+        "order": 22,
+        "title": "Destroy Eggs in Egg Cave",
+        "note": "Drops a LvL 4 Uncut Support Gem",
+        "optional": true
+      },
+      {
+        "order": 23,
+        "title": "Kill Diamora, Song of Death",
+        "optional": false
+      },
+      {
+        "order": 24,
+        "title": "Talk to the Hodded One and return to Boat. Set Sail to Eye of Hinekora",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Follow Either Outer Edge. On Horizontal Entrances also check Center opposite to Entrance."
+  },
+  "G4_4_1": {
+    "areaId": "G4_4_1",
+    "areaName": "Eye of Hinekora",
+    "act": 4,
+    "layoutClues": [
+      "Eye of Hinekora has only 1 Variant and is a forced Static Layout. Only very minor differences in the Pathhing between the Trials. After the 2nd Trial along the force Path is a Waterfall, inside is a Rare chest and the Silent Hall is always after the 3rd Trial along the Outer Edge."
+    ],
+    "decisionSteps": [
+      "Follow Inner Edge [3rd Trial Done -> Follow outer Edge]"
+    ],
+    "pointsOfInterest": [
+      "Navali's Gift - Silent Hall at the End is Navali's Body. Paying Respect rewards permanent 5% increased Maximum Mana",
+      "Shrouded Falls - Rare Chest behind Waterfall after 2nd Trial drops LvL 12 Spirit Gem"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 25,
+        "title": "Open Rare Chest behind the Waterfall",
+        "note": "The Chest appears between the Maatas and Rakiatas Test and drops a LvL 12 Uncut Spirit Gem",
+        "optional": true
+      },
+      {
+        "order": 26,
+        "title": "Pay Respect at Navali's Rest beind the Silent Hall",
+        "note": "+5% Maximum Mana Perm Buff",
+        "optional": false
+      },
+      {
+        "order": 27,
+        "title": "Enter Halls of the Dead",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Chaos Orb",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Static Cross Shaped Zone. Follow Inner Edge, with Exception after 3rd Trial. Silent Hall at the Outer Edge."
+  },
+  "G4_4_2": {
+    "areaId": "G4_4_2",
+    "areaName": "Halls of the Dead",
+    "act": 4,
+    "layoutClues": [
+      "Halls of the Dead is a Static Layout with fixed Positions for all Point of Interest in the 4 Corners of the Zone."
+    ],
+    "decisionSteps": [
+      "Move Up till [Found 1st Test -> Follow Top Edge Right]"
+    ],
+    "pointsOfInterest": [
+      "Yama's Test - Yama the White drops Silver Coin and unlocks Path to Trial of the Ancestors. Silver Coin can be handed in for a Tattoo in TotA for +2 Weapon Set & Passive Points",
+      "Tawhoa's Test - Reward either +5 Dexterity or +5% Lightning Resistance Tasalio's Test - Rewards either +5 Intelligence or +5% Cold Resistance Ngamahu's Test - Rewards either +5 Strength or +5% Fire Resistance"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 28,
+        "title": "Complete Ngamahu's Test",
+        "note": "Either +5 Str or +5% Fire Res Perm Buff",
+        "optional": false
+      },
+      {
+        "order": 29,
+        "title": "Complete Tawhoa's Test",
+        "note": "Either +5 Dex or +5% Light. Res Perm Buff",
+        "optional": false
+      },
+      {
+        "order": 30,
+        "title": "Complete Tasalio's Test",
+        "note": "Either +5 Int or +5% Cold Res Perm Buff",
+        "optional": false
+      },
+      {
+        "order": 31,
+        "title": "Kill Yama, the White and Collect Silver Coin",
+        "optional": false
+      },
+      {
+        "order": 32,
+        "title": "Enter Trial of the Ancestors",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "simpleRead": "Follow the Outer Edge"
+  },
+  "G4_4_3": {
+    "areaId": "G4_4_3",
+    "areaName": "Trial of the Ancestors",
+    "act": 4,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 33,
+        "title": "Talk to Navali and take Tattoo of Hinekora. Return to Ship and Set Sail to Arastas",
+        "note": "+2 Weapon Set & Passive Points",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G4_5_1": {
+    "areaId": "G4_5_1",
+    "areaName": "Abandoned Prison",
+    "act": 4,
+    "layoutClues": [
+      "Abandonded Prison has 4 Layouts that can be determined based on the Position and orientation of specific Tiles. Important is the Prison Gate Tile and the Forgotten Cells tile.",
+      "Each Layout has 2 subvariants where the Position of the Armoury and Chapel are swapped.",
+      "The Solution for reading the Zone was created by GuythatDies and the Images have been yoinked from Lailoken. The Graph below is adjusted for 100% Campaign Runs for League Start Purposes."
+    ],
+    "decisionSteps": [
+      "Follow Ship Edge till first Identifier [Paralel Early Gate]",
+      "Follow Ship Edge till first Identifier [Forgotten Cells -> Follow Outer Edge till Pos1 -> Follow Inner Edge till Gate Tile]",
+      "Follow Ship Edge till first Identifier [Perpendicular Early Gate -> Follow Outer Edge till Pos1]",
+      "Follow Ship Edge till first Identifier [Chapel or Armoury -> Is Chapel?]"
+    ],
+    "pointsOfInterest": [
+      "Chapel - Permanent Buff 30% Increased Mana or Life Recovery from Flask",
+      "Forgotten Cells - No Special Reward but required for Layout Identifying",
+      "Armoury - Several 'Chests' of different Rarity dropping Weapons guarded by Rare Fallen Quartermaster",
+      "Strongbox - Long Hallway with guranteed Strongbox"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 10,
+        "title": "Collect Chapel Key and unlock Chapel. Kill all Enemies inside (Key drops from random Enemy)",
+        "note": "Permanent 30% Mana or Life Flask Recovery",
+        "optional": false
+      },
+      {
+        "order": 11,
+        "title": "Enter Solitary Confinement",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Random Rune"
+    },
+    "simpleRead": "Follow the Outer Edge from the Ship Side of the Walkway."
+  },
+  "G4_5_2": {
+    "areaId": "G4_5_2",
+    "areaName": "Solitary Confinement",
+    "act": 4,
+    "layoutClues": [
+      "Solitary Confienemt is a Linear Zone, where you can simply follow the Waterside Edge"
+    ],
+    "decisionSteps": [
+      "Follow the Waterside Edge [Walkway -> Optional | PoI opposide Waterside Edge]"
+    ],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 12,
+        "title": "Loot Chests in Wardens Chamber",
+        "note": "Wardens Chamber contains a Rare and Magic Chest",
+        "optional": true
+      },
+      {
+        "order": 13,
+        "title": "Kill the Prisoner",
+        "optional": false
+      },
+      {
+        "order": 14,
+        "title": "Talk to the Hodded One and Return to Ship. Set Sail to Shrike Island",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 4 Support Gem",
+      "priority": "Recommended"
+    },
+    "simpleRead": "Follow the outer Waterside Edge"
+  },
+  "G4_7": {
+    "areaId": "G4_7",
+    "areaName": "Shrike Island",
+    "act": 4,
+    "layoutClues": [
+      "Shrike Island is a long linear Zone forced into a inwards Spiral Shape. Split Paths either lead to a quick Dead End or a long and a short Path that connect back together. About 30% into the Zone the rough Shape of the Zone can be identified, which helps choosing the better path at Forks. Always move Spiral inwards.",
+      "There are a couple Point of Interest in this Zone along the Main Path always next to a checkpoint."
+    ],
+    "decisionSteps": [
+      "follow Zone [Fork -> Take the Path that follows the Spiral]"
+    ],
+    "pointsOfInterest": [
+      "Corpse Nest - Torn Map Piece",
+      "Impaled Karui - Rare Jade Club or Rare Totemic Greatclub with Quality",
+      "Shrine - Random Shrine (If it is a Damage Shrine, wait till you get to the Boss Arena then return to collect)",
+      "Corrupted Nests - Scourge of the Skies drops LvL 11-12 Spirit Gem and progresses Main Quest or Unlocks Eye of Hinekora"
+    ],
+    "notes": [
+      "Cyclon's Note: Shrike Island contains many Blue Packs and a guranteed Shrine, it is a great Zone to catch up in Exp."
+    ],
+    "tasks": [
+      {
+        "order": 15,
+        "title": "Loot Impaled Karui",
+        "note": "Drops a Rare Jade CLub with Quality",
+        "optional": true
+      },
+      {
+        "order": 16,
+        "title": "Kill the Scourge of the Skies",
+        "note": "Drops a LvL 12 Uncut Spirit Gem",
+        "optional": false
+      },
+      {
+        "order": 17,
+        "title": "Talk to the Hodded One and Return to Ship. Set Sail to Whakapanu Island",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Artificer's Orb"
+    },
+    "simpleRead": "Shrike island is always Spiral Shaped, either clockwise or counterclockwise. Follow the Zone and at Forks take the Path that continues the Spiral."
+  },
+  "G4_8a": {
+    "areaId": "G4_8a",
+    "areaName": "Arastas",
+    "act": 4,
+    "layoutClues": [
+      "Arastas is blocked at the Entrance until you have collected the 3 Weapon Pieces.",
+      "Arastas is a longwinded Linear Zone with a Town Maze Section at the Start. The Cliff Section of the Zone starts at the Double Arch, from there just follow the Outer Edge. To get through the Town Section efficiently assume that the Double Arch is roughly paralel to the Stairs leading into the Town from the Harbour.",
+      "The zone has 2 Bells paralel to each other dropping 3 Exalted and 3 Regal Orbs. The Bells are always in the first part of the Cliff Section near the Town. When following the Outer Edge the Bell is forced onto you.",
+      "The Torvian Bossfight is a 'gimmic' Fight. The Boss does a charged Throw Attack which can hit his Buffers, when positioning infront of their Platforms.",
+      "Faith Buffer grants Stun and Ailment Immunity",
+      "Shield Buffer grants Improved Defense and cast Wall of Shields inflicting Holy Vengeance (Slow and increased Critical Hit Chance taken)",
+      "Sword Buffer Empowers Torvian granting Shock, Chill, Ignite and Freeze on all Hits Torvian also has a forced Immunity Phase at Low Life."
+    ],
+    "decisionSteps": [
+      "Assume Double Arch is paralel to Stairs [Found Double arch -> Follow Outer Edge]"
+    ],
+    "pointsOfInterest": [
+      "Morning Bell - Drops 3 Regal Orbs",
+      "Evening Bell - Drops 3 Exalted Orbs",
+      "Excavated Pit - Torvian, Hand of the Saviour drops LvL 12 Skill Gem and unlocks Path to Excavation"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 34,
+        "title": "Talk to Missionary Lorandis and follow into the Chapel. Fight of the Ambush",
+        "optional": false
+      },
+      {
+        "order": 35,
+        "title": "Ring the Morning Bell",
+        "note": "Drops 3 Regal Orbs",
+        "optional": true
+      },
+      {
+        "order": 36,
+        "title": "Ring the Evening Bell",
+        "note": "Drops 3 Exalted Orbs",
+        "optional": true
+      },
+      {
+        "order": 37,
+        "title": "Kill Torvian, Hand of the Saviour and enter the Excavation",
+        "note": "Drops a LvL 12 Uncut Skill Gem. Position yourself beneath the Buff Caster whenever he throws a Stone to temporarly disable the Buff.",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 12 Skill Gem"
+    },
+    "simpleRead": "Follow the Outer Edge of the Zone"
+  },
+  "G4_8b": {
+    "areaId": "G4_8b",
+    "areaName": "Arastas",
+    "act": 4,
+    "layoutClues": [
+      "Arastas is blocked at the Entrance until you have collected the 3 Weapon Pieces.",
+      "Arastas is a longwinded Linear Zone with a Town Maze Section at the Start. The Cliff Section of the Zone starts at the Double Arch, from there just follow the Outer Edge. To get through the Town Section efficiently assume that the Double Arch is roughly paralel to the Stairs leading into the Town from the Harbour.",
+      "The zone has 2 Bells paralel to each other dropping 3 Exalted and 3 Regal Orbs. The Bells are always in the first part of the Cliff Section near the Town. When following the Outer Edge the Bell is forced onto you.",
+      "The Torvian Bossfight is a 'gimmic' Fight. The Boss does a charged Throw Attack which can hit his Buffers, when positioning infront of their Platforms.",
+      "Faith Buffer grants Stun and Ailment Immunity",
+      "Shield Buffer grants Improved Defense and cast Wall of Shields inflicting Holy Vengeance (Slow and increased Critical Hit Chance taken)",
+      "Sword Buffer Empowers Torvian granting Shock, Chill, Ignite and Freeze on all Hits Torvian also has a forced Immunity Phase at Low Life."
+    ],
+    "decisionSteps": [
+      "Assume Double Arch is paralel to Stairs [Found Double arch -> Follow Outer Edge]"
+    ],
+    "pointsOfInterest": [
+      "Morning Bell - Drops 3 Regal Orbs",
+      "Evening Bell - Drops 3 Exalted Orbs",
+      "Excavated Pit - Torvian, Hand of the Saviour drops LvL 12 Skill Gem and unlocks Path to Excavation"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 34,
+        "title": "Talk to Missionary Lorandis and follow into the Chapel. Fight of the Ambush",
+        "optional": false
+      },
+      {
+        "order": 35,
+        "title": "Ring the Morning Bell",
+        "note": "Drops 3 Regal Orbs",
+        "optional": true
+      },
+      {
+        "order": 36,
+        "title": "Ring the Evening Bell",
+        "note": "Drops 3 Exalted Orbs",
+        "optional": true
+      },
+      {
+        "order": 37,
+        "title": "Kill Torvian, Hand of the Saviour and enter the Excavation",
+        "note": "Drops a LvL 12 Uncut Skill Gem. Position yourself beneath the Buff Caster whenever he throws a Stone to temporarly disable the Buff.",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 12 Skill Gem"
+    },
+    "simpleRead": "Follow the Outer Edge of the Zone"
+  },
+  "G4_town": {
+    "areaId": "G4_town",
+    "areaName": "Kingsmarch",
+    "act": 4,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 1,
+        "title": "Talk to Doryani, then Talk to Alva, take Boat Charter",
+        "optional": false
+      },
+      {
+        "order": 2,
+        "title": "Talk to Makoru. Set Sail to Isle of Kin",
+        "optional": false
+      },
+      {
+        "order": 41,
+        "title": "Talk to Rhodri and Set Sail to Ngakanu",
+        "note": "Hand Pearl to Rog for Rare All Res Amulet",
+        "optional": false
+      },
+      {
+        "order": 46,
+        "title": "Talk to the Hodded One to Travel to diffrent Intermission Towns",
+        "note": "Hand Shark Fin to Kaima for Uncut Gem of Choice",
+        "optional": false
+      },
+      {
+        "order": 52,
+        "title": "Collect Reward from Hooded one",
+        "note": "+2 Weapon Set & Passive Points",
+        "optional": false
+      },
+      {
+        "order": 53,
+        "title": "Talk to Doryani and Travel to Endgame",
+        "optional": false
+      }
+    ],
+    "townNpcs": [
+      {
+        "npc": "Rog",
+        "role": "Rog sells Wands,Sceptres,Foci, Jewellery & Flasks."
+      },
+      {
+        "npc": "Dannig",
+        "role": "Dannig sells Armour & Weapons."
+      },
+      {
+        "npc": "Tujen",
+        "role": "Tujen offers Gambling."
+      },
+      {
+        "npc": "Hooded One",
+        "role": "The Hooded One allows Respecilisation and Identifies Items"
+      },
+      {
+        "npc": "Makoru",
+        "role": "Navigate Ship"
+      },
+      {
+        "npc": "Doryani",
+        "role": "Quest Progression"
+      },
+      {
+        "npc": "Alva",
+        "role": "Quest Progression"
+      },
+      {
+        "npc": "Matiki",
+        "role": "Quest Progression"
+      },
+      {
+        "npc": "Kaimana",
+        "role": "Quest Reward"
+      },
+      {
+        "npc": "Rhodri",
+        "role": "Temporarly Replaces Makoru"
+      }
+    ]
+  },
+  "P1_1": {
+    "areaId": "P1_1",
+    "areaName": "Scorched Farmlands",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 2,
+        "title": "Loot the Corpse at the Checkpoint",
+        "note": "Drops a LvL 13 Uncut Skill Gem",
+        "optional": true
+      },
+      {
+        "order": 3,
+        "title": "Kill Isolde of the White Shroud and Heldra of the Black Pyre",
+        "optional": false
+      },
+      {
+        "order": 4,
+        "title": "Enter Stones of Serle",
+        "optional": false
+      },
+      {
+        "order": 8,
+        "title": "Enter Blackwood",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "LvL 4 Support Gem",
+      "priority": "Recommended"
+    }
+  },
+  "P1_2": {
+    "areaId": "P1_2",
+    "areaName": "Stones of Serle",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 5,
+        "title": "Activate all MEgaliths",
+        "optional": false
+      },
+      {
+        "order": 6,
+        "title": "Kill Siora, Blade of the Mists",
+        "optional": false
+      },
+      {
+        "order": 7,
+        "title": "Summon and talk to Una. Then Return to Scorched Farmlands",
+        "note": "Checkpoint to Waypoint and WP to Scorched Farmlands",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb",
+      "priority": "Recommended"
+    }
+  },
+  "P1_3": {
+    "areaId": "P1_3",
+    "areaName": "The Blackwood",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 9,
+        "title": "Loot 2 Dark Omens",
+        "note": "you can only Loot 2 Omens here",
+        "optional": true
+      },
+      {
+        "order": 10,
+        "title": "Enter Holten",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Greater Orb of Transmutation"
+    }
+  },
+  "P1_4": {
+    "areaId": "P1_4",
+    "areaName": "Holten",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 11,
+        "title": "Trade with the Ferryman",
+        "note": "Ferryman sells various Greater Runes",
+        "optional": true
+      },
+      {
+        "order": 12,
+        "title": "Enter Wolvenhold",
+        "optional": false
+      },
+      {
+        "order": 15,
+        "title": "Enter holten Estate",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Random Greater Rune"
+    }
+  },
+  "P1_5": {
+    "areaId": "P1_5",
+    "areaName": "Wolvenhold",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 13,
+        "title": "Kill Oswin, the Dread Warden",
+        "note": "+2 Weapon Set & Passive Pooints",
+        "optional": false
+      },
+      {
+        "order": 14,
+        "title": "Checkpoint to Entrance and return to Holten",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Greater Orb of Augmentation"
+    }
+  },
+  "P1_6": {
+    "areaId": "P1_6",
+    "areaName": "Holten Estate",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 16,
+        "title": "Kill Lady Elswyth and Thane Wulfric",
+        "note": "Near the Entrance is a Door directly into the Boss Room",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Artificer's Orb"
+    }
+  },
+  "P1_Town": {
+    "areaId": "P1_Town",
+    "areaName": "The Refuge",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 1,
+        "title": "Enter Scorched Farmlands",
+        "optional": false
+      },
+      {
+        "order": 17,
+        "title": "Talk to the Hodded One and Travel to Vastiri",
+        "optional": false
+      }
+    ],
+    "townNpcs": [
+      {
+        "npc": "Hooded One",
+        "role": "Access to Travel between the Interludes"
+      },
+      {
+        "npc": "Risu",
+        "role": "Quest Reward"
+      },
+      {
+        "npc": "Hilda",
+        "role": "Quest Reward"
+      }
+    ]
+  },
+  "P2_1": {
+    "areaId": "P2_1",
+    "areaName": "The Khari Crossing",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 19,
+        "title": "Kill Akthi, the final Sting and Anundr, the Sandworm",
+        "optional": false
+      },
+      {
+        "order": 20,
+        "title": "Enter the Skullmaw Stariway and Collect Molten One's Gift",
+        "note": "+5% Maximum Life Perm Buff",
+        "optional": false
+      },
+      {
+        "order": 21,
+        "title": "Enter Pools of Khatal",
+        "optional": false
+      },
+      {
+        "order": 28,
+        "title": "Enter Galai Gates",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Gemcutter's Prism",
+      "priority": "Recommended"
+    }
+  },
+  "P2_2": {
+    "areaId": "P2_2",
+    "areaName": "Pools of Khatal",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 22,
+        "title": "Enter Sel Khari Sanctuary",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Orb of Alcehmy"
+    }
+  },
+  "P2_3": {
+    "areaId": "P2_3",
+    "areaName": "Sel Khari Sanctuary",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 23,
+        "title": "Collect Yoon's Barya and Rangeen's Barya (Drop from Random Enemies)",
+        "optional": true
+      },
+      {
+        "order": 24,
+        "title": "Place Yoon's Barya and Claim Reward",
+        "note": "Rewards Rare Ring Selection, Rare Amulet Selection or Rare Ring Selection",
+        "optional": true
+      },
+      {
+        "order": 25,
+        "title": "Place Rangeen's Barya and Claim Reward",
+        "note": "Rewards Rare Ring Selection, Rare Amulet Selection or Rare Ring Selection, but cannot choose same as on Yoon's.",
+        "optional": true
+      },
+      {
+        "order": 26,
+        "title": "Kill Elzarah, the Cobra Lord and talk to Jado",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Orb of Chance",
+      "priority": "Recommended"
+    }
+  },
+  "P2_5": {
+    "areaId": "P2_5",
+    "areaName": "The Galai Gates",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 29,
+        "title": "Kiill Vornas, the Fell Flame and Enter Qimah",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Greater Orb of Augmentation"
+    }
+  },
+  "P2_6": {
+    "areaId": "P2_6",
+    "areaName": "Qimah",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 30,
+        "title": "Take Perm Buff from Orbala's Pillar",
+        "optional": false
+      },
+      {
+        "order": 31,
+        "title": "Enter Qimah Reservoir",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb",
+      "priority": "Recommended"
+    }
+  },
+  "P2_7": {
+    "areaId": "P2_7",
+    "areaName": "Qimah Reservoir",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 32,
+        "title": "Kill Rare Bloodbilge",
+        "note": "Drops a LvL 14 Uncut Skill Gem",
+        "optional": true
+      },
+      {
+        "order": 33,
+        "title": "Collect Vial of Sacred Water and fill Sacred Well twice",
+        "note": "Drops 1 rare Currency like Vaal Orb or Exalted Orb. I do not recommend to go out of your way for this",
+        "optional": true
+      },
+      {
+        "order": 34,
+        "title": "Kill Azmadi, the Faridun Prince",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Greater Orb of Transmutation"
+    }
+  },
+  "P2_Town": {
+    "areaId": "P2_Town",
+    "areaName": "The Khari Bazaar",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 18,
+        "title": "Enter Khari Crossing",
+        "optional": false
+      },
+      {
+        "order": 27,
+        "title": "Enter Khari Crossing",
+        "note": "Take +2 Weapon Set & Passive Points from Risu",
+        "optional": false
+      },
+      {
+        "order": 35,
+        "title": "Talk to the Hooded One and Travel to Vaal",
+        "optional": false
+      }
+    ],
+    "townNpcs": [
+      {
+        "npc": "Hooded One",
+        "role": "Access to Travel between the Interludes"
+      },
+      {
+        "npc": "Risu",
+        "role": "Quest Reward"
+      },
+      {
+        "npc": "Hilda",
+        "role": "Quest Reward"
+      }
+    ]
+  },
+  "P3_1": {
+    "areaId": "P3_1",
+    "areaName": "Ashen Forest",
+    "act": 7,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 37,
+        "title": "Interact with Ancient Monument",
+        "note": "Drops a LvL 13 Uncut Skill Gem",
+        "optional": true
+      },
+      {
+        "order": 38,
+        "title": "Enter Kriar Village",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Rare Belt",
+      "priority": "Recommended, force if Belt is weak"
+    }
+  },
+  "P3_2": {
+    "areaId": "P3_2",
+    "areaName": "Kriar Village",
+    "act": 7,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 39,
+        "title": "Kill Lythara, The Wayward Spear and Collect Gemcrust Skull",
+        "note": "+40 Spirit and LvL 14 Uncut Spirit Gem",
+        "optional": false
+      },
+      {
+        "order": 40,
+        "title": "Enter Glacial Tarn",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Random Greater Rune"
+    }
+  },
+  "P3_3": {
+    "areaId": "P3_3",
+    "areaName": "Glacial Tarn",
+    "act": 7,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 41,
+        "title": "Kill Essence at Checkpoint",
+        "optional": true
+      },
+      {
+        "order": 42,
+        "title": "Enter Howling Caves",
+        "optional": false
+      },
+      {
+        "order": 44,
+        "title": "Kill Rakkar, the Frozen Talon and Enter Kriar Peaks",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Greater Orb of Augmentation"
+    }
+  },
+  "P3_4": {
+    "areaId": "P3_4",
+    "areaName": "Howling Caves",
+    "act": 7,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 43,
+        "title": "Kill Abominable Yeti and Collect Ice Tusks. Return to Glacial Tarn",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Chaos Orb",
+      "priority": "Recommended"
+    }
+  },
+  "P3_5": {
+    "areaId": "P3_5",
+    "areaName": "Kriar Peaks",
+    "act": 7,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 45,
+        "title": "Talk to Elder Madox and Take Random Unique",
+        "note": "Acts as a One time Nameless Seer",
+        "optional": true
+      },
+      {
+        "order": 46,
+        "title": "Enter Etched Ravine",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Greater Orb of Transmutation"
+    }
+  },
+  "P3_6": {
+    "areaId": "P3_6",
+    "areaName": "Etched Ravine",
+    "act": 7,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 47,
+        "title": "Kill Stomrgore, the Guardian and Enter Cuachic Vault",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Exalted Orb",
+      "priority": "Recommended"
+    }
+  },
+  "P3_7": {
+    "areaId": "P3_7",
+    "areaName": "The Cuachic Vault",
+    "act": 7,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 48,
+        "title": "Collect Small Soul Core and open Vaults",
+        "note": "Contain several Magic Wall Chests",
+        "optional": true
+      },
+      {
+        "order": 49,
+        "title": "Kill Zelina, Blood Priestess and Zolin, Blood Priest",
+        "optional": false
+      },
+      {
+        "order": 50,
+        "title": "Talk to Doryani",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "leagueReward": {
+      "reward": "Vaal Orb"
+    }
+  },
+  "P3_Town": {
+    "areaId": "P3_Town",
+    "areaName": "The Glade",
+    "act": 7,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 36,
+        "title": "Talk to Doryani and enter Ashen Forest",
+        "optional": false
+      },
+      {
+        "order": 51,
+        "title": "Collect Reward from Hilda and travel to Kingsmarch in Act 4",
+        "note": "+2 Weapon Set & Passive Points",
+        "optional": false
+      }
+    ],
+    "townNpcs": [
+      {
+        "npc": "Hooded One",
+        "role": "Access to Travel between the Interludes"
+      },
+      {
+        "npc": "Risu",
+        "role": "Quest Reward"
+      },
+      {
+        "npc": "Hilda",
+        "role": "Quest Reward"
+      }
+    ]
+  },
+  "Sanctum_1": {
+    "areaId": "Sanctum_1",
+    "areaName": "Trial of the Sekhemas",
+    "act": 2,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 23,
+        "title": "Activate Waypoint. Clear the Trial",
+        "note": "The Trail can be delayed till Level 26 (Highest Level to still get decent XP here)",
+        "optional": true
+      }
+    ],
+    "townNpcs": []
+  },
+  "Sanctum_2": {
+    "areaId": "Sanctum_2",
+    "areaName": "Trial of the Sekhemas",
+    "act": 2,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 23,
+        "title": "Activate Waypoint. Clear the Trial",
+        "note": "The Trail can be delayed till Level 26 (Highest Level to still get decent XP here)",
+        "optional": true
+      }
+    ],
+    "townNpcs": []
+  },
+  "Sanctum_3": {
+    "areaId": "Sanctum_3",
+    "areaName": "Trial of the Sekhemas",
+    "act": 2,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 23,
+        "title": "Activate Waypoint. Clear the Trial",
+        "note": "The Trail can be delayed till Level 26 (Highest Level to still get decent XP here)",
+        "optional": true
+      }
+    ],
+    "townNpcs": []
+  },
+  "Sanctum_4": {
+    "areaId": "Sanctum_4",
+    "areaName": "Trial of the Sekhemas",
+    "act": 2,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 23,
+        "title": "Activate Waypoint. Clear the Trial",
+        "note": "The Trail can be delayed till Level 26 (Highest Level to still get decent XP here)",
+        "optional": true
+      }
+    ],
+    "townNpcs": []
+  }
+}

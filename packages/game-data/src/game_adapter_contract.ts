@@ -12,6 +12,7 @@ import type {
   PassiveTreeNodeMetadata,
   Poe2PermanentBonusReward,
   Poe2RuneSocketSuggestion,
+  Poe2ZoneGuideEntry,
   Poe2ZoneLandmarkHint,
   QuestDefinition,
   SupportedGameId,
@@ -56,6 +57,7 @@ export interface GameAdapter {
   getDefaultStartAreaId(): string;
   getPermanentCampaignBonuses(): readonly Poe2PermanentBonusReward[];
   getZoneLandmarkHints(areaId: string): Poe2ZoneLandmarkHint | null;
+  getCampaignZoneGuide(areaId: string): Poe2ZoneGuideEntry | null;
   getRuneSocketHints(): readonly Poe2RuneSocketSuggestion[];
   getLeagueStarterFilterMeta(): LeagueStarterFilterMetadata;
 }

@@ -3,11 +3,15 @@ import { poe2GameAdapter } from "@exile-hud/game-data";
 import { AlertTriangle, Compass, MapPin } from "lucide-react";
 import { useHudI18n } from "../i18n/hud_i18n_provider.js";
 import { localizeRouteSubNote } from "../i18n/route_subnote_localizer.js";
+import { useHudStepDetail } from "../step_detail/step_detail_provider.js";
+import { Poe2ZoneGuideDetailCard } from "./poe2_zone_guide_detail_card.js";
 
-/** Displays PoE 2 campaign zone landmarks, exit cues, and boss tips instead of PoE 1 map seed images. */
+/** Displays PoE 2 campaign zone landmarks, compiled Cyclon guide reads, exit cues, and boss tips. */
 export function Poe2ZoneLandmarksPanel({ snapshot }: { snapshot: HudSessionSnapshot }) {
   const { locale, appMsg } = useHudI18n();
+  const { detailLevel } = useHudStepDetail();
   const hint = poe2GameAdapter.getZoneLandmarkHints(snapshot.currentAreaId);
+  const guide = poe2GameAdapter.getCampaignZoneGuide(snapshot.currentAreaId);
   const zoneCheckpoints = snapshot.checkpoints.filter(
     (cp) => cp.areaId === snapshot.currentAreaId && (cp.subNotes.length > 0 || cp.directions.length > 0),
   );
@@ -16,6 +20,7 @@ export function Poe2ZoneLandmarksPanel({ snapshot }: { snapshot: HudSessionSnaps
   const exits = hint?.exitDirections ?? [];
   const landmarks = hint ? (locale === "pt-BR" ? hint.landmarksPtBr : hint.landmarksEn) : [];
   const bossTip = hint ? (locale === "pt-BR" ? hint.bossTipPtBr : hint.bossTipEn) : undefined;
+  const hasGuideDetail = detailLevel !== "compact" && Boolean(guide);
 
   return (
     <div className="flex flex-col h-full gap-2.5">
@@ -42,6 +47,14 @@ export function Poe2ZoneLandmarksPanel({ snapshot }: { snapshot: HudSessionSnaps
       </div>
 
       <div className="flex-1 space-y-2.5 overflow-y-auto pr-1">
+        {detailLevel === "compact" && guide?.simpleRead && (
+          <p className="text-xs text-hud-text/90 leading-snug">{guide.simpleRead}</p>
+        )}
+
+        {hasGuideDetail && (
+          <Poe2ZoneGuideDetailCard snapshot={snapshot} detailLevel={detailLevel} showBossTip={false} />
+        )}
+
         {landmarks.length > 0 && (
           <ul className="space-y-1.5 text-sm text-hud-text/90">
             {landmarks.map((line, idx) => (
@@ -63,7 +76,7 @@ export function Poe2ZoneLandmarksPanel({ snapshot }: { snapshot: HudSessionSnaps
           </div>
         )}
 
-        {subNotes.length > 0 && (
+        {detailLevel !== "compact" && subNotes.length > 0 && (
           <ul className="space-y-1 text-xs text-hud-muted pt-1 border-t border-hud-hairline">
             {subNotes.map((note, idx) => (
               <li key={`${note}-${idx}`} className="flex items-start gap-2">
@@ -74,7 +87,7 @@ export function Poe2ZoneLandmarksPanel({ snapshot }: { snapshot: HudSessionSnaps
           </ul>
         )}
 
-        {landmarks.length === 0 && !bossTip && subNotes.length === 0 && (
+        {landmarks.length === 0 && !bossTip && subNotes.length === 0 && !guide && (
           <p className="text-xs text-hud-muted py-3 leading-relaxed">{appMsg.poe2.noZoneLandmarksHint}</p>
         )}
       </div>

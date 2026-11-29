@@ -9,6 +9,7 @@ import type {
   LeagueStarterFilterMetadata,
   Poe2PermanentBonusReward,
   Poe2RuneSocketSuggestion,
+  Poe2ZoneGuideEntry,
   Poe2ZoneLandmarkHint,
   TwinkCatalogItem,
 } from "./game_adapter_contract.js";
@@ -239,6 +240,10 @@ export class Poe1CampaignGameAdapter implements GameAdapter {
   }
 
   getZoneLandmarkHints(): Poe2ZoneLandmarkHint | null {
+    return null;
+  }
+
+  getCampaignZoneGuide(): Poe2ZoneGuideEntry | null {
     return null;
   }
 

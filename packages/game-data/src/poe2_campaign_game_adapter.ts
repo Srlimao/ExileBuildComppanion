@@ -13,6 +13,7 @@ import type {
   PassiveTreeNodeMetadata,
   Poe2PermanentBonusReward,
   Poe2RuneSocketSuggestion,
+  Poe2ZoneGuideEntry,
   Poe2ZoneLandmarkHint,
   QuestDefinition,
   TwinkCatalogItem,
@@ -25,6 +26,7 @@ import {
   POE2_OPTIONAL_DETOUR_AREA_IDS,
   POE2_TRIALS,
   poe2Areas,
+  poe2CampaignZoneGuides,
   poe2DefaultRoutes,
   poe2GemAliases,
   poe2Gems,
@@ -221,6 +223,10 @@ export class Poe2CampaignGameAdapter implements GameAdapter {
 
   getZoneLandmarkHints(areaId: string): Poe2ZoneLandmarkHint | null {
     return poe2ZoneLandmarks[areaId] ?? null;
+  }
+
+  getCampaignZoneGuide(areaId: string): Poe2ZoneGuideEntry | null {
+    return poe2CampaignZoneGuides[areaId] ?? null;
   }
 
   getRuneSocketHints(): readonly Poe2RuneSocketSuggestion[] {

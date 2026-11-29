@@ -262,6 +262,8 @@ export interface Poe2ZoneLandmarkHint {
   bossTipPtBr?: string;
 }
 
+export * from "./poe2_campaign_guide_types.js";
+
 export interface Poe2RuneSocketSuggestion {
   id: string;
   category: "fire_res" | "cold_res" | "lightning_res" | "chaos_res" | "life" | "movement_speed" | "damage";
