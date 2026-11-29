@@ -27,6 +27,7 @@ import {
   POE2_TRIALS,
   poe2Areas,
   poe2CampaignZoneGuides,
+  poe2CampaignZoneGuidesPtBr,
   poe2DefaultRoutes,
   poe2GemAliases,
   poe2Gems,
@@ -225,7 +226,10 @@ export class Poe2CampaignGameAdapter implements GameAdapter {
     return poe2ZoneLandmarks[areaId] ?? null;
   }
 
-  getCampaignZoneGuide(areaId: string): Poe2ZoneGuideEntry | null {
+  getCampaignZoneGuide(areaId: string, locale: "en" | "pt-BR" = "en"): Poe2ZoneGuideEntry | null {
+    if (locale === "pt-BR") {
+      return poe2CampaignZoneGuidesPtBr[areaId] ?? poe2CampaignZoneGuides[areaId] ?? null;
+    }
     return poe2CampaignZoneGuides[areaId] ?? null;
   }
 

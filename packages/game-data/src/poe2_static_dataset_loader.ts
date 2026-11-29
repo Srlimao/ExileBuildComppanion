@@ -1,5 +1,6 @@
 import areasJson from "../data/poe2/areas.json" with { type: "json" };
 import campaignZoneGuidesJson from "../data/poe2/campaign_zone_guides.json" with { type: "json" };
+import campaignZoneGuidesPtBrJson from "../data/poe2/campaign_zone_guides_pt_br.json" with { type: "json" };
 import defaultRoutesJson from "../data/poe2/default_routes.json" with { type: "json" };
 import gemAliasesJson from "../data/poe2/gem_aliases.json" with { type: "json" };
 import gemsJson from "../data/poe2/gems.json" with { type: "json" };
@@ -25,6 +26,7 @@ import type {
 
 export const poe2Areas = areasJson as Record<string, AreaDefinition>;
 export const poe2CampaignZoneGuides = campaignZoneGuidesJson as Record<string, Poe2ZoneGuideEntry>;
+export const poe2CampaignZoneGuidesPtBr = campaignZoneGuidesPtBrJson as Record<string, Poe2ZoneGuideEntry>;
 export const poe2Gems = gemsJson as Record<string, GemDefinition>;
 export const poe2GemAliases = gemAliasesJson as Record<string, string>;
 export const poe2DefaultRoutes = defaultRoutesJson as Record<string, string>;

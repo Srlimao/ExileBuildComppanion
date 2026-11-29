@@ -11,7 +11,7 @@ export function Poe2ZoneLandmarksPanel({ snapshot }: { snapshot: HudSessionSnaps
   const { locale, appMsg } = useHudI18n();
   const { detailLevel } = useHudStepDetail();
   const hint = poe2GameAdapter.getZoneLandmarkHints(snapshot.currentAreaId);
-  const guide = poe2GameAdapter.getCampaignZoneGuide(snapshot.currentAreaId);
+  const guide = poe2GameAdapter.getCampaignZoneGuide(snapshot.currentAreaId, locale);
   const zoneCheckpoints = snapshot.checkpoints.filter(
     (cp) => cp.areaId === snapshot.currentAreaId && (cp.subNotes.length > 0 || cp.directions.length > 0),
   );

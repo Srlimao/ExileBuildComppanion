@@ -57,7 +57,7 @@ export interface GameAdapter {
   getDefaultStartAreaId(): string;
   getPermanentCampaignBonuses(): readonly Poe2PermanentBonusReward[];
   getZoneLandmarkHints(areaId: string): Poe2ZoneLandmarkHint | null;
-  getCampaignZoneGuide(areaId: string): Poe2ZoneGuideEntry | null;
+  getCampaignZoneGuide(areaId: string, locale?: "en" | "pt-BR"): Poe2ZoneGuideEntry | null;
   getRuneSocketHints(): readonly Poe2RuneSocketSuggestion[];
   getLeagueStarterFilterMeta(): LeagueStarterFilterMetadata;
 }

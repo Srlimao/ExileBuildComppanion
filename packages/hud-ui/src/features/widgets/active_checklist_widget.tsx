@@ -121,7 +121,7 @@ export function ActiveChecklistWidget({ snapshot, onToggleCheckpoint }: ActiveCh
               !shownUpcomingPreviewAreas.has(cp.areaId)
             ) {
               shownUpcomingPreviewAreas.add(cp.areaId);
-              upcomingSimpleRead = poe2GameAdapter.getCampaignZoneGuide(cp.areaId)?.simpleRead;
+              upcomingSimpleRead = poe2GameAdapter.getCampaignZoneGuide(cp.areaId, locale)?.simpleRead;
             }
 
             return (

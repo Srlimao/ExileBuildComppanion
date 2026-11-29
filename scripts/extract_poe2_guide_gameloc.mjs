@@ -1,10 +1,11 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 const ROOT = process.cwd();
-const IN_GUIDES_PATH = path.join(ROOT, "packages", "game-data", "data", "poe2", "campaign_zone_guides.json");
-const OUT_GAMELOC_PATH = path.join(ROOT, "localization", "poe2_campaign_guide_en.json");
+const DEFAULT_IN_GUIDES_PATH = path.join(ROOT, "packages", "game-data", "data", "poe2", "campaign_zone_guides.json");
+const DEFAULT_OUT_GAMELOC_PATH = path.join(ROOT, "localization", "poe2_campaign_guide_en.json");
 const GUIDE_TONE = "concise gaming guide, Path of Exile 2 terminology";
 
 const pad2 = (n) => String(n).padStart(2, "0");
@@ -129,8 +130,10 @@ const ARRAY_FIELD_SPECS = [
   },
 ];
 
-export function extractPoe2GuideGameloc() {
-  const guides = JSON.parse(fs.readFileSync(IN_GUIDES_PATH, "utf8"));
+export function extractPoe2GuideGameloc(opts = {}) {
+  const inPath = path.resolve(ROOT, opts.inPath ?? DEFAULT_IN_GUIDES_PATH);
+  const outPath = path.resolve(ROOT, opts.outPath ?? DEFAULT_OUT_GAMELOC_PATH);
+  const guides = JSON.parse(fs.readFileSync(inPath, "utf8"));
   const groups = buildZoneGroups(guides);
   const { firstByNpcRole, skipNpcKey } = collectNpcTownTargets(groups);
   const seenIds = new Set();
@@ -254,9 +257,10 @@ export function extractPoe2GuideGameloc() {
     });
   }
 
-  fs.mkdirSync(path.dirname(OUT_GAMELOC_PATH), { recursive: true });
-  fs.writeFileSync(OUT_GAMELOC_PATH, JSON.stringify(units, null, 2) + "\n", "utf8");
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
+  fs.writeFileSync(outPath, JSON.stringify(units, null, 2) + "\n", "utf8");
   return {
+    outPath,
     canonicalZones: groups.length,
     mirroredZoneVariants: groups.reduce((sum, grp) => sum + grp.mirrorAreaIds.length, 0),
     totalUnits: units.length,
@@ -264,5 +268,17 @@ export function extractPoe2GuideGameloc() {
   };
 }
 
-const summary = extractPoe2GuideGameloc();
-console.log(`Extracted GameLoc JSON -> ${path.relative(ROOT, OUT_GAMELOC_PATH)}`, summary);
+function isDirectRun() {
+  if (!process.argv[1]) return false;
+  return path.resolve(process.argv[1]).toLowerCase() === path.resolve(fileURLToPath(import.meta.url)).toLowerCase();
+}
+
+if (isDirectRun()) {
+  const summary = extractPoe2GuideGameloc();
+  console.log(`Extracted GameLoc JSON -> ${path.relative(ROOT, summary.outPath)}`, {
+    canonicalZones: summary.canonicalZones,
+    mirroredZoneVariants: summary.mirroredZoneVariants,
+    totalUnits: summary.totalUnits,
+    fieldCounts: summary.fieldCounts,
+  });
+}

@@ -1,3 +1,6 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { poe1GameAdapter, poe2Areas, poe2CampaignZoneGuides, poe2GameAdapter } from "@exile-hud/game-data";
 import {
   CAMPAIGN_STEP_DETAIL_LEVELS,
@@ -10,6 +13,7 @@ import {
   subscribeStepDetailLevelChanges,
 } from "@exile-hud/hud-ui";
 import { describe, expect, it, vi } from "vitest";
+import { applyTranslatedUnitsToGuides } from "../../../scripts/import_poe2_guide_gameloc.mjs";
 
 describe("poe2_step_detail_and_guide", () => {
   it("resolves compiled PoE 2 campaign guides across Acts 1-4, towns, and Interludes", () => {
@@ -120,5 +124,55 @@ describe("poe2_step_detail_and_guide", () => {
     expect(Object.keys(en.levels).sort()).toEqual(["compact", "detailed", "standard"]);
     expect(pt.showMore(3)).toContain("3");
     expect(en.showMore(3)).toContain("3");
+  });
+
+  it("re-injects stripped GameLoc units and propagates mirrorAreaIds across zone variants and towns", () => {
+    const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
+    const sourceUnits = JSON.parse(
+      fs.readFileSync(path.join(repoRoot, "localization", "poe2_campaign_guide_en.json"), "utf8"),
+    ) as Array<{ id: string; text: string }>;
+
+    // Pass minimal { id, text } container document (simulating a translator stripping extra metadata)
+    const translatedPayload = {
+      entries: {
+        "PoE2.Act1.G1_2.SimpleRead": { text: "Leitura simples de Clearfell PT-BR" },
+        "PoE2.Act1.G1_2.LayoutClue.01": { text: "Pista 1 de Clearfell PT-BR" },
+        "PoE2.Act1.G1_2.Task.004.Title": { text: "Mate Beira da Alcateia Podre" },
+        "PoE2.Act1.G1_2.Task.004.Note": { text: "Bônus permanente +10% Res Gelo" },
+        "PoE2.Act1.G1_2.LeagueReward.Reward": { text: "Orbe de Transmutação" },
+        "PoE2.Act2.G2_3.SimpleRead": { text: "Portões de Halani espelhado PT-BR" },
+        "PoE2.Interlude1.P1_Town.TownNpc.Hooded_One.Role": { text: "Viajar entre os Interlúdios" },
+      },
+    };
+
+    const { guides, stats } = applyTranslatedUnitsToGuides(poe2CampaignZoneGuides, sourceUnits, translatedPayload);
+    expect(stats.matchedUnits).toBe(7);
+    expect(stats.translatedUnits).toBe(7);
+    expect(stats.unknownIds).toEqual([]);
+
+    expect(guides.G1_2?.simpleRead).toBe("Leitura simples de Clearfell PT-BR");
+    expect(guides.G1_2?.layoutClues[0]).toBe("Pista 1 de Clearfell PT-BR");
+    expect(guides.G1_2?.tasks.find((t: { order: number }) => t.order === 4)).toMatchObject({
+      title: "Mate Beira da Alcateia Podre",
+      note: "Bônus permanente +10% Res Gelo",
+    });
+    expect(guides.G1_2?.leagueReward?.reward).toBe("Orbe de Transmutação");
+
+    // Verify mirrorAreaIds propagation for duplicate Halani Gates & Interlude Town NPCs
+    expect(guides.G2_3a?.simpleRead).toBe("Portões de Halani espelhado PT-BR");
+    expect(guides.G2_3s?.simpleRead).toBe("Portões de Halani espelhado PT-BR");
+    expect(guides.P2_Town?.townNpcs.find((n: { npc: string }) => n.npc === "Hooded One")?.role).toBe(
+      "Viajar entre os Interlúdios",
+    );
+    expect(guides.P3_Town?.townNpcs.find((n: { npc: string }) => n.npc === "Hooded One")?.role).toBe(
+      "Viajar entre os Interlúdios",
+    );
+  });
+
+  it("falls back safely to English PoE 2 guides when pt-BR dataset is empty", () => {
+    const enGuide = poe2GameAdapter.getCampaignZoneGuide("G1_2", "en");
+    const ptFallback = poe2GameAdapter.getCampaignZoneGuide("G1_2", "pt-BR");
+    expect(enGuide).not.toBeNull();
+    expect(ptFallback).toEqual(enGuide);
   });
 });

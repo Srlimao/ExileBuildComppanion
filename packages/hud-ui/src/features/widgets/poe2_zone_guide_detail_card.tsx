@@ -30,7 +30,7 @@ export function Poe2ZoneGuideDetailCard({
 
   if (detailLevel === "compact") return null;
 
-  const guide = poe2GameAdapter.getCampaignZoneGuide(snapshot.currentAreaId);
+  const guide = poe2GameAdapter.getCampaignZoneGuide(snapshot.currentAreaId, locale);
   const landmark = poe2GameAdapter.getZoneLandmarkHints(snapshot.currentAreaId);
   if (!guide && !landmark) return null;
 
