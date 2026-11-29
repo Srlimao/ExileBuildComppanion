@@ -1,5 +1,6 @@
 node_modules/
 dist/
+docs/
 .wrangler/
 .upstream-cache/
 apps/desktop/src-tauri/target/
@@ -10,3 +11,5 @@ apps/desktop/src-tauri/gen/
 .env.*
 .DS_Store
 Thumbs.db
+playwright-report/
+test-results/

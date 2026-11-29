@@ -85,10 +85,12 @@ export default {
       const action = match[2]!;
       const stub = env.SESSION_ROOMS.get(env.SESSION_ROOMS.idFromName(roomId));
       const internalUrl = `https://session-room/${action}${url.search}`;
+      const body =
+        request.method === "GET" || request.method === "HEAD" ? undefined : await request.arrayBuffer();
       const forwarded = new Request(internalUrl, {
         method: request.method,
         headers: request.headers,
-        body: request.method === "GET" || request.method === "HEAD" ? undefined : request.body,
+        body,
       });
       const response = await stub.fetch(forwarded);
       return withCors(response);

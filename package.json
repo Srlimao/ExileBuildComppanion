@@ -15,12 +15,14 @@
     "deploy:all": "pnpm run build && git push origin main",
     "build:all": "pnpm --filter @exile-hud/core build && pnpm --filter @exile-hud/pwa build && pnpm --filter @exile-hud/desktop build",
     "test": "pnpm --filter @exile-hud/core test && pnpm --filter @exile-hud/edge-worker test && pnpm --filter @exile-hud/pwa test && pnpm --filter @exile-hud/desktop test",
+    "test:e2e": "playwright test",
     "dev:edge": "pnpm run build && wrangler dev",
     "dev:pwa": "pnpm --filter @exile-hud/pwa dev",
     "dev:desktop": "pnpm --filter @exile-hud/desktop tauri dev"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250310.0",
+    "@playwright/test": "^1.65.1",
     "@types/node": "^22.13.10",
     "@types/ws": "^8.18.0",
     "sharp": "^0.33.5",
