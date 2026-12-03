@@ -162,7 +162,7 @@ export function BuildFinderWindowApp() {
         <div className="flex items-center gap-2.5 min-w-0">
           <Compass className="h-4 w-4 text-hud-accent shrink-0" />
           <span className="text-sm font-semibold text-hud-text">{msg.windowTitle}</span>
-          <span className="rounded-md bg-hud-subtle border border-hud-hairline px-2 py-0.5 text-[10px] font-semibold uppercase text-hud-accent">
+          <span className="rounded-md bg-hud-subtle border border-hud-hairline px-2 py-0.5 text-[11px] font-mono font-semibold uppercase text-hud-accent">
             {gameId === "poe2" ? "PoE 2" : "PoE 1"}
           </span>
           {(latestPatch || activeLeague) && (

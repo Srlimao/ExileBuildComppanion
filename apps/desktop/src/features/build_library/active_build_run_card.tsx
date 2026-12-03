@@ -14,7 +14,7 @@ interface ActiveBuildRunCardProps {
 
 const CONFIRM_TIMEOUT_MS = 4000;
 
-/** Unified active build summary + campaign progress + 2-step reset card for the Builds tab. */
+/** Unified active build summary + campaign progress + 2-step reset header for the Builds tab. */
 export function ActiveBuildRunCard({
   activeEntry,
   snapshot,
@@ -52,14 +52,16 @@ export function ActiveBuildRunCard({
   const elapsedMs = snapshot?.runElapsedMs ?? activeEntry?.runElapsedMs ?? 0;
 
   return (
-    <section className="rounded-xl bg-hud-surface border border-hud-hairline p-3 space-y-2.5">
+    <section className="pb-3.5 border-b border-hud-hairline space-y-2.5">
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
-          <div className="flex items-center gap-1.5 min-w-0">
-            <span className="h-1.5 w-1.5 rounded-full bg-hud-ok shrink-0" />
-            <h2 className="text-xs font-bold text-hud-text truncate">{buildName}</h2>
+          <div className="flex items-center gap-2 min-w-0">
+            <h2 className="text-sm font-semibold text-hud-text truncate">{buildName}</h2>
+            <span className="text-[11px] font-mono font-semibold text-hud-accent shrink-0">
+              {appMsg.desktop.activeBadge}
+            </span>
           </div>
-          <div className="text-[11px] text-hud-muted mt-0.5 truncate flex items-center gap-1">
+          <div className="text-xs text-hud-muted mt-0.5 truncate flex items-center gap-1">
             <span className="truncate">
               {classLabel}
               {linkedChar ? ` · ${linkedChar}` : ""}
@@ -106,7 +108,7 @@ export function ActiveBuildRunCard({
             style={{ width: `${pct}%` }}
           />
         </div>
-        <div className="flex items-center justify-between gap-2 text-[10px] font-mono tabular-nums text-hud-muted">
+        <div className="flex items-center justify-between gap-2 text-[11px] font-mono tabular-nums text-hud-muted">
           <span className="truncate">
             {appMsg.desktop.progressCounts(completedSteps, totalSteps, completedGems, totalGems)}
           </span>
@@ -115,7 +117,7 @@ export function ActiveBuildRunCard({
       </div>
 
       {confirming && (
-        <div className="flex items-center justify-between gap-2 pt-2 border-t border-hud-hairline text-[11px]">
+        <div className="flex items-center justify-between gap-2 pt-2 border-t border-hud-hairline text-xs">
           <span className="text-hud-danger truncate">{appMsg.desktop.resetRunConfirmPrompt}</span>
           <div className="flex items-center gap-1.5 shrink-0">
             <button
@@ -125,7 +127,7 @@ export function ActiveBuildRunCard({
                 onResetProgress();
                 setConfirming(false);
               }}
-              className="rounded-md bg-hud-danger px-2 py-0.5 text-[11px] font-semibold text-white cursor-pointer"
+              className="rounded-md bg-hud-danger-bg px-2.5 py-1 text-[11px] font-semibold text-hud-danger-fg cursor-pointer"
             >
               {appMsg.desktop.confirmReset}
             </button>
@@ -133,7 +135,7 @@ export function ActiveBuildRunCard({
               type="button"
               data-testid="pc-cancel-reset-progress-btn"
               onClick={() => setConfirming(false)}
-              className="rounded-md bg-hud-subtle px-2 py-0.5 text-[11px] text-hud-muted hover:text-hud-text cursor-pointer"
+              className="rounded-md bg-hud-subtle px-2.5 py-1 text-[11px] text-hud-muted hover:text-hud-text cursor-pointer"
             >
               {appMsg.desktop.cancel}
             </button>

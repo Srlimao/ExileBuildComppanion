@@ -76,11 +76,11 @@ afterEach(() => {
 });
 
 describe("HUD theme tokens and contrast guards", () => {
-  it("defaults fresh devices to OLED Black + Chalk Monochrome", () => {
+  it("defaults fresh devices to OLED Black + Exile Gold", () => {
     expect(DEFAULT_HUD_THEME).toEqual({
       mode: "oled",
-      accentId: "chalk",
-      customHex: "#eab308"
+      accentId: "gold",
+      customHex: "#f59e0b"
     });
     expect(HUD_THEME_STORAGE_KEY).toBe("exile_hud_theme_v1");
     expect(HUD_ACCENT_SWATCHES.length).toBeGreaterThanOrEqual(6);

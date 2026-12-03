@@ -210,8 +210,7 @@ export function OverlayTopDockBar({
               max={100}
               value={config.opacityPercent}
               onChange={(e) => onUpdateConfig({ ...config, opacityPercent: Number(e.target.value) })}
-              className="w-20 cursor-pointer"
-              style={{ accentColor: "var(--hud-accent)" }}
+              className="w-20 cursor-pointer hud-range"
             />
           </label>
         </div>

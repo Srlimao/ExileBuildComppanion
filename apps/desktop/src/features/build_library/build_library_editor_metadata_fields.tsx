@@ -39,7 +39,7 @@ export function BuildLibraryEditorMetadataFields({
             value={characterName}
             onChange={(e) => onChangeCharacterName(e.target.value)}
             placeholder={appMsg.desktop.linkedCharPlaceholder}
-            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent"
+            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:border-hud-accent"
           />
         </label>
         <label className="space-y-1 min-w-0">
@@ -51,7 +51,7 @@ export function BuildLibraryEditorMetadataFields({
             value={selectedLeague}
             onChange={(e) => onChangeSelectedLeague(e.target.value)}
             placeholder={appMsg.desktop.linkedLeaguePlaceholder}
-            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent"
+            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:border-hud-accent"
           />
         </label>
       </div>
@@ -63,7 +63,7 @@ export function BuildLibraryEditorMetadataFields({
           value={notes}
           onChange={(e) => onChangeNotes(e.target.value)}
           placeholder={appMsg.desktop.notesPlaceholder}
-          className="w-full rounded-lg bg-hud-subtle border border-hud-hairline p-2.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent resize-none"
+          className="w-full rounded-lg bg-hud-subtle border border-hud-hairline p-2.5 text-xs text-hud-text focus:border-hud-accent resize-none"
         />
       </label>
 
@@ -83,7 +83,7 @@ export function BuildLibraryEditorMetadataFields({
             value={customRouteText}
             onChange={(e) => onChangeCustomRoute(e.target.value)}
             placeholder={appMsg.desktop.customRoutePlaceholder}
-            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline p-2.5 text-xs font-mono text-hud-text focus:outline-none focus:border-hud-accent resize-none"
+            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline p-2.5 text-xs font-mono text-hud-text focus:border-hud-accent resize-none"
           />
         )}
       </div>

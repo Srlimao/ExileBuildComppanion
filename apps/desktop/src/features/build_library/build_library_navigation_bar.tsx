@@ -60,14 +60,14 @@ export function BuildLibraryNavigationBar({
             value={searchQuery}
             onChange={(e) => onChangeSearch(e.target.value)}
             placeholder={appMsg.desktop.searchBuildsPlaceholder}
-            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline pl-8 pr-2.5 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent"
+            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline pl-8 pr-2.5 py-1.5 text-xs text-hud-text focus:border-hud-accent"
           />
         </div>
         <select
           value={sortKey}
           onChange={(e) => onChangeSort(e.target.value as BuildSortKey)}
           aria-label={appMsg.desktop.sortLabel}
-          className="rounded-lg bg-hud-subtle border border-hud-hairline px-2 py-1.5 text-[11px] text-hud-text focus:outline-none focus:border-hud-accent cursor-pointer shrink-0"
+          className="rounded-lg bg-hud-subtle border border-hud-hairline px-2 py-1.5 text-[11px] text-hud-text focus:border-hud-accent cursor-pointer shrink-0"
         >
           {(["updated", "name", "class", "level"] as BuildSortKey[]).map((key) => (
             <option key={key} value={key} className="bg-hud-surface text-hud-text">
@@ -173,7 +173,7 @@ export function BuildLibraryNavigationBar({
               }
             }}
             placeholder={appMsg.desktop.newFolderPlaceholder}
-            className="flex-1 min-w-0 rounded-lg bg-hud-subtle border border-hud-accent px-2.5 py-1.5 text-xs text-hud-text focus:outline-none"
+            className="flex-1 min-w-0 rounded-lg bg-hud-subtle border border-hud-accent px-2.5 py-1.5 text-xs text-hud-text"
           />
           <button
             type="button"

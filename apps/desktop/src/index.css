@@ -10,10 +10,10 @@
   --hud-text: #f4f4f5;
   --hud-muted: #a1a1aa;
   --hud-dim: #7c7c86;
-  --hud-accent: #ffffff;
+  --hud-accent: #f59e0b;
   --hud-accent-fg: #09090b;
-  --hud-accent-soft: rgba(255, 255, 255, 0.14);
-  --hud-accent-glow: rgba(255, 255, 255, 0.72);
+  --hud-accent-soft: rgba(245, 158, 11, 0.16);
+  --hud-accent-glow: rgba(245, 158, 11, 0.72);
   --hud-quest: #eab308;
   --hud-ok: #34d399;
   --hud-warn: #fbbf24;
@@ -99,4 +99,60 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--hud-dim);
+}
+
+.hud-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--hud-hairline);
+}
+
+.hud-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--hud-accent);
+  border: 2px solid var(--hud-bg);
+  cursor: pointer;
+}
+
+.hud-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--hud-accent);
+  border: 2px solid var(--hud-bg);
+  cursor: pointer;
+}
+
+.hud-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--hud-hairline);
+}
+
+.hud-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--hud-accent);
+  border: 2px solid var(--hud-bg);
+  cursor: pointer;
+}
+
+.hud-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--hud-accent);
+  border: 2px solid var(--hud-bg);
+  cursor: pointer;
 }

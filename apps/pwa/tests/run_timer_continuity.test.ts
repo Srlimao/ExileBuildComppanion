@@ -9,6 +9,7 @@ import { poe1GameAdapter } from "@exile-hud/game-data";
 import {
   clearRunTimerAnchorCache,
   computeLiveRunElapsedMs,
+  computeRollingActSplitsWindow,
   formatRunTimerClock,
   syncRunTimerSnapshot,
 } from "@exile-hud/hud-ui";
@@ -175,5 +176,13 @@ describe("run_timer_clock_tracker continuity across tabs and modes", () => {
     const resetAtZero = resetSnapshotProgress(dirtyAtZero);
     const resetAnchor2 = syncRunTimerSnapshot(resetAtZero, 30_000);
     expect(computeLiveRunElapsedMs(resetAnchor2, 30_000)).toBe(0);
+  });
+
+  it("computes a rolling 3-stage act splits window centered on currentAct", () => {
+    expect(computeRollingActSplitsWindow(1, 10)).toEqual([1, 2, 3]);
+    expect(computeRollingActSplitsWindow(2, 10)).toEqual([1, 2, 3]);
+    expect(computeRollingActSplitsWindow(6, 10)).toEqual([5, 6, 7]);
+    expect(computeRollingActSplitsWindow(10, 10)).toEqual([8, 9, 10]);
+    expect(computeRollingActSplitsWindow(7, 7)).toEqual([5, 6, 7]);
   });
 });

@@ -113,7 +113,7 @@ export function BuildLibraryManagerView(props: BuildLibraryManagerViewProps) {
         </p>
       )}
 
-      <div className="space-y-1.5">
+      <div className="divide-y divide-hud-hairline border-t border-hud-hairline">
         {childFolders.map((folder) => (
           <BuildLibraryFolderRow
             key={folder}
@@ -143,7 +143,7 @@ export function BuildLibraryManagerView(props: BuildLibraryManagerViewProps) {
         ))}
 
         {childFolders.length === 0 && visibleBuilds.length === 0 && (
-          <div className="rounded-xl bg-hud-subtle/30 border border-hud-hairline/50 px-3 py-6 text-center text-xs text-hud-muted">
+          <div className="px-3 py-8 text-center text-xs text-hud-muted">
             {searching ? appMsg.desktop.emptySearchMsg : appMsg.desktop.emptyFolderMsg}
           </div>
         )}

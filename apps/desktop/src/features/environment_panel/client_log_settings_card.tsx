@@ -1,4 +1,4 @@
-import { useHudI18n } from "@exile-hud/hud-ui";
+import { HudSwitch, useHudI18n } from "@exile-hud/hud-ui";
 import { ClipboardCopy, GitBranch } from "lucide-react";
 import { useEffect, useState } from "react";
 
@@ -18,7 +18,7 @@ interface ClientLogSettingsCardProps {
 
 const TREE_HOTKEYS = ["P", "T", "K", "Tab", "F1", "F2", "F3", "F4", "Off"] as const;
 
-/** Client.txt log watcher path, auto-clipboard regex, and passive-tree hotkey settings card. */
+/** Client.txt log watcher path, auto-clipboard regex, and passive-tree hotkey settings section. */
 export function ClientLogSettingsCard({
   clientLogPath,
   clientLogFound,
@@ -40,11 +40,11 @@ export function ClientLogSettingsCard({
   }, [clientLogPath]);
 
   return (
-    <section className="rounded-xl bg-hud-surface border border-hud-hairline p-3.5 space-y-3">
+    <section className="pb-3.5 border-b border-hud-hairline space-y-3">
       <div className="flex items-center justify-between gap-2">
         <h2 className="text-xs font-semibold text-hud-text">{appMsg.desktop.clientTxtTitle}</h2>
         <span
-          className={`inline-flex items-center gap-1.5 text-[10px] font-mono ${
+          className={`inline-flex items-center gap-1.5 text-[11px] font-mono ${
             clientLogFound ? "text-hud-ok" : "text-hud-warn"
           }`}
         >
@@ -60,7 +60,7 @@ export function ClientLogSettingsCard({
           type="text"
           value={draftPath}
           onChange={(e) => setDraftPath(e.target.value)}
-          className="flex-1 min-w-0 rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs font-mono text-hud-text focus:outline-none focus:border-hud-accent"
+          className="flex-1 min-w-0 rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs font-mono text-hud-text focus:border-hud-accent"
         />
         <button
           type="button"
@@ -78,16 +78,15 @@ export function ClientLogSettingsCard({
         </button>
       </div>
 
-      <div className="flex items-center justify-between gap-2 pt-2 border-t border-hud-hairline">
-        <label className="inline-flex items-center gap-2 text-xs text-hud-text cursor-pointer min-w-0">
-          <input
-            type="checkbox"
+      <div className="flex items-center justify-between gap-2 pt-2.5 border-t border-hud-hairline">
+        <div className="flex items-center gap-2.5 min-w-0">
+          <HudSwitch
             checked={autoClipboard}
-            onChange={onToggleAutoClipboard}
-            style={{ accentColor: "var(--hud-accent)" }}
+            ariaLabel={appMsg.desktop.autoCopyRegex}
+            onChange={() => onToggleAutoClipboard()}
           />
-          <span className="truncate">{appMsg.desktop.autoCopyRegex}</span>
-        </label>
+          <span className="text-xs text-hud-text truncate">{appMsg.desktop.autoCopyRegex}</span>
+        </div>
         <button
           type="button"
           onClick={() => void onCopyRegexNow()}
@@ -99,21 +98,21 @@ export function ClientLogSettingsCard({
         </button>
       </div>
 
-      <div className="flex items-center justify-between gap-2 pt-2 border-t border-hud-hairline text-xs">
+      <div className="flex items-center justify-between gap-2 pt-2.5 border-t border-hud-hairline text-xs">
         <div className="flex items-center gap-1.5 text-hud-text min-w-0">
           <GitBranch className="h-3.5 w-3.5 text-hud-accent shrink-0" />
           <span className="truncate">{appMsg.desktop.passiveTreeHotkey}</span>
         </div>
         <div className="flex items-center gap-2 shrink-0">
           <span
-            className={`text-[10px] font-mono ${inGameTreeOpen ? "text-hud-ok" : "text-hud-muted"}`}
+            className={`text-[11px] font-mono ${inGameTreeOpen ? "text-hud-ok" : "text-hud-muted"}`}
           >
             {inGameTreeOpen ? appMsg.desktop.openState : appMsg.desktop.closedState}
           </span>
           <select
             value={passiveTreeHotkey}
             onChange={(e) => onChangePassiveTreeHotkey(e.target.value)}
-            className="rounded-lg bg-hud-subtle border border-hud-hairline px-2 py-1 text-xs font-mono text-hud-text focus:outline-none focus:border-hud-accent cursor-pointer"
+            className="rounded-lg bg-hud-subtle border border-hud-hairline px-2 py-1 text-xs font-mono text-hud-text focus:border-hud-accent cursor-pointer"
           >
             {TREE_HOTKEYS.map((k) => (
               <option key={k} value={k} className="bg-hud-surface text-hud-text">

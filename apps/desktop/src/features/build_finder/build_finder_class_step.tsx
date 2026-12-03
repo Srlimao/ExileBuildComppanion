@@ -4,7 +4,7 @@ import {
   type SupportedGameId,
 } from "@exile-hud/core";
 import { useHudI18n } from "@exile-hud/hud-ui";
-import { ArrowRight, Compass, Sparkles } from "lucide-react";
+import { ArrowRight, Compass } from "lucide-react";
 
 interface BuildFinderClassStepProps {
   gameId: SupportedGameId;
@@ -104,7 +104,7 @@ export function BuildFinderClassStep({
                       key={asc}
                       type="button"
                       onClick={() => onSelectClass(def.baseClass, ascActive ? "" : asc)}
-                      className={`px-1.5 py-0.5 rounded-md text-[10px] border transition-colors cursor-pointer ${
+                      className={`px-1.5 py-0.5 rounded-md text-[11px] border transition-colors cursor-pointer ${
                         ascActive
                           ? "bg-hud-accent text-hud-accent-fg border-hud-accent font-semibold"
                           : "bg-hud-subtle/70 border-hud-hairline text-hud-muted hover:text-hud-text"
@@ -127,7 +127,6 @@ export function BuildFinderClassStep({
           onClick={onNext}
           className="rounded-lg bg-hud-accent text-hud-accent-fg hover:opacity-90 px-4 py-2 text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer"
         >
-          <Sparkles className="h-3.5 w-3.5" />
           {msg.nextTagsBtn}
           <ArrowRight className="h-3.5 w-3.5" />
         </button>

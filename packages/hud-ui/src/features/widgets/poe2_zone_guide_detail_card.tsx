@@ -1,6 +1,6 @@
 import type { HudSessionSnapshot } from "@exile-hud/core";
 import { poe2GameAdapter } from "@exile-hud/game-data";
-import { AlertTriangle, Compass, GitBranch, Info, MapPin, Sparkles, Users } from "lucide-react";
+import { AlertTriangle, Award, Compass, GitBranch, Info, MapPin, Users } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useHudI18n } from "../i18n/hud_i18n_provider.js";
 import { STEP_DETAIL_MESSAGES } from "../step_detail/step_detail_messages.js";
@@ -59,11 +59,11 @@ export function Poe2ZoneGuideDetailCard({
   return (
     <div
       data-testid="poe2-zone-guide-card"
-      className="rounded-lg bg-hud-subtle/60 border border-hud-hairline px-2.5 py-2 space-y-2 text-xs"
+      className="border-y border-hud-hairline py-2.5 space-y-2 text-xs"
     >
       {simpleRead && (
         <div className="space-y-0.5">
-          <div className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-hud-accent">
+          <div className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-hud-accent">
             <Compass className="h-3 w-3 shrink-0" />
             <span>{detailMsg.zoneReadLabel}</span>
             <span className="text-hud-muted font-normal normal-case tracking-normal truncate">
@@ -76,20 +76,20 @@ export function Poe2ZoneGuideDetailCard({
 
       {visibleTasks.length > 0 && (
         <div className="space-y-1 pt-1.5 border-t border-hud-hairline/70">
-          <div className="text-[10px] font-semibold uppercase tracking-wider text-hud-muted">
+          <div className="text-[11px] font-semibold uppercase tracking-wider text-hud-muted">
             {detailMsg.zoneTasksLabel}
           </div>
           <ul className="space-y-1">
             {visibleTasks.map((task) => (
               <li key={`${task.order}-${task.title}`} className="flex items-start gap-1.5 leading-snug">
-                <span className="font-mono text-[10px] text-hud-muted mt-0.5 shrink-0">#{task.order}</span>
+                <span className="font-mono text-[11px] text-hud-muted shrink-0">#{task.order}</span>
                 <div className="min-w-0 flex-1">
                   <span className={task.optional ? "text-hud-text/75" : "text-hud-text font-medium"}>
                     {task.title}
                   </span>
                   {task.optional && (
-                    <span className="ml-1.5 px-1 py-0.2 rounded bg-hud-bg border border-hud-hairline text-[9px] font-semibold uppercase text-hud-muted">
-                      {detailMsg.optionalBadge}
+                    <span className="ml-1.5 font-mono text-[11px] text-hud-muted">
+                      ({detailMsg.optionalBadge})
                     </span>
                   )}
                   {task.note && (
@@ -105,14 +105,14 @@ export function Poe2ZoneGuideDetailCard({
       {detailLevel === "detailed" && clues.length > 0 && (
         <div className="space-y-1 pt-1.5 border-t border-hud-hairline/70">
           <div className="flex items-center justify-between gap-2">
-            <span className="text-[10px] font-semibold uppercase tracking-wider text-hud-muted">
+            <span className="text-[11px] font-semibold uppercase tracking-wider text-hud-muted">
               {detailMsg.layoutCluesLabel}
             </span>
             {clues.length > 4 && (
               <button
                 type="button"
                 onClick={() => setExpandClues((v) => !v)}
-                className="text-[10px] text-hud-accent hover:underline cursor-pointer"
+                className="text-[11px] text-hud-accent hover:underline cursor-pointer"
               >
                 {expandClues ? detailMsg.showLess : detailMsg.showMore(clues.length - 4)}
               </button>
@@ -132,7 +132,7 @@ export function Poe2ZoneGuideDetailCard({
       {detailLevel === "detailed" && decisions.length > 0 && (
         <div className="space-y-1 pt-1.5 border-t border-hud-hairline/70">
           <div className="flex items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-hud-muted">
+            <span className="inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider text-hud-muted">
               <GitBranch className="h-3 w-3 shrink-0" />
               <span>{detailMsg.decisionPathLabel}</span>
             </span>
@@ -140,7 +140,7 @@ export function Poe2ZoneGuideDetailCard({
               <button
                 type="button"
                 onClick={() => setExpandDecisions((v) => !v)}
-                className="text-[10px] text-hud-accent hover:underline cursor-pointer"
+                className="text-[11px] text-hud-accent hover:underline cursor-pointer"
               >
                 {expandDecisions ? detailMsg.showLess : detailMsg.showMore(decisions.length - 3)}
               </button>
@@ -161,7 +161,7 @@ export function Poe2ZoneGuideDetailCard({
         <div className="space-y-1 pt-1.5 border-t border-hud-hairline/70">
           {pois.length > 0 && (
             <>
-              <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-hud-muted">
+              <div className="flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider text-hud-muted">
                 <MapPin className="h-3 w-3 shrink-0" />
                 <span>{detailMsg.pointsOfInterestLabel}</span>
               </div>
@@ -175,8 +175,8 @@ export function Poe2ZoneGuideDetailCard({
             </>
           )}
           {leagueReward && (
-            <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-hud-bg border border-hud-hairline text-[11px] text-hud-quest">
-              <Sparkles className="h-3 w-3 shrink-0" />
+            <div className="inline-flex items-center gap-1.5 text-[11px] text-hud-quest pt-0.5">
+              <Award className="h-3 w-3 shrink-0" />
               <span>
                 {detailMsg.leagueRewardLabel}: {leagueReward.reward}
                 {leagueReward.priority ? ` (${leagueReward.priority})` : ""}
@@ -188,7 +188,7 @@ export function Poe2ZoneGuideDetailCard({
 
       {detailLevel === "detailed" && townNpcs.length > 0 && (
         <div className="space-y-1 pt-1.5 border-t border-hud-hairline/70">
-          <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-hud-muted">
+          <div className="flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider text-hud-muted">
             <Users className="h-3 w-3 shrink-0" />
             <span>{detailMsg.townNpcsLabel}</span>
           </div>
@@ -203,8 +203,8 @@ export function Poe2ZoneGuideDetailCard({
       )}
 
       {detailLevel === "detailed" && notes.length > 0 && (
-        <div className="rounded-md border border-hud-hairline bg-hud-bg/70 px-2 py-1.5 space-y-0.5 text-[11px] text-hud-text/85">
-          <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-hud-muted">
+        <div className="border-l-2 border-hud-hairline pl-2.5 py-0.5 space-y-0.5 text-[11px] text-hud-text/85">
+          <div className="flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider text-hud-muted">
             <Info className="h-3 w-3 shrink-0" />
             <span>{detailMsg.authorNoteLabel}</span>
           </div>
@@ -217,8 +217,8 @@ export function Poe2ZoneGuideDetailCard({
       )}
 
       {bossTip && (
-        <div className="rounded-md border border-hud-warn/45 bg-hud-warn/10 px-2 py-1.5 text-[11px] text-hud-warn space-y-0.5">
-          <div className="font-semibold uppercase tracking-wider text-[10px] inline-flex items-center gap-1">
+        <div className="border-l-2 border-hud-warn pl-2.5 py-0.5 text-[11px] text-hud-warn space-y-0.5">
+          <div className="font-semibold uppercase tracking-wider text-[11px] inline-flex items-center gap-1">
             <AlertTriangle className="h-3 w-3 shrink-0" />
             <span>{appMsg.poe2.bossTipLabel}</span>
           </div>

@@ -1,6 +1,6 @@
 import type { PobBuildPreview, PobSetSelection, SupportedGameId } from "@exile-hud/core";
 import { useHudI18n } from "@exile-hud/hud-ui";
-import { ArrowLeft, Save, Sparkles } from "lucide-react";
+import { ArrowLeft, Check, Save } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 import { BuildLibraryEditorMetadataFields } from "./build_library_editor_metadata_fields.js";
 import { BuildLibraryEditorPobTab } from "./build_library_editor_pob_tab.js";
@@ -182,7 +182,7 @@ export function BuildLibraryEditorPanel({
           onClick={() => submit(true)}
           className="rounded-lg bg-hud-accent text-hud-accent-fg hover:opacity-90 disabled:opacity-45 px-2.5 py-1 text-[11px] font-semibold inline-flex items-center gap-1 cursor-pointer shrink-0"
         >
-          <Sparkles className="h-3 w-3" />
+          <Check className="h-3 w-3" />
           {primaryLabel}
         </button>
       </div>
@@ -288,7 +288,7 @@ export function BuildLibraryEditorPanel({
           onClick={() => submit(true)}
           className="rounded-lg bg-hud-accent text-hud-accent-fg hover:opacity-90 disabled:opacity-45 px-3 py-1.5 text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer"
         >
-          <Sparkles className="h-3.5 w-3.5" />
+          <Check className="h-3.5 w-3.5" />
           {primaryLabel}
         </button>
       </div>

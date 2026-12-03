@@ -85,7 +85,7 @@ export function LeagueStarterFilterCard({ gameId = "poe1" }: { gameId?: Supporte
       : appMsg.desktop.lootFilterLeagueBadge(filterMeta.leagueName, filterMeta.version);
 
   return (
-    <section className="rounded-xl bg-hud-surface border border-hud-hairline p-3.5 space-y-3">
+    <section className="pb-3.5 border-b border-hud-hairline space-y-3">
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
           <h2 className="text-xs font-semibold text-hud-text truncate">
@@ -94,7 +94,7 @@ export function LeagueStarterFilterCard({ gameId = "poe1" }: { gameId?: Supporte
           <p className="text-[11px] font-mono text-hud-muted mt-0.5 truncate">{subtitle}</p>
         </div>
         <span
-          className={`text-[10px] font-mono shrink-0 ${
+          className={`text-[11px] font-mono shrink-0 ${
             hasAnyInstalled ? "text-hud-ok" : "text-hud-muted"
           }`}
         >

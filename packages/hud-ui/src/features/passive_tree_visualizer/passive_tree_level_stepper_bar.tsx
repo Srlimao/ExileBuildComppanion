@@ -1,5 +1,5 @@
 import type { PassiveTreeBracketDiff, PassiveTreeSpecSummary } from "@exile-hud/core";
-import { Crosshair, Eye, LocateFixed, Search, Sparkles, X } from "lucide-react";
+import { Compass, Crosshair, Eye, LocateFixed, Search, X } from "lucide-react";
 import { memo, useMemo } from "react";
 import { useHudI18n } from "../i18n/hud_i18n_provider.js";
 import { localizePobFallbackText } from "../i18n/telemetry_advisor_localizer.js";
@@ -61,7 +61,7 @@ export const PassiveTreeLevelStepperBar = memo(function PassiveTreeLevelStepperB
                 : "border-transparent text-hud-muted hover:text-hud-text"
             }`}
           >
-            <Sparkles className="h-3 w-3" />
+            <Compass className="h-3 w-3" />
             {msg.tree.autoLevel(characterLevel)}
           </button>
 
@@ -116,7 +116,7 @@ export const PassiveTreeLevelStepperBar = memo(function PassiveTreeLevelStepperB
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
             placeholder={msg.tree.searchPlaceholder}
-            className="w-full rounded-lg bg-hud-subtle border-b border-hud-hairline pl-8 pr-16 py-2 text-xs text-hud-text placeholder:text-hud-muted focus:border-hud-accent"
+            className="w-full rounded-lg bg-hud-subtle border-b border-hud-hairline pl-8 pr-16 py-2 text-xs text-hud-text placeholder:text-hud-muted"
           />
           {searchQuery && (
             <div className="absolute right-1.5 top-1/2 -translate-y-1/2 flex items-center gap-1">

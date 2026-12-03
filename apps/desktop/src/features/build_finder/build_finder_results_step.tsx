@@ -56,14 +56,14 @@ export function BuildFinderResultsStep(props: BuildFinderResultsStepProps) {
               value={props.searchQuery}
               onChange={(e) => props.onChangeSearch(e.target.value)}
               placeholder={msg.searchPlaceholder}
-              className="w-full rounded-lg bg-hud-subtle border border-hud-hairline pl-8 pr-2.5 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent"
+              className="w-full rounded-lg bg-hud-subtle border border-hud-hairline pl-8 pr-2.5 py-1.5 text-xs text-hud-text focus:border-hud-accent"
             />
           </div>
 
           <select
             value={props.baseClass}
             onChange={(e) => props.onChangeClass(e.target.value, "")}
-            className="rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent cursor-pointer"
+            className="rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:border-hud-accent cursor-pointer"
           >
             <option value="">{msg.anyClassTitle}</option>
             {catalog.map((c) => (
@@ -76,7 +76,7 @@ export function BuildFinderResultsStep(props: BuildFinderResultsStepProps) {
           <select
             value={props.sourceFilter}
             onChange={(e) => props.onChangeSource(e.target.value as BuildCatalogSource | "")}
-            className="rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent cursor-pointer"
+            className="rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:border-hud-accent cursor-pointer"
           >
             <option value="">{msg.allSourcesLabel}</option>
             {(["maxroll", "poebuilds", "poeforum"] as BuildCatalogSource[]).map((src) => (
@@ -92,7 +92,7 @@ export function BuildFinderResultsStep(props: BuildFinderResultsStepProps) {
               props.onChangeSort(e.target.value as "recommended" | "updated" | "popular")
             }
             aria-label={msg.sortLabel}
-            className="rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent cursor-pointer"
+            className="rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:border-hud-accent cursor-pointer"
           >
             {(["recommended", "updated", "popular"] as const).map((key) => (
               <option key={key} value={key}>

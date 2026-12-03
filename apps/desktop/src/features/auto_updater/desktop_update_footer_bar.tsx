@@ -57,7 +57,7 @@ export function DesktopUpdateFooterBar() {
             )}
           </span>
 
-          <span className="relative z-10 shrink-0 text-[10px] font-mono tabular-nums opacity-80">
+          <span className="relative z-10 shrink-0 text-[11px] font-mono tabular-nums opacity-80">
             {variantLabel}
             {sizeLabel ? ` · ${sizeLabel}` : ""}
           </span>
@@ -75,7 +75,7 @@ export function DesktopUpdateFooterBar() {
         </div>
       )}
 
-      <div className="px-4 py-2 flex items-center justify-between gap-2 text-[10px] font-mono text-hud-muted">
+      <div className="px-4 py-2 flex items-center justify-between gap-2 text-[11px] font-mono text-hud-muted">
         <span className="inline-flex items-center gap-1.5 min-w-0 truncate">
           <CheckCircle2 className="h-3 w-3 text-hud-ok shrink-0" />
           <span className="tabular-nums text-hud-text">v{state.currentVersion}</span>
@@ -89,7 +89,7 @@ export function DesktopUpdateFooterBar() {
           type="button"
           disabled={isChecking}
           onClick={() => void checkNow()}
-          className="inline-flex items-center gap-1 rounded-md hover:bg-hud-subtle hover:text-hud-text px-2 py-0.5 text-[10px] font-sans text-hud-muted cursor-pointer disabled:opacity-60 disabled:cursor-wait shrink-0"
+          className="inline-flex items-center gap-1 rounded-md hover:bg-hud-subtle hover:text-hud-text px-2 py-0.5 text-[11px] font-sans text-hud-muted cursor-pointer disabled:opacity-60 disabled:cursor-wait shrink-0"
         >
           <RefreshCw className={`h-3 w-3 ${isChecking ? "animate-spin" : ""}`} />
           <span>{appMsg.desktop.checkUpdatesBtn}</span>

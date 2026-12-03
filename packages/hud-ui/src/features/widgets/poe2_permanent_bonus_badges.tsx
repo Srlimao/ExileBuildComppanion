@@ -1,6 +1,6 @@
 import type { HudSessionSnapshot } from "@exile-hud/core";
 import { poe2GameAdapter, type Poe2PermanentBonusReward } from "@exile-hud/game-data";
-import { Check, Sparkles } from "lucide-react";
+import { Award, Check } from "lucide-react";
 import { useState } from "react";
 import type { AppMessagesBundle, HudMessagesBundle } from "../i18n/hud_i18n_provider.js";
 import { useHudI18n } from "../i18n/hud_i18n_provider.js";
@@ -47,7 +47,7 @@ export function Poe2PermanentBonusBadges({ snapshot }: { snapshot: HudSessionSna
   return (
     <div
       data-testid="poe2-permanent-bonuses"
-      className="rounded-lg bg-hud-subtle/70 border border-hud-hairline px-2.5 py-2 space-y-1.5 shrink-0"
+      className="border-y border-hud-hairline py-2 space-y-1.5 shrink-0"
     >
       <div className="flex items-center justify-between gap-2 text-[11px]">
         <span className="font-semibold uppercase tracking-[0.1em] text-hud-muted">
@@ -80,12 +80,12 @@ export function Poe2PermanentBonusBadges({ snapshot }: { snapshot: HudSessionSna
               className={`inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[11px] border ${
                 b.completed
                   ? "border-hud-ok/40 bg-hud-ok/10 text-hud-ok line-through opacity-80"
-                  : "border-hud-hairline bg-hud-bg/60 text-hud-text/90"
+                  : "border-hud-hairline bg-hud-subtle/60 text-hud-text/90"
               }`}
             >
-              {b.completed ? <Check className="h-3 w-3 shrink-0" /> : <Sparkles className="h-3 w-3 text-hud-quest shrink-0" />}
+              {b.completed ? <Check className="h-3 w-3 shrink-0" /> : <Award className="h-3 w-3 text-hud-quest shrink-0" />}
               <span className="font-medium truncate max-w-[130px]">{b.bossOrQuestName}</span>
-              <span className="font-mono text-[10px] text-hud-muted">{b.valueSummary}</span>
+              <span className="font-mono text-[11px] text-hud-muted">{b.valueSummary}</span>
             </span>
           );
         })}

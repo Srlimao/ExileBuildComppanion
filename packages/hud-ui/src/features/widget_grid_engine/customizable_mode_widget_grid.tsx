@@ -103,21 +103,31 @@ export function CustomizableModeWidgetGrid({
           ? "grid-cols-1 md:grid-cols-2"
           : "grid-cols-1 md:grid-cols-3";
 
+  const humanFormFactor =
+    formFactor === "phone"
+      ? locale === "pt-BR"
+        ? "celular"
+        : "phone"
+      : formFactor === "pc-overlay"
+        ? "overlay"
+        : "tablet";
+
   const wrapperClass = compactOverlay
-    ? "px-3 py-2.5 space-y-3"
-    : "max-w-7xl mx-auto px-4 sm:px-6 py-5 space-y-4";
-  const gridGapClass = compactOverlay
-    ? "gap-x-5 gap-y-5 auto-rows-[minmax(110px,auto)]"
-    : "gap-x-8 gap-y-7 auto-rows-[minmax(165px,auto)]";
+    ? "w-full"
+    : "max-w-7xl mx-auto sm:px-6";
+  const gridGapClass = "gap-px bg-hud-hairline border-y border-hud-hairline";
+  const cellPaddingClass = compactOverlay
+    ? "p-3 auto-rows-[minmax(110px,auto)]"
+    : "p-4 sm:p-5 auto-rows-[minmax(165px,auto)]";
 
   return (
     <div className={wrapperClass}>
       {editMode && (
-        <div className="border-b border-dashed border-hud-accent/55 pb-2.5 flex items-center justify-between gap-2 flex-wrap">
+        <div className="px-4 sm:px-0 py-2.5 border-b border-dashed border-hud-accent/55 flex items-center justify-between gap-2 flex-wrap">
           <p className="text-xs sm:text-sm text-hud-muted">
             {msg.grid.editingPrefix}{" "}
             <span className="font-semibold text-hud-text">{modeLabel}</span>{" "}
-            {msg.grid.layoutSuffix ? `${msg.grid.layoutSuffix} ` : ""}({formFactor})
+            {msg.grid.layoutSuffix ? `${msg.grid.layoutSuffix} ` : ""}({humanFormFactor})
           </p>
           <button
             type="button"
@@ -129,7 +139,7 @@ export function CustomizableModeWidgetGrid({
         </div>
       )}
 
-      <div className={`grid ${gridColsClass} ${gridGapClass}`}>
+      <div className={`grid ${gridColsClass} ${gridGapClass} ${compactOverlay ? "" : "md:border-x md:border-hud-hairline"}`}>
         {sorted.map((item, idx) => {
           const title = catalog.find((c) => c.widgetId === item.widgetId)?.label ?? item.widgetId;
           const moveUpLabel = msg.a11y.moveWidgetUp(title);
@@ -146,8 +156,8 @@ export function CustomizableModeWidgetGrid({
               onDragStart={() => setDraggedId(item.widgetId)}
               onDragOver={(e) => editMode && e.preventDefault()}
               onDrop={() => editMode && handleDropOn(item.widgetId)}
-              className={`${getSpanClasses(item, formFactor)} flex flex-col min-w-0 ${
-                editMode ? "rounded-xl border border-dashed border-hud-accent/55 p-3" : ""
+              className={`${getSpanClasses(item, formFactor)} bg-hud-bg ${cellPaddingClass} flex flex-col min-w-0 ${
+                editMode ? "outline-1 -outline-offset-1 outline-dashed outline-hud-accent/65" : ""
               }`}
             >
               {editMode && (

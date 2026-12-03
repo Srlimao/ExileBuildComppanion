@@ -60,7 +60,7 @@ export function BuildLibraryEditorPobTab({
             value={name}
             onChange={(e) => onChangeName(e.target.value)}
             placeholder={appMsg.desktop.buildNamePlaceholder}
-            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent"
+            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:border-hud-accent"
           />
         </label>
         <label className="space-y-1 min-w-0">
@@ -68,7 +68,7 @@ export function BuildLibraryEditorPobTab({
           <select
             value={folderPath}
             onChange={(e) => onChangeFolderPath(e.target.value)}
-            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent cursor-pointer"
+            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2 py-1.5 text-xs text-hud-text focus:border-hud-accent cursor-pointer"
           >
             <option value="" className="bg-hud-surface text-hud-text">
               {appMsg.desktop.moveTargetRoot}
@@ -92,13 +92,13 @@ export function BuildLibraryEditorPobTab({
                 onClick={onOpenFindBuild}
                 title={appMsg.buildFinder.findBuildTooltip}
                 data-testid="pc-find-build-btn"
-                className="rounded-lg bg-hud-accent/15 border border-hud-accent/40 hover:bg-hud-accent/25 px-2 py-0.5 text-[10px] font-semibold text-hud-accent inline-flex items-center gap-1 cursor-pointer transition-colors"
+                className="rounded-lg bg-hud-accent/15 border border-hud-accent/40 hover:bg-hud-accent/25 px-2 py-0.5 text-[11px] font-semibold text-hud-accent inline-flex items-center gap-1 cursor-pointer transition-colors"
               >
                 <Compass className="h-3 w-3" />
                 {appMsg.buildFinder.findBuildBtn}
               </button>
             )}
-            <div className="inline-flex rounded-lg bg-hud-subtle p-0.5 text-[10px]">
+            <div className="inline-flex rounded-lg bg-hud-subtle p-0.5 text-[11px]">
               {[
                 { label: appMsg.desktop.leagueStart, val: true },
                 { label: appMsg.desktop.twink, val: false },
@@ -133,7 +133,7 @@ export function BuildLibraryEditorPobTab({
               ? appMsg.poe2Build.pobOrBuildPlaceholder
               : appMsg.desktop.pobInputPlaceholder
           }
-          className="w-full rounded-lg bg-hud-subtle border border-hud-hairline p-2.5 text-xs font-mono text-hud-text focus:outline-none focus:border-hud-accent resize-none"
+          className="w-full rounded-lg bg-hud-subtle border border-hud-hairline p-2.5 text-xs font-mono text-hud-text focus:border-hud-accent resize-none"
         />
 
         <div className="flex justify-end">

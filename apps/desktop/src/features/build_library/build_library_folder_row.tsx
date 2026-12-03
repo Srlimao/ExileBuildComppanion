@@ -58,7 +58,7 @@ export function BuildLibraryFolderRow({
   };
 
   return (
-    <div className="relative rounded-xl bg-hud-subtle/45 hover:bg-hud-subtle/75 border border-transparent px-3 py-2 space-y-2 transition-colors">
+    <div className="relative py-2 px-1.5 hover:bg-hud-subtle/40 space-y-2 transition-colors">
       {renaming ? (
         <div className="flex items-center gap-1.5">
           <Folder className="h-3.5 w-3.5 text-hud-accent shrink-0" />
@@ -76,7 +76,7 @@ export function BuildLibraryFolderRow({
                 setDraftName(folderName);
               }
             }}
-            className="flex-1 min-w-0 rounded-lg bg-hud-bg border border-hud-accent/60 px-2 py-1 text-xs text-hud-text focus:outline-none"
+            className="flex-1 min-w-0 rounded-lg bg-hud-bg border border-hud-accent/60 px-2 py-1 text-xs text-hud-text"
           />
           <button
             type="button"
@@ -167,14 +167,14 @@ export function BuildLibraryFolderRow({
               setConfirmDelete(false);
               void onDelete(folderPath, buildCount > 0);
             }}
-            className="rounded-lg bg-hud-danger px-2.5 py-1 text-[10px] font-semibold text-white cursor-pointer"
+            className="rounded-lg bg-hud-danger-bg px-2.5 py-1 text-[11px] font-semibold text-hud-danger-fg cursor-pointer"
           >
             {appMsg.desktop.deleteFolderNonEmptyWarn(buildCount)}
           </button>
           <button
             type="button"
             onClick={() => setConfirmDelete(false)}
-            className="rounded-lg px-2 py-1 text-[10px] text-hud-muted hover:text-hud-text cursor-pointer"
+            className="rounded-lg px-2 py-1 text-[11px] text-hud-muted hover:text-hud-text cursor-pointer"
           >
             {appMsg.desktop.cancel}
           </button>

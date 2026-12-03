@@ -45,13 +45,13 @@ export interface PassiveTreeThemePalette {
 
 export const DEFAULT_HUD_THEME: SavedHudTheme = {
   mode: "oled",
-  accentId: "chalk",
-  customHex: "#eab308",
+  accentId: "gold",
+  customHex: "#f59e0b",
 };
 
 export const HUD_ACCENT_SWATCHES: readonly HudAccentSwatch[] = [
   { id: "chalk", label: "Chalk", darkHex: "#ffffff", lightHex: "#09090b", previewHex: "#e4e4e7" },
-  { id: "gold", label: "Exile Gold", darkHex: "#eab308", lightHex: "#b45309", previewHex: "#eab308" },
+  { id: "gold", label: "Exile Amber", darkHex: "#f59e0b", lightHex: "#b45309", previewHex: "#f59e0b" },
   { id: "crimson", label: "Vaal Crimson", darkHex: "#f87171", lightHex: "#dc2626", previewHex: "#ef4444" },
   { id: "cyan", label: "Mana Cyan", darkHex: "#22d3ee", lightHex: "#0e7490", previewHex: "#06b6d4" },
   { id: "viridian", label: "Viridian", darkHex: "#34d399", lightHex: "#047857", previewHex: "#10b981" },
@@ -171,7 +171,7 @@ export function resolveThemeCssVariables(theme: SavedHudTheme): Record<string, s
       ? {
           "--hud-bg": "#0c0c0e",
           "--hud-bg-rgb": "12, 12, 14",
-          "--hud-surface": "#141418",
+          "--hud-surface": "#16161b",
           "--hud-subtle": "rgba(255, 255, 255, 0.045)",
           "--hud-hairline": "rgba(255, 255, 255, 0.1)",
           "--hud-text": "#f4f4f5",
@@ -192,7 +192,7 @@ export function resolveThemeCssVariables(theme: SavedHudTheme): Record<string, s
       : {
           "--hud-bg": "#000000",
           "--hud-bg-rgb": "0, 0, 0",
-          "--hud-surface": "#09090b",
+          "--hud-surface": "#0c0c10",
           "--hud-subtle": "rgba(255, 255, 255, 0.04)",
           "--hud-hairline": "rgba(255, 255, 255, 0.09)",
           "--hud-text": "#f4f4f5",

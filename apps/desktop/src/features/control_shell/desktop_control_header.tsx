@@ -25,7 +25,7 @@ interface DesktopControlHeaderProps {
 const TAB_KEYS: readonly DesktopTabKey[] = ["builds", "overlay", "connect", "game"];
 const GAME_KEYS: readonly SupportedGameId[] = ["poe1", "poe2"];
 
-/** Compact 2-row tray-companion header with PoE 1/2 switcher, live status, Quick-QR, and nav. */
+/** Flush editorial tray-companion header with PoE 1/2 switcher, live status, Quick-QR, and bottom-ruled nav. */
 export function DesktopControlHeader({
   activeGameId,
   onSelectGame,
@@ -46,15 +46,15 @@ export function DesktopControlHeader({
   const poeRunning = Boolean(snapshot?.poeRunning);
 
   return (
-    <header className="shrink-0 bg-hud-surface border-b border-hud-hairline px-4 pt-3 pb-2.5 space-y-2.5">
-      <div className="flex items-center justify-between gap-2">
+    <header className="shrink-0 bg-hud-bg border-b border-hud-hairline">
+      <div className="px-4 py-2.5 flex items-center justify-between gap-2">
         <div className="flex items-center gap-2 min-w-0">
           <ExileRelayBrandIcon className="h-6 w-6 shrink-0" />
           <div className="min-w-0">
             <h1 className="text-sm font-bold tracking-tight text-hud-text leading-tight truncate">
               Exile Relay
             </h1>
-            <p className="text-[10px] font-mono text-hud-muted flex items-center gap-1.5 truncate">
+            <p className="text-[11px] font-mono text-hud-muted flex items-center gap-1.5 truncate">
               <span
                 className={`h-1.5 w-1.5 rounded-full shrink-0 ${
                   poeRunning ? "bg-hud-ok" : "bg-hud-warn"
@@ -73,7 +73,7 @@ export function DesktopControlHeader({
           <div
             role="group"
             aria-label={appMsg.poe2.gameSwitchAria}
-            className="inline-flex items-center p-0.5 rounded-lg bg-hud-bg border border-hud-hairline"
+            className="inline-flex items-center p-0.5 rounded-lg border border-hud-hairline"
           >
             {GAME_KEYS.map((id) => {
               const selected = activeGameId === id;
@@ -85,9 +85,9 @@ export function DesktopControlHeader({
                   aria-pressed={selected}
                   title={appMsg.poe2.gameFullLabels[id]}
                   onClick={() => onSelectGame(id)}
-                  className={`px-1.5 py-0.5 rounded-md text-[10px] font-semibold cursor-pointer transition-colors ${
+                  className={`px-1.5 py-0.5 rounded-md text-[11px] font-semibold cursor-pointer transition-colors ${
                     selected
-                      ? "bg-hud-accent text-hud-accent-fg shadow-sm"
+                      ? "bg-hud-accent text-hud-accent-fg"
                       : "text-hud-muted hover:text-hud-text"
                   }`}
                 >
@@ -125,7 +125,7 @@ export function DesktopControlHeader({
         </div>
       </div>
 
-      <nav className="grid grid-cols-4 gap-1 p-1 rounded-xl bg-hud-bg border border-hud-hairline text-xs font-medium">
+      <nav className="grid grid-cols-4 border-t border-hud-hairline text-xs font-medium px-2">
         {TAB_KEYS.map((key) => {
           const active = tab === key;
           return (
@@ -133,10 +133,10 @@ export function DesktopControlHeader({
               key={key}
               type="button"
               onClick={() => onSelectTab(key)}
-              className={`py-1.5 rounded-lg cursor-pointer transition-colors truncate px-1 ${
+              className={`py-2 cursor-pointer transition-colors truncate px-1 border-b-2 ${
                 active
-                  ? "bg-hud-surface text-hud-text font-semibold shadow-sm border border-hud-hairline/80"
-                  : "text-hud-muted hover:text-hud-text hover:bg-hud-subtle border border-transparent"
+                  ? "border-hud-accent text-hud-text font-semibold"
+                  : "border-transparent text-hud-muted hover:text-hud-text"
               }`}
             >
               {appMsg.desktop.tabs[key]}

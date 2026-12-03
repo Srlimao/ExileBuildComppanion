@@ -93,7 +93,7 @@ export function HudTopTelemetryBar({
                   {snapshot.currentAreaName}
                 </h1>
                 {isPoe2 && (
-                  <span className="rounded-md bg-hud-subtle border border-hud-hairline px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-hud-accent shrink-0">
+                  <span className="rounded-md bg-hud-subtle border border-hud-hairline px-1.5 py-0.5 text-[11px] font-mono font-semibold uppercase tracking-wider text-hud-accent shrink-0">
                     {appMsg.poe2.gameShortLabels.poe2}
                   </span>
                 )}
@@ -243,16 +243,9 @@ export function HudTopTelemetryBar({
                 aria-expanded={settingsOpen}
                 title={appMsg.pwa.settingsTitle}
                 onClick={() => setSettingsOpen(true)}
-                className="inline-flex items-center gap-1.5 p-2 rounded-lg text-hud-muted hover:text-hud-text hover:bg-hud-subtle transition-colors cursor-pointer"
+                className="inline-flex items-center justify-center p-2 rounded-lg text-hud-muted hover:text-hud-text hover:bg-hud-subtle transition-colors cursor-pointer"
               >
                 <Settings className="h-4 w-4" />
-                <span
-                  className="h-2 w-2 rounded-full shrink-0"
-                  style={{
-                    backgroundColor: "var(--hud-accent)",
-                    boxShadow: "0 0 0 1px var(--hud-hairline)",
-                  }}
-                />
               </button>
             </div>
           </div>

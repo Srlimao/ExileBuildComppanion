@@ -72,7 +72,7 @@ export function ActiveChecklistWidget({ snapshot, onToggleCheckpoint }: ActiveCh
       {!showCompleted && activeGroup && !allActDone && (
         <div
           data-testid="active-quest-group-bar"
-          className="flex items-center justify-between gap-2 px-2 py-1 rounded-md bg-hud-subtle/60 border border-white/5 text-[11px]"
+          className="flex items-center justify-between gap-2 px-2 py-1 rounded-md bg-hud-subtle/60 border border-hud-hairline text-[11px]"
         >
           <span className="font-medium text-hud-text/80 truncate">
             {msg.widgets.questGroupLabel(
@@ -97,7 +97,7 @@ export function ActiveChecklistWidget({ snapshot, onToggleCheckpoint }: ActiveCh
           <Poe2ZoneGuideDetailCard snapshot={snapshot} detailLevel={detailLevel} />
         )}
 
-        <div className="space-y-0.5">
+        <div className="divide-y divide-hud-hairline/60">
           {visible.map((cp: CheckpointStepItem) => {
             const isCurrentZone = cp.areaId === snapshot.currentAreaId;
             const isRequiredBlocker = Boolean(
@@ -130,8 +130,12 @@ export function ActiveChecklistWidget({ snapshot, onToggleCheckpoint }: ActiveCh
                 type="button"
                 aria-pressed={cp.completed}
                 onClick={() => onToggleCheckpoint(cp.id)}
-                className={`w-full text-left px-2 py-1.5 rounded-lg transition-colors hover:bg-hud-subtle flex items-baseline justify-between gap-3 cursor-pointer ${
-                  cp.completed ? "text-hud-dim line-through" : ""
+                className={`w-full text-left px-2 py-2 transition-colors hover:bg-hud-subtle flex items-baseline justify-between gap-3 cursor-pointer ${
+                  cp.completed
+                    ? "text-hud-dim line-through"
+                    : isCurrentZone
+                      ? "border-l-2 border-hud-accent pl-2.5"
+                      : ""
                 }`}
               >
                 <div className="flex items-start gap-2.5 min-w-0 flex-1">

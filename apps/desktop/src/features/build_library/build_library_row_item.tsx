@@ -59,10 +59,10 @@ export function BuildLibraryRowItem({
 
   return (
     <div
-      className={`relative rounded-xl px-3 py-2.5 border transition-colors space-y-2 ${
+      className={`relative py-2.5 transition-colors space-y-2 ${
         isActive
-          ? "bg-hud-surface border-hud-accent/45"
-          : "bg-hud-subtle/40 hover:bg-hud-subtle/75 border-transparent"
+          ? "border-l-2 border-hud-accent pl-2.5 pr-1 bg-hud-subtle/30"
+          : "px-1.5 hover:bg-hud-subtle/40"
       }`}
     >
       <div className="flex items-center justify-between gap-2">
@@ -78,13 +78,13 @@ export function BuildLibraryRowItem({
           <div className="flex items-center gap-1.5 min-w-0">
             <span className="text-xs font-semibold text-hud-text truncate">{entry.name}</span>
             {!entry.leagueStart && (
-              <span className="text-[9px] font-mono font-semibold px-1.5 py-0.5 rounded bg-hud-warn/15 text-hud-warn shrink-0">
+              <span className="text-[11px] font-mono font-semibold text-hud-warn shrink-0">
                 {appMsg.desktop.twinkBadge}
               </span>
             )}
             {showFolderBadge && entry.folderPath && (
-              <span className="text-[9px] font-mono px-1.5 py-0.5 rounded bg-hud-bg/70 text-hud-muted truncate max-w-[100px]">
-                {entry.folderPath}
+              <span className="text-[11px] font-mono text-hud-muted truncate max-w-[110px]">
+                /{entry.folderPath}
               </span>
             )}
           </div>
@@ -96,12 +96,12 @@ export function BuildLibraryRowItem({
               {` · Act ${entry.summary.currentAct || 1}`}
             </span>
             {hasSteps && (
-              <span className="font-mono text-[10px] shrink-0">
+              <span className="font-mono text-[11px] shrink-0">
                 · {entry.summary.completedCheckpoints}/{entry.summary.totalCheckpoints}
               </span>
             )}
             {entry.runElapsedMs > 0 && (
-              <span className="font-mono text-[10px] text-hud-ok shrink-0">
+              <span className="font-mono text-[11px] text-hud-ok shrink-0">
                 · {formatRunTimerClock(entry.runElapsedMs)}
               </span>
             )}
@@ -109,16 +109,12 @@ export function BuildLibraryRowItem({
         </button>
 
         <div ref={menuRef} className="relative flex items-center gap-1 shrink-0">
-          {isActive ? (
-            <span className="text-[10px] font-mono font-semibold text-hud-ok px-1.5">
-              {appMsg.desktop.activeBadge}
-            </span>
-          ) : (
+          {!isActive && (
             <button
               type="button"
               disabled={busy}
               onClick={() => void onActivate(entry.relativePath)}
-              className="px-2 py-1 rounded-lg bg-hud-surface border border-hud-hairline hover:border-hud-accent/50 text-[11px] font-medium text-hud-text cursor-pointer transition-colors"
+              className="px-2.5 py-1 rounded-lg border border-hud-hairline hover:border-hud-accent text-[11px] font-medium text-hud-text cursor-pointer transition-colors"
             >
               {appMsg.desktop.openBuildBtn}
             </button>
@@ -195,7 +191,7 @@ export function BuildLibraryRowItem({
           <select
             value={targetFolder}
             onChange={(e) => setTargetFolder(e.target.value)}
-            className="flex-1 min-w-0 rounded-lg bg-hud-bg border border-hud-hairline px-2 py-1 text-[11px] text-hud-text focus:outline-none focus:border-hud-accent"
+            className="flex-1 min-w-0 rounded-lg bg-hud-bg border border-hud-hairline px-2 py-1 text-[11px] text-hud-text focus:border-hud-accent"
           >
             <option value="">{appMsg.desktop.moveTargetRoot}</option>
             {allFolders.map((folder) => (
@@ -211,14 +207,14 @@ export function BuildLibraryRowItem({
               setMoving(false);
               void onMove(entry.relativePath, targetFolder);
             }}
-            className="rounded-lg bg-hud-accent text-hud-accent-fg disabled:opacity-45 px-2.5 py-1 text-[10px] font-semibold cursor-pointer"
+            className="rounded-lg bg-hud-accent text-hud-accent-fg disabled:opacity-45 px-2.5 py-1 text-[11px] font-semibold cursor-pointer"
           >
             {appMsg.desktop.moveHereBtn}
           </button>
           <button
             type="button"
             onClick={() => setMoving(false)}
-            className="rounded-lg px-2 py-1 text-[10px] text-hud-muted hover:text-hud-text cursor-pointer"
+            className="rounded-lg px-2 py-1 text-[11px] text-hud-muted hover:text-hud-text cursor-pointer"
           >
             {appMsg.desktop.cancel}
           </button>
@@ -234,14 +230,14 @@ export function BuildLibraryRowItem({
               setConfirmDelete(false);
               void onDelete(entry.relativePath);
             }}
-            className="rounded-lg bg-hud-danger px-2.5 py-1 text-[10px] font-semibold text-white cursor-pointer"
+            className="rounded-lg bg-hud-danger-bg px-2.5 py-1 text-[11px] font-semibold text-hud-danger-fg cursor-pointer"
           >
             {appMsg.desktop.deleteBuildBtn}
           </button>
           <button
             type="button"
             onClick={() => setConfirmDelete(false)}
-            className="rounded-lg px-2 py-1 text-[10px] text-hud-muted hover:text-hud-text cursor-pointer"
+            className="rounded-lg px-2 py-1 text-[11px] text-hud-muted hover:text-hud-text cursor-pointer"
           >
             {appMsg.desktop.cancel}
           </button>

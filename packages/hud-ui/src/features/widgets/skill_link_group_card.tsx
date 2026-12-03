@@ -151,9 +151,10 @@ export function SkillLinkGroupCard({
               {idx > 0 && <span className="h-0.5 w-1.5 bg-hud-hairline" />}
               <span
                 className={`h-2 w-4 rounded-sm border ${
-                  gem.unlinkedWarning ? "border-hud-danger ring-1 ring-hud-danger" : "border-white/20"
+                  gem.unlinkedWarning ? "border-hud-danger ring-1 ring-hud-danger" : ""
                 }`}
                 style={{
+                  borderColor: gem.unlinkedWarning ? undefined : "var(--hud-socket-ring)",
                   backgroundColor: SOCKET_COLOR_HEX[gem.color],
                   opacity: gem.verifiedSocketed ? 1 : 0.72,
                 }}

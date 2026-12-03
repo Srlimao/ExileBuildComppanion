@@ -48,16 +48,16 @@ export function QrRoomPairingCard({
   };
 
   return (
-    <div className="space-y-3">
-      <section className="rounded-2xl bg-hud-surface border border-hud-hairline p-4 space-y-3.5">
+    <div className="space-y-3.5">
+      <section className="space-y-3.5">
         <div className="flex items-center gap-4">
-          <div className="bg-white p-2 rounded-xl border border-hud-hairline shrink-0">
+          <div className="bg-white p-2 rounded-lg border border-hud-hairline shrink-0">
             <QRCodeSVG value={pairUrl} size={96} level="M" includeMargin={false} />
           </div>
 
           <div className="flex-1 min-w-0 space-y-2.5">
             <div>
-              <div className="text-[10px] uppercase tracking-[0.12em] text-hud-muted">
+              <div className="text-[11px] uppercase tracking-[0.1em] text-hud-muted">
                 {appMsg.desktop.roomId}
               </div>
               <div className="font-mono text-base font-bold tracking-wider text-hud-text">
@@ -67,7 +67,7 @@ export function QrRoomPairingCard({
 
             <div className="flex items-center justify-between gap-2">
               <div>
-                <div className="text-[10px] uppercase tracking-[0.12em] text-hud-muted">
+                <div className="text-[11px] uppercase tracking-[0.1em] text-hud-muted">
                   {appMsg.desktop.pin}
                 </div>
                 <div className="font-mono text-base font-bold tracking-widest text-hud-quest">
@@ -90,7 +90,7 @@ export function QrRoomPairingCard({
           <button
             type="button"
             onClick={handleCopyUrl}
-            className="flex-1 rounded-xl bg-hud-accent text-hud-accent-fg hover:opacity-90 px-3 py-2 text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer"
+            className="flex-1 rounded-lg bg-hud-accent text-hud-accent-fg hover:opacity-90 px-3 py-2 text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer"
           >
             {copiedUrl ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
             {copiedUrl ? appMsg.desktop.copiedUrl : appMsg.desktop.copyPairLink}
@@ -98,7 +98,7 @@ export function QrRoomPairingCard({
           <button
             type="button"
             onClick={onReconnectRelay}
-            className="rounded-xl bg-hud-subtle hover:bg-hud-hairline/50 px-3 py-2 text-xs font-medium text-hud-text cursor-pointer"
+            className="rounded-lg border border-hud-hairline hover:border-hud-accent px-3 py-2 text-xs font-medium text-hud-text cursor-pointer"
           >
             {appMsg.desktop.syncRoom}
           </button>
@@ -130,12 +130,12 @@ export function QrRoomPairingCard({
         </div>
       </section>
 
-      <div className="rounded-xl border border-hud-hairline overflow-hidden">
+      <div className="border-t border-hud-hairline pt-2">
         <button
           type="button"
           aria-expanded={showAdvanced}
           onClick={() => setShowAdvanced((v) => !v)}
-          className="w-full px-3.5 py-2.5 bg-hud-surface hover:bg-hud-subtle/60 flex items-center justify-between text-[11px] text-hud-muted hover:text-hud-text cursor-pointer transition-colors"
+          className="w-full py-1.5 flex items-center justify-between text-[11px] text-hud-muted hover:text-hud-text cursor-pointer transition-colors"
         >
           <span>{appMsg.desktop.advancedRelayToggle}</span>
           {showAdvanced ? (
@@ -146,7 +146,7 @@ export function QrRoomPairingCard({
         </button>
 
         {showAdvanced && (
-          <div className="p-3 bg-hud-bg border-t border-hud-hairline space-y-2">
+          <div className="pt-2 space-y-2">
             <div className="flex items-center justify-between text-[11px] text-hud-muted">
               <span>{appMsg.desktop.relayUrlLabel}</span>
               <button
@@ -165,7 +165,7 @@ export function QrRoomPairingCard({
                 type="url"
                 value={draftRelay}
                 onChange={(e) => setDraftRelay(e.target.value)}
-                className="flex-1 min-w-0 rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs font-mono text-hud-text focus:outline-none focus:border-hud-accent"
+                className="flex-1 min-w-0 rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs font-mono text-hud-text focus:border-hud-accent"
               />
               <button
                 type="button"

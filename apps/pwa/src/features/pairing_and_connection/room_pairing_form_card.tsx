@@ -19,7 +19,7 @@ interface RoomPairingFormCardProps {
   onJoinRoom: (roomId: string, pin: string) => void;
 }
 
-/** Room Code + 4-digit PIN pairing card with inline validation and recent room recall. */
+/** Flush Editorial Grid Room Code + 4-digit PIN pairing column with inline validation and recall. */
 export function RoomPairingFormCard({
   initialRoomId,
   initialPin,
@@ -88,17 +88,14 @@ export function RoomPairingFormCard({
   };
 
   return (
-    <section className="lg:col-span-5 order-1 lg:order-2 rounded-2xl bg-hud-surface border border-hud-hairline p-5 flex flex-col justify-between gap-5">
+    <section className="lg:col-span-5 order-1 lg:order-2 lg:border-l border-hud-hairline py-5 lg:pl-7 flex flex-col justify-between gap-5">
       <div className="space-y-4">
-        <div className="flex items-start justify-between gap-2">
-          <div>
-            <h2 className="text-base font-bold text-hud-text">{appMsg.pwa.connectSecondScreen}</h2>
-            <p className="text-xs text-hud-muted mt-0.5">{appMsg.pwa.connectSecondScreenDesc}</p>
+        <div>
+          <div className="flex items-center gap-2">
+            <span className="font-mono text-xs font-semibold text-hud-accent">02</span>
+            <h2 className="text-base font-semibold text-hud-text">{appMsg.pwa.connectSecondScreen}</h2>
           </div>
-          <span className="shrink-0 rounded-lg bg-hud-accent-soft px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-hud-accent">
-            <span className="lg:hidden">{appMsg.pwa.mobileQuickPair}</span>
-            <span className="hidden lg:inline">{appMsg.pwa.secondScreenSync}</span>
-          </span>
+          <p className="text-xs text-hud-muted mt-1">{appMsg.pwa.connectSecondScreenDesc}</p>
         </div>
 
         {recentRoomId && (
@@ -133,7 +130,7 @@ export function RoomPairingFormCard({
 
         <form onSubmit={handleSubmit} noValidate className="space-y-3.5">
           <label className="block space-y-1.5">
-            <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-hud-muted">
+            <span className="block text-xs font-semibold uppercase tracking-[0.1em] text-hud-muted">
               {appMsg.pwa.roomCode}
             </span>
             <input
@@ -153,7 +150,7 @@ export function RoomPairingFormCard({
           </label>
 
           <label className="block space-y-1.5">
-            <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-hud-muted">
+            <span className="block text-xs font-semibold uppercase tracking-[0.1em] text-hud-muted">
               {appMsg.pwa.fourDigitPin}
             </span>
             <input
@@ -188,16 +185,16 @@ export function RoomPairingFormCard({
 
       <ol className="pt-4 border-t border-hud-hairline space-y-1.5 text-xs text-hud-muted">
         <li>
-          <span className="font-mono text-hud-text mr-1.5">1.</span>
+          <span className="font-mono font-semibold text-hud-accent mr-2">01</span>
           {appMsg.pwa.step1Prefix} <span className="text-hud-text font-medium">ExileRelay.exe</span>{" "}
           {appMsg.pwa.step1Suffix}
         </li>
         <li>
-          <span className="font-mono text-hud-text mr-1.5">2.</span>
+          <span className="font-mono font-semibold text-hud-accent mr-2">02</span>
           {appMsg.pwa.step2}
         </li>
         <li>
-          <span className="font-mono text-hud-text mr-1.5">3.</span>
+          <span className="font-mono font-semibold text-hud-accent mr-2">03</span>
           {appMsg.pwa.step3}
         </li>
       </ol>

@@ -158,7 +158,7 @@ export function CampaignSimulatorDrawer({
               <GitBranch className="h-3.5 w-3.5 shrink-0" />
               <span className="truncate">{appMsg.desktop.simToggleTree(passiveTreeHotkey)}</span>
             </span>
-            <span className="font-mono text-[10px] shrink-0">
+            <span className="font-mono text-[11px] shrink-0">
               {inGameTreeOpen ? appMsg.desktop.treeOpenState : appMsg.desktop.closedState}
             </span>
           </button>

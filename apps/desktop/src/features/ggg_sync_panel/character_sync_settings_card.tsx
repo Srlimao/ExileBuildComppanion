@@ -56,12 +56,12 @@ export function CharacterSyncSettingsCard({
 
   if (gameId === "poe2") {
     return (
-      <section className="rounded-2xl bg-hud-surface border border-hud-hairline p-4 space-y-3">
+      <section className="space-y-3">
         <div className="flex items-center justify-between gap-2">
           <h2 className="text-xs font-semibold text-hud-text truncate">
             {appMsg.desktop.gggSyncTitle}
           </h2>
-          <span className="text-[10px] font-mono text-hud-muted shrink-0">
+          <span className="text-[11px] font-mono text-hud-muted shrink-0">
             {appMsg.poe2.gameShortLabels.poe2}
           </span>
         </div>
@@ -93,7 +93,7 @@ export function CharacterSyncSettingsCard({
     : "";
 
   return (
-    <section className="rounded-2xl bg-hud-surface border border-hud-hairline p-4 space-y-3">
+    <section className="space-y-3">
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-1.5 min-w-0">
           <h2 className="text-xs font-semibold text-hud-text truncate">
@@ -102,13 +102,13 @@ export function CharacterSyncSettingsCard({
           {rulesetBadges.map((badge) => (
             <span
               key={badge}
-              className="text-[10px] font-mono font-semibold px-1.5 py-0.5 rounded bg-hud-subtle text-hud-quest border border-hud-hairline shrink-0"
+              className="text-[11px] font-mono font-semibold px-1.5 py-0.5 rounded bg-hud-subtle text-hud-quest border border-hud-hairline shrink-0"
             >
               {badge}
             </span>
           ))}
         </div>
-        <span className={`text-[10px] font-mono shrink-0 ${STATUS_STYLE[syncStatus] ?? "text-hud-muted"}`}>
+        <span className={`text-[11px] font-mono shrink-0 ${STATUS_STYLE[syncStatus] ?? "text-hud-muted"}`}>
           {appMsg.desktop.syncStatuses[syncStatus]}
         </span>
       </div>
@@ -128,7 +128,7 @@ export function CharacterSyncSettingsCard({
                 }
               }}
               placeholder={appMsg.desktop.accountPlaceholder}
-              className="w-full min-w-0 rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent"
+              className="w-full min-w-0 rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:border-hud-accent"
             />
             <button
               type="button"
@@ -148,7 +148,7 @@ export function CharacterSyncSettingsCard({
             disabled={roster.leagues.length === 0}
             value={roster.effectiveLeague}
             onChange={(e) => roster.handleSelectLeague(e.target.value)}
-            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent disabled:opacity-55 cursor-pointer"
+            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2 py-1.5 text-xs text-hud-text focus:border-hud-accent disabled:opacity-55 cursor-pointer"
           >
             {roster.leagues.length === 0 ? (
               <option value="" className="bg-hud-surface text-hud-text">
@@ -192,7 +192,7 @@ export function CharacterSyncSettingsCard({
             value={characterName}
             onChange={(e) => onChangeCharacter(e.target.value)}
             placeholder={appMsg.desktop.activeCharacterPlaceholder}
-            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent"
+            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:border-hud-accent"
           />
         ) : (
           <select
@@ -201,7 +201,7 @@ export function CharacterSyncSettingsCard({
             onChange={(e) => {
               if (e.target.value) onSelectCharacter(e.target.value);
             }}
-            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:outline-none focus:border-hud-accent disabled:opacity-55 cursor-pointer"
+            className="w-full rounded-lg bg-hud-subtle border border-hud-hairline px-2.5 py-1.5 text-xs text-hud-text focus:border-hud-accent disabled:opacity-55 cursor-pointer"
           >
             {roster.filteredCharacters.length === 0 ? (
               <option value="" className="bg-hud-surface text-hud-text">

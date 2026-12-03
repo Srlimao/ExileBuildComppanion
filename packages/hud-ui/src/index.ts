@@ -1,6 +1,7 @@
 export { DeathRespawnResumeBanner } from "./features/hud_shell/death_respawn_resume_banner.js";
 export { ExileRelayBrandIcon } from "./features/hud_shell/exile_relay_brand_icon.js";
 export { HudErrorBoundary } from "./features/hud_shell/hud_error_boundary.js";
+export { HudSwitch } from "./features/hud_shell/hud_switch.js";
 export { StandbySessionSummaryView } from "./features/hud_shell/standby_session_summary_view.js";
 export { useAccessibleDialog } from "./features/hud_shell/use_accessible_dialog.js";
 export { HudThemeProvider, useHudTheme } from "./features/theme/hud_theme_provider.js";
@@ -194,7 +195,7 @@ export {
   useLiveRunElapsedMs,
   type RunTimerClockAnchor,
 } from "./features/widgets/run_timer_clock_tracker.js";
-export { RunTimerWidget } from "./features/widgets/run_timer_widget.js";
+export { computeRollingActSplitsWindow, RunTimerWidget } from "./features/widgets/run_timer_widget.js";
 export {
   partitionLinkGroupGems,
   SkillLinkGroupCard,
