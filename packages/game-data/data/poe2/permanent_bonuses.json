@@ -190,72 +190,62 @@
     "valueSummary": "Flask Choice"
   },
   {
-    "id": "poe2_int1_oswin",
+    "id": "poe2_a5_cisterns",
     "act": 5,
-    "areaId": "P1_5",
-    "bossOrQuestName": "Oswin, the Dread Warden",
-    "rewardLabelEn": "+2 Weapon Set Passive Points",
-    "rewardLabelPtBr": "+2 Pontos Passivos de Conjunto de Armas",
-    "bonusType": "weapon_set_points",
-    "valueSummary": "+2 Pts"
-  },
-  {
-    "id": "poe2_int2_clearing",
-    "act": 6,
-    "areaId": "P2_Town",
-    "bossOrQuestName": "Clearing The Way",
-    "rewardLabelEn": "+2 Weapon Set Passive Points",
-    "rewardLabelPtBr": "+2 Pontos Passivos de Conjunto de Armas",
-    "bonusType": "weapon_set_points",
-    "valueSummary": "+2 Pts"
-  },
-  {
-    "id": "poe2_int2_molten",
-    "act": 6,
-    "areaId": "P2_1",
-    "bossOrQuestName": "Molten Shrine",
-    "rewardLabelEn": "5% increased Maximum Life",
-    "rewardLabelPtBr": "+5% Vida Máxima",
+    "areaId": "G5_3_1",
+    "bossOrQuestName": "Restoring the Supply",
+    "rewardLabelEn": "5% increased Maximum Life (Mysterious Vial)",
+    "rewardLabelPtBr": "+5% Vida Máxima (Frasco Misterioso)",
     "bonusType": "life",
     "valueSummary": "+5% Life"
   },
   {
-    "id": "poe2_int2_seven_pillars",
-    "act": 6,
-    "areaId": "P2_6",
-    "bossOrQuestName": "Seven Pillars",
-    "rewardLabelEn": "Choice: +5% All Ele Res, 3% MS, 15% Defences, 12% CDR",
-    "rewardLabelPtBr": "Escolha: +5% Todas Res, 3% Vel. Mov, 15% Defesas, 12% CDR",
-    "bonusType": "resistance",
-    "valueSummary": "Pillar Buff"
-  },
-  {
-    "id": "poe2_int3_lythara",
-    "act": 7,
-    "areaId": "P3_2",
-    "bossOrQuestName": "Lythara, the Wayward Spear",
-    "rewardLabelEn": "+40 Spirit (Skull of Lythara)",
-    "rewardLabelPtBr": "+40 de Espírito (Crânio de Lythara)",
-    "bonusType": "spirit",
-    "valueSummary": "+40 Spirit"
-  },
-  {
-    "id": "poe2_int3_yeti",
-    "act": 7,
-    "areaId": "P3_4",
-    "bossOrQuestName": "Abominable Yeti",
+    "id": "poe2_a5_thrax",
+    "act": 5,
+    "areaId": "G5_6",
+    "bossOrQuestName": "Thrax, Cyclops of Trarthus",
     "rewardLabelEn": "+2 Weapon Set Passive Points",
     "rewardLabelPtBr": "+2 Pontos Passivos de Conjunto de Armas",
     "bonusType": "weapon_set_points",
     "valueSummary": "+2 Pts"
   },
   {
-    "id": "poe2_epilogue_oriath",
-    "act": 7,
-    "areaId": "G4_town",
-    "bossOrQuestName": "Siege of Oriath",
+    "id": "poe2_a5_blight_heart",
+    "act": 5,
+    "areaId": "G5_8_2",
+    "bossOrQuestName": "Heart of the Blight",
+    "rewardLabelEn": "+40 Spirit (Gemcrust Skull)",
+    "rewardLabelPtBr": "+40 de Espírito (Crânio Crosta-Gema)",
+    "bonusType": "spirit",
+    "valueSummary": "+40 Spirit"
+  },
+  {
+    "id": "poe2_a5_armando",
+    "act": 5,
+    "areaId": "G5_4",
+    "bossOrQuestName": "Armando, the Showman",
     "rewardLabelEn": "+2 Weapon Set Passive Points",
     "rewardLabelPtBr": "+2 Pontos Passivos de Conjunto de Armas",
+    "bonusType": "weapon_set_points",
+    "valueSummary": "+2 Pts"
+  },
+  {
+    "id": "poe2_a6_oriana",
+    "act": 6,
+    "areaId": "G6_5",
+    "bossOrQuestName": "Oriana, the Fractured",
+    "rewardLabelEn": "+2 Weapon Set Passive Points",
+    "rewardLabelPtBr": "+2 Pontos Passivos de Conjunto de Armas",
+    "bonusType": "weapon_set_points",
+    "valueSummary": "+2 Pts"
+  },
+  {
+    "id": "poe2_a6_the_beast",
+    "act": 6,
+    "areaId": "G6_6_2",
+    "bossOrQuestName": "The Beast (Campaign Finale)",
+    "rewardLabelEn": "+2 Weapon Set Passive Points (Doryani)",
+    "rewardLabelPtBr": "+2 Pontos Passivos de Conjunto de Armas (Doryani)",
     "bonusType": "weapon_set_points",
     "valueSummary": "+2 Pts"
   }

@@ -68,22 +68,23 @@ describe("game_mode_switching_and_library", () => {
 
     expect(poe1Default.gameId).toBe("poe1");
     expect(poe1.getCampaignStageCount()).toBe(10);
-    expect(poe2.getCampaignStageCount()).toBe(7);
+    expect(poe2.getCampaignStageCount()).toBe(6);
 
     expect(poe1.getDefaultStartAreaId()).toBe("1_1_1");
     expect(poe2.getDefaultStartAreaId()).toBe("G1_1");
 
-    expect(poe2.getActDisplayLabel(5, "en")).toBe("Interlude 1");
-    expect(poe2.getActDisplayLabel(5, "pt-BR")).toBe("Interlúdio 1");
+    expect(poe2.getActDisplayLabel(5, "en")).toBe("Act 5");
+    expect(poe2.getActDisplayLabel(5, "pt-BR")).toBe("Ato 5");
+    expect(poe2.getActDisplayLabel(7, "en")).toBe("Endgame");
 
-    expect([1, 2, 3, 4, 5, 6, 8].map((stage) => poe2.getResistancePenaltyForAct(stage, []))).toEqual([
+    expect([1, 2, 3, 4, 5, 6, 7].map((stage) => poe2.getResistancePenaltyForAct(stage, []))).toEqual([
       0, -10, -20, -30, -40, -50, -60,
     ]);
   });
 
   it("exposes PoE 2 NeverSink starter filter metadata", () => {
     const meta = getLeagueStarterFilterMetaForGame("poe2");
-    expect(meta.version).toBe("0.10.4a");
+    expect(meta.version).toBe("1.0.0a");
     expect(meta.presets.map((p) => p.targetFileName)).toEqual([
       "ExileHUD_PoE2_LeagueStart_Regular.filter",
       "ExileHUD_PoE2_LeagueStart_SemiStrict.filter",

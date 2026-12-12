@@ -2,9 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const NEVERSINK_VERSION = "0.10.4a";
-const LEAGUE_NAME = "PoE 2 Early Access";
-const RELEASE_TITLE = "NeverSink's PoE2 Filter - version 0.10.4a - Clean up and preparations";
+const NEVERSINK_VERSION = "1.0.0a";
+const LEAGUE_NAME = "Conquerors of Wraeclast";
+const RELEASE_TITLE = "NeverSink's PoE2 Filter - version 1.0.0a - Official Release Filters";
 const SOURCE_REPO = "https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2";
 const RAW_BASE = "https://raw.githubusercontent.com/NeverSinkDev/NeverSink-Filter-for-PoE2";
 

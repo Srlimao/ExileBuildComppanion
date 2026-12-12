@@ -30,7 +30,7 @@ const SAMPLE_POE2_XML = `<PathOfBuilding2>
     </SkillSet>
   </Skills>
   <Tree activeSpec="1">
-    <Spec id="1" title="Endgame Invoker" treeVersion="poe2_0_4" nodes="101,102,103">
+    <Spec id="1" title="Endgame Invoker" treeVersion="poe2_1_0" nodes="101,102,103">
       <WeaponSet1 nodes="101,102"/>
       <WeaponSet2 nodes="103"/>
     </Spec>

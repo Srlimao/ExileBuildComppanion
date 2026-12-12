@@ -1,9 +1,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseLuaTableReturn } from "./lua_table_parser.mjs";
 
-const POE2_TREE_VERSION = "0_5";
-const POE2_TREE_URL = `https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/${POE2_TREE_VERSION}/tree.json`;
+const POE2_TREE_VERSION = "1_0";
+const POE2_TREE_URL = `https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/${POE2_TREE_VERSION}/tree.lua`;
 
 function cleanStatText(text) {
   return String(text ?? "")
@@ -41,9 +42,9 @@ function computePoe2NodeCoords(rawTree, node) {
 
 async function loadOrFetchPoe2RawTree(rootDir) {
   const cacheDir = path.join(rootDir, ".upstream-cache", "pob2-tree");
-  const cachePath = path.join(cacheDir, `tree-${POE2_TREE_VERSION}.json`);
+  const cachePath = path.join(cacheDir, `tree-${POE2_TREE_VERSION}.lua`);
   if (fs.existsSync(cachePath)) {
-    return JSON.parse(fs.readFileSync(cachePath, "utf8"));
+    return parseLuaTableReturn(fs.readFileSync(cachePath, "utf8"));
   }
   const response = await fetch(POE2_TREE_URL, {
     headers: { "User-Agent": "exile-companion-hud-ingestor" },
@@ -54,7 +55,7 @@ async function loadOrFetchPoe2RawTree(rootDir) {
   const text = await response.text();
   fs.mkdirSync(cacheDir, { recursive: true });
   fs.writeFileSync(cachePath, text, "utf8");
-  return JSON.parse(text);
+  return parseLuaTableReturn(text);
 }
 
 /** Downloads/parses PathOfBuilding-PoE2 tree.json into compact PoE 2 JSON datasets. */

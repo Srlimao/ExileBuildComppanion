@@ -51,11 +51,11 @@ async function buildPoe2InitialState() {
 }
 
 describe("poe2_campaign_progression", () => {
-  it("compiles all 7 PoE 2 campaign stages (Acts 1-4 + Interludes 1-3) against real areas.json entries", async () => {
+  it("compiles all 6 PoE 2 campaign acts (Acts 1-6) against real areas.json entries", async () => {
     const { adapter, snapshot } = await buildPoe2InitialState();
     const areas = adapter.getAreas();
     const sectionActs = new Set(snapshot.checkpoints.map((c) => c.sectionAct));
-    expect([...sectionActs].sort((a, b) => a - b)).toEqual([1, 2, 3, 4, 5, 6, 7]);
+    expect([...sectionActs].sort((a, b) => a - b)).toEqual([1, 2, 3, 4, 5, 6]);
     expect(snapshot.checkpoints.every((cp) => Boolean(areas[cp.areaId]))).toBe(true);
     expect(snapshot.currentAreaId).toBe("G1_1");
     expect(snapshot.currentAreaName).toBe("The Riverbank");
@@ -94,22 +94,23 @@ describe("poe2_campaign_progression", () => {
     expect(state.mode).toBe("LAB");
     expect(state.resistances.kitavaPenalty).toBe(-20);
 
-    replay('2026/11/24 00:05:00 100 [INFO Client 1234] : You have entered The Refuge.');
-    expect(state.currentAreaId).toBe("P1_Town");
+    replay('2026/11/24 00:05:00 100 [INFO Client 1234] : You have entered The Hideaway.');
+    expect(state.currentAreaId).toBe("G5_town");
     expect(state.currentAct).toBe(5);
     expect(state.mode).toBe("TOWN");
     expect(state.resistances.kitavaPenalty).toBe(-40);
 
-    replay('2026/11/24 00:06:00 100 [DEBUG Client 1234] Generating level 54 area "P3_2" with seed 66');
-    replay('2026/11/24 00:07:00 100 [DEBUG Client 1234] Generating level 55 area "P3_3" with seed 77');
-    expect(state.currentAct).toBe(7);
+    replay('2026/11/24 00:06:00 100 [DEBUG Client 1234] Generating level 58 area "G5_8_2" with seed 66');
+    replay('2026/11/24 00:07:00 100 [DEBUG Client 1234] Generating level 64 area "G6_town" with seed 77');
+    expect(state.currentAreaId).toBe("G6_town");
+    expect(state.currentAct).toBe(6);
     expect(state.resistances.kitavaPenalty).toBe(-50);
     expect(state.poe2SpiritSummary?.unlockedSpirit).toBe(70);
     expect(state.runeSuggestions?.length).toBeGreaterThan(0);
     expect(state.runeSuggestions?.some((r) => /Rune|Soul Core/i.test(r.runeName))).toBe(true);
 
     replay('2026/11/24 00:08:00 100 [DEBUG Client 1234] Generating level 65 area "G_Endgame_Town" with seed 88');
-    expect(state.highestUnlockedAct).toBe(8);
+    expect(state.highestUnlockedAct).toBe(7);
     expect(state.resistances.kitavaPenalty).toBe(-60);
     expect(state.mode).toBe("TOWN");
   });

@@ -34,7 +34,7 @@ export const DEFAULT_STARTER_POE2_POB_XML = `<PathOfBuilding2>
       </Skill>
     </SkillSet>
   </Skills>
-  <Tree><Spec id="1" title="Act 1-4 Campaign" treeVersion="poe2_0_5" nodes="44683,10364,42857,20024,44223,7576,33866,52980,18970"><WeaponSet1 nodes="20024,44223"/><WeaponSet2 nodes="7576,33866"/></Spec></Tree>
+  <Tree><Spec id="1" title="Act 1-6 Campaign" treeVersion="poe2_1_0" nodes="44683,10364,42857,20024,44223,7576,33866,52980,18970"><WeaponSet1 nodes="20024,44223"/><WeaponSet2 nodes="7576,33866"/></Spec></Tree>
 </PathOfBuilding2>`;
 
 /** Creates the initial starter build record scoped to PoE 1 or PoE 2. */

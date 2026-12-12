@@ -16,10 +16,9 @@ const TOWN_BY_STAGE = {
   2: "G2_town",
   3: "G3_town",
   4: "G4_town",
-  5: "P1_Town",
-  6: "P2_Town",
-  7: "P3_Town",
-  8: "G_Endgame_Town",
+  5: "G5_town",
+  6: "G6_town",
+  7: "G_Endgame_Town",
 };
 
 function resolveStageAct(id) {
@@ -27,10 +26,9 @@ function resolveStageAct(id) {
   if (/^G2_/.test(id) || /^Sanctum_[1-4]$/.test(id)) return 2;
   if (/^G3_/.test(id)) return 3;
   if (/^G4_/.test(id)) return 4;
-  if (/^P1_/.test(id)) return 5;
-  if (/^P2_/.test(id)) return 6;
-  if (/^P3_/.test(id)) return 7;
-  if (id === "G_Endgame_Town") return 8;
+  if (/^G5_/.test(id)) return 5;
+  if (/^G6_/.test(id)) return 6;
+  if (id === "G_Endgame_Town") return 7;
   return null;
 }
 

@@ -122,24 +122,90 @@
     "bossTipEn": "Tavakai: High Physical + Fire chieftain slams — keep life/anti-bleed flasks ready.",
     "bossTipPtBr": "Tavakai: Golpes pesados Físico/Fogo — prepare frascos de vida e sangramento."
   },
-  "P2_6": {
-    "areaId": "P2_6",
+  "G5_3_1": {
+    "areaId": "G5_3_1",
     "landmarksEn": [
-      "Click the Seven Pillars monument to pick a permanent buff before Qimah Reservoir."
+      "Destroy Roach Nests on the Waterwheel for Restoring the Supply (+5% Max Life at Elwynian)."
     ],
     "landmarksPtBr": [
-      "Clique no monumento dos Sete Pilares para escolher um bônus permanente."
+      "Destrua os Ninhos na roda d'água para Restoring the Supply (+5% Vida Máxima em Elwynian)."
+    ],
+    "bossTipEn": "The Vermin Lord: Poison/Chaos bursts — clear add packs before burning the boss.",
+    "bossTipPtBr": "The Vermin Lord: Rajadas de Veneno/Caos — limpe os lacaios antes de focar o chefe."
+  },
+  "G5_6": {
+    "areaId": "G5_6",
+    "landmarksEn": [
+      "Off Plaza of Patrons — clear arena to rescue Veronica (+2 Weapon Set Points at The Hideaway)."
+    ],
+    "landmarksPtBr": [
+      "Saída da Plaza of Patrons — limpe a arena para resgatar Veronica (+2 Pontos de Conjunto)."
+    ],
+    "bossTipEn": "Thrax, Cyclops of Trarthus: Heavy telegraphed slams; stay behind him during cleave.",
+    "bossTipPtBr": "Thrax: Golpes pesados telegrafados — fique atrás dele durante os cortes."
+  },
+  "G5_8_2": {
+    "areaId": "G5_8_2",
+    "landmarksEn": [
+      "Optional crypt off The Hallowed Tombs — smash Gemcrust Skull for final +40 Spirit."
+    ],
+    "landmarksPtBr": [
+      "Cripta opcional após Hallowed Tombs — quebre o Crânio Crosta-Gema para +40 Espírito."
+    ],
+    "bossTipEn": "Heart of the Blight: Chaos & Physical pulses — grants +40 permanent Spirit (100 campaign Spirit total).",
+    "bossTipPtBr": "Heart of the Blight: Pulsos Caos/Físico — garante +40 Espírito permanente (100 total)."
+  },
+  "G5_4": {
+    "areaId": "G5_4",
+    "landmarksEn": [
+      "Situated between Fallen Estates and The Undercroft — defeat Armando (+2 Weapon Set Points)."
+    ],
+    "landmarksPtBr": [
+      "Entre Fallen Estates e Undercroft — derrote Armando (+2 Pontos de Conjunto)."
+    ],
+    "bossTipEn": "Armando, the Showman: Dodge stage AoE traps for Pleasure and Pain (+2 Weapon Set Points).",
+    "bossTipPtBr": "Armando: Desvie das armadilhas no palco para completar Pleasure and Pain (+2 Pontos)."
+  },
+  "G5_16": {
+    "areaId": "G5_16",
+    "landmarksEn": [
+      "Ascend from Noble Terraces straight into the central Oriath plaza for Lumerius."
+    ],
+    "landmarksPtBr": [
+      "Suba de Noble Terraces direto para a praça central de Oriath para enfrentar Lumerius."
+    ],
+    "bossTipEn": "Lumerius, the Saviour: Heavy Fire/Lightning beams (-40% res penalty) — opens Act 6.",
+    "bossTipPtBr": "Lumerius: Raios intensos de Fogo/Raio (-40% pen. res) — libera o Ato 6."
+  },
+  "G6_1": {
+    "areaId": "G6_1",
+    "landmarksEn": [
+      "Central hub linking Asala's Dream, Doryani's Dream, and Tavakai's Dream before Oriana's Dream."
+    ],
+    "landmarksPtBr": [
+      "Hub central ligando os sonhos de Asala, Doryani e Tavakai antes de Oriana's Dream."
     ]
   },
-  "P3_2": {
-    "areaId": "P3_2",
+  "G6_5": {
+    "areaId": "G6_5",
     "landmarksEn": [
-      "Clear village clearing to face Lythara for your final +40 Spirit skull."
+      "Unlocks in Corrupted Expanse after freeing Asala, Doryani, and Tavakai."
     ],
     "landmarksPtBr": [
-      "Encontre a clareira da vila para enfrentar Lythara (+40 Espírito)."
+      "Abre em Corrupted Expanse após libertar Asala, Doryani e Tavakai."
     ],
-    "bossTipEn": "Lythara: Lightning spear bursts — grants +40 permanent Spirit (100 campaign Spirit total).",
-    "bossTipPtBr": "Lythara: Lanças de Raio — concede +40 Espírito permanente (total 100 na campanha)."
+    "bossTipEn": "Oriana, the Fractured: Multi-elemental burst phases — drops +2 Weapon Set Points.",
+    "bossTipPtBr": "Oriana, the Fractured: Fases elementais — concede +2 Pontos de Conjunto."
+  },
+  "G6_6_2": {
+    "areaId": "G6_6_2",
+    "landmarksEn": [
+      "Final campaign gauntlet through Domain of the Beast — talk to Doryani after for +2 Weapon Set Points."
+    ],
+    "landmarksPtBr": [
+      "Reta final após Domain of the Beast — fale com Doryani depois para +2 Pontos de Conjunto."
+    ],
+    "bossTipEn": "The Beast: Multi-phase Physical + tri-elemental beams (-50% res penalty) — unlocks Atlas Endgame.",
+    "bossTipPtBr": "The Beast: Múltiplas fases Físico/Elemental (-50% pen. res) — libera o Atlas Endgame."
   }
 }

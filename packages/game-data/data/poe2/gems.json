@@ -82,12 +82,12 @@
   },
   "Metadata/Items/Gems/SupportGemMartialTempoThree": {
     "id": "Metadata/Items/Gems/SupportGemMartialTempoThree",
-    "name": "Rapid Attacks III",
+    "name": "Frantic Rapid Attacks",
     "primary_attribute": "dexterity",
-    "required_level": 58,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 5
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemScattershot": {
     "id": "Metadata/Items/Gems/SupportGemScattershot",
@@ -109,7 +109,7 @@
   },
   "Metadata/Items/Gems/SupportGemNovaProjectiles": {
     "id": "Metadata/Items/Gems/SupportGemNovaProjectiles",
-    "name": "Nova Projectiles I",
+    "name": "Nova Projectiles",
     "primary_attribute": "dexterity",
     "required_level": 16,
     "is_support": true,
@@ -118,7 +118,7 @@
   },
   "Metadata/Items/Gems/SupportGemAcceleration": {
     "id": "Metadata/Items/Gems/SupportGemAcceleration",
-    "name": "Projectile Acceleration I",
+    "name": "Projectile Acceleration",
     "primary_attribute": "dexterity",
     "required_level": 1,
     "is_support": true,
@@ -127,7 +127,7 @@
   },
   "Metadata/Items/Gems/SupportGemAccelerationTwo": {
     "id": "Metadata/Items/Gems/SupportGemAccelerationTwo",
-    "name": "Projectile Acceleration II",
+    "name": "Phasing",
     "primary_attribute": "dexterity",
     "required_level": 46,
     "is_support": true,
@@ -136,12 +136,12 @@
   },
   "Metadata/Items/Gems/SupportGemAccelerationThree": {
     "id": "Metadata/Items/Gems/SupportGemAccelerationThree",
-    "name": "Projectile Acceleration III",
+    "name": "Ballistics",
     "primary_attribute": "dexterity",
-    "required_level": 58,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 5
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemColdInfusion": {
     "id": "Metadata/Items/Gems/SupportGemColdInfusion",
@@ -205,6 +205,15 @@
     "is_support": false,
     "gem_kind": "skill",
     "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SkillGemRaiseHusk": {
+    "id": "Metadata/Items/Gems/SkillGemRaiseHusk",
+    "name": "Raise Husk",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemInspiration": {
     "id": "Metadata/Items/Gems/SupportGemInspiration",
@@ -398,7 +407,7 @@
   },
   "Metadata/Items/Gems/SupportGemArcaneTempoThree": {
     "id": "Metadata/Items/Gems/SupportGemArcaneTempoThree",
-    "name": "Rapid Casting III",
+    "name": "Shifting Rapid Casting",
     "primary_attribute": "intelligence",
     "required_level": 58,
     "is_support": true,
@@ -551,7 +560,7 @@
   },
   "Metadata/Items/Gems/SupportGemBlind": {
     "id": "Metadata/Items/Gems/SupportGemBlind",
-    "name": "Blind I",
+    "name": "Surprise Attack",
     "primary_attribute": "dexterity",
     "required_level": 16,
     "is_support": true,
@@ -560,7 +569,7 @@
   },
   "Metadata/Items/Gems/SupportGemBlindTwo": {
     "id": "Metadata/Items/Gems/SupportGemBlindTwo",
-    "name": "Blind II",
+    "name": "Blinding Potency",
     "primary_attribute": "dexterity",
     "required_level": 58,
     "is_support": true,
@@ -597,39 +606,39 @@
   },
   "Metadata/Items/Gems/SupportGemFirePenetration": {
     "id": "Metadata/Items/Gems/SupportGemFirePenetration",
-    "name": "Fire Penetration I",
-    "primary_attribute": "strength",
-    "required_level": 16,
+    "name": "Elemental Penetration",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemFirePenetrationTwo": {
     "id": "Metadata/Items/Gems/SupportGemFirePenetrationTwo",
     "name": "Fire Penetration II",
     "primary_attribute": "strength",
-    "required_level": 58,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 5
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemColdPenetration": {
     "id": "Metadata/Items/Gems/SupportGemColdPenetration",
-    "name": "Cold Penetration",
+    "name": "Elemental Penetration",
     "primary_attribute": "intelligence",
-    "required_level": 16,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemLightningPenetration": {
     "id": "Metadata/Items/Gems/SupportGemLightningPenetration",
-    "name": "Lightning Penetration",
-    "primary_attribute": "dexterity",
-    "required_level": 16,
+    "name": "Elemental Penetration",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemChain": {
     "id": "Metadata/Items/Gems/SupportGemChain",
@@ -685,6 +694,24 @@
     "gem_kind": "skill",
     "uncut_tier": 9
   },
+  "Metadata/Items/Gems/SkillGemCandlemakersIncinerate": {
+    "id": "Metadata/Items/Gems/SkillGemCandlemakersIncinerate",
+    "name": "Candlemaker's Incinerate",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemSoulExtraction": {
+    "id": "Metadata/Items/Gems/SkillGemSoulExtraction",
+    "name": "Soul Extraction",
+    "primary_attribute": "intelligence",
+    "required_level": 41,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 11
+  },
   "Metadata/Items/Gems/SupportGemSpellEcho": {
     "id": "Metadata/Items/Gems/SupportGemSpellEcho",
     "name": "Spell Echo",
@@ -705,7 +732,7 @@
   },
   "Metadata/Items/Gems/SupportGemDeceleration": {
     "id": "Metadata/Items/Gems/SupportGemDeceleration",
-    "name": "Projectile Deceleration I",
+    "name": "Heavy Projectiles I",
     "primary_attribute": "dexterity",
     "required_level": 1,
     "is_support": true,
@@ -714,7 +741,7 @@
   },
   "Metadata/Items/Gems/SupportGemDecelerationTwo": {
     "id": "Metadata/Items/Gems/SupportGemDecelerationTwo",
-    "name": "Projectile Deceleration II",
+    "name": "Heavy Projectiles II",
     "primary_attribute": "dexterity",
     "required_level": 31,
     "is_support": true,
@@ -761,6 +788,24 @@
     "id": "Metadata/Items/Gems/SkillGemImpurity",
     "name": "Impurity",
     "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemTransience": {
+    "id": "Metadata/Items/Gems/SkillGemTransience",
+    "name": "Transience",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemWarmth": {
+    "id": "Metadata/Items/Gems/SkillGemWarmth",
+    "name": "Warmth",
+    "primary_attribute": "none",
     "required_level": 1,
     "is_support": false,
     "gem_kind": "spirit",
@@ -935,10 +980,10 @@
     "id": "Metadata/Items/Gems/SkillGemOrbOfStorms",
     "name": "Orb of Storms",
     "primary_attribute": "intelligence",
-    "required_level": 6,
+    "required_level": 14,
     "is_support": false,
     "gem_kind": "skill",
-    "uncut_tier": 3
+    "uncut_tier": 5
   },
   "Metadata/Items/Gems/SkillGemEarthquake": {
     "id": "Metadata/Items/Gems/SkillGemEarthquake",
@@ -1112,7 +1157,7 @@
   },
   "Metadata/Items/Gems/SkillGemSpiralingConspiracy": {
     "id": "Metadata/Items/Gems/SkillGemSpiralingConspiracy",
-    "name": "Spiraling Conspiracy",
+    "name": "Spiralling Conspiracy",
     "primary_attribute": "intelligence",
     "required_level": 1,
     "is_support": false,
@@ -1141,28 +1186,28 @@
     "id": "Metadata/Items/Gems/SupportGemLacerateTwo",
     "name": "Bleed II",
     "primary_attribute": "strength",
-    "required_level": 31,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemLacerateThree": {
     "id": "Metadata/Items/Gems/SupportGemLacerateThree",
     "name": "Bleed III",
     "primary_attribute": "strength",
-    "required_level": 58,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 5
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemLacerateFour": {
     "id": "Metadata/Items/Gems/SupportGemLacerateFour",
     "name": "Bleed IV",
     "primary_attribute": "strength",
-    "required_level": 58,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 5
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemEnvenom": {
     "id": "Metadata/Items/Gems/SupportGemEnvenom",
@@ -1177,19 +1222,19 @@
     "id": "Metadata/Items/Gems/SupportGemEnvenomTwo",
     "name": "Poison II",
     "primary_attribute": "dexterity",
-    "required_level": 31,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemEnvenomThree": {
     "id": "Metadata/Items/Gems/SupportGemEnvenomThree",
     "name": "Poison III",
     "primary_attribute": "dexterity",
-    "required_level": 58,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 5
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemMaim": {
     "id": "Metadata/Items/Gems/SupportGemMaim",
@@ -1238,7 +1283,7 @@
   },
   "Metadata/Items/Gems/SupportGemBrutalityThree": {
     "id": "Metadata/Items/Gems/SupportGemBrutalityThree",
-    "name": "Brutality III",
+    "name": "Pure Brutality",
     "primary_attribute": "strength",
     "required_level": 58,
     "is_support": true,
@@ -1371,6 +1416,24 @@
     "gem_kind": "spirit",
     "uncut_tier": 4,
     "spirit_cost": 30
+  },
+  "Metadata/Items/Gems/SkillGemSerpentBearer": {
+    "id": "Metadata/Items/Gems/SkillGemSerpentBearer",
+    "name": "Serpent Bearer",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemLeechBearer": {
+    "id": "Metadata/Items/Gems/SkillGemLeechBearer",
+    "name": "Blood Reservoir",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemFeedingFrenzy": {
     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzy",
@@ -1662,7 +1725,7 @@
   },
   "Metadata/Items/Gems/SupportGemOvercharge": {
     "id": "Metadata/Items/Gems/SupportGemOvercharge",
-    "name": "Overcharge",
+    "name": "Overamplification",
     "primary_attribute": "dexterity",
     "required_level": 46,
     "is_support": true,
@@ -1740,6 +1803,24 @@
     "is_support": false,
     "gem_kind": "skill",
     "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SkillGemBonespearField": {
+    "id": "Metadata/Items/Gems/SkillGemBonespearField",
+    "name": "Bonespear Field",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemDemonMagus": {
+    "id": "Metadata/Items/Gems/SkillGemDemonMagus",
+    "name": "Demon Magus",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "meta",
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SkillGemLightningSpear": {
     "id": "Metadata/Items/Gems/SkillGemLightningSpear",
@@ -1824,7 +1905,7 @@
   },
   "Metadata/Items/Gems/SupportGemJaggedGround": {
     "id": "Metadata/Items/Gems/SupportGemJaggedGround",
-    "name": "Jagged Ground I",
+    "name": "Jagged Ground",
     "primary_attribute": "strength",
     "required_level": 16,
     "is_support": true,
@@ -1833,7 +1914,7 @@
   },
   "Metadata/Items/Gems/SupportGemJaggedGroundTwo": {
     "id": "Metadata/Items/Gems/SupportGemJaggedGroundTwo",
-    "name": "Jagged Ground II",
+    "name": "Tectonic Ground",
     "primary_attribute": "strength",
     "required_level": 58,
     "is_support": true,
@@ -1842,21 +1923,21 @@
   },
   "Metadata/Items/Gems/SupportGemInevitableCritical": {
     "id": "Metadata/Items/Gems/SupportGemInevitableCritical",
-    "name": "Inexorable Critical I",
+    "name": "Inexorable Critical",
     "primary_attribute": "intelligence",
-    "required_level": 31,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemInevitableCriticalTwo": {
     "id": "Metadata/Items/Gems/SupportGemInevitableCriticalTwo",
-    "name": "Inexorable Critical II",
+    "name": "Avowed Inexorable Critical",
     "primary_attribute": "intelligence",
-    "required_level": 46,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 4
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemRuthless": {
     "id": "Metadata/Items/Gems/SupportGemRuthless",
@@ -1943,10 +2024,10 @@
     "id": "Metadata/Items/Gems/SupportGemHexBloom",
     "name": "Hex Bloom",
     "primary_attribute": "intelligence",
-    "required_level": 31,
+    "required_level": 16,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 2
   },
   "Metadata/Items/Gems/SkillGemGlacialCascade": {
     "id": "Metadata/Items/Gems/SkillGemGlacialCascade",
@@ -1965,6 +2046,33 @@
     "is_support": false,
     "gem_kind": "skill",
     "uncut_tier": 11
+  },
+  "Metadata/Items/Gems/SkillGemCrushingEarth": {
+    "id": "Metadata/Items/Gems/SkillGemCrushingEarth",
+    "name": "Crushing Earth",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemFungalTerrain": {
+    "id": "Metadata/Items/Gems/SkillGemFungalTerrain",
+    "name": "Fungal Terrain",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemViperStrike": {
+    "id": "Metadata/Items/Gems/SkillGemViperStrike",
+    "name": "Viper Strike",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
   },
   "Metadata/items/Gems/SkillGemStaffConsecrate": {
     "id": "Metadata/items/Gems/SkillGemStaffConsecrate",
@@ -1992,6 +2100,15 @@
     "is_support": false,
     "gem_kind": "spirit",
     "uncut_tier": 7
+  },
+  "Metadata/Items/Gems/SkillGemEternalManaTempest": {
+    "id": "Metadata/Items/Gems/SkillGemEternalManaTempest",
+    "name": "Mana Battery",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SkillGemKillingPalm": {
     "id": "Metadata/Items/Gems/SkillGemKillingPalm",
@@ -2084,6 +2201,33 @@
     "gem_kind": "skill",
     "uncut_tier": 1
   },
+  "Metadata/Items/Gems/SkillGemEarthrend": {
+    "id": "Metadata/Items/Gems/SkillGemEarthrend",
+    "name": "Earthrend",
+    "primary_attribute": "strength",
+    "required_level": 6,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SkillGemBladePlunge": {
+    "id": "Metadata/Items/Gems/SkillGemBladePlunge",
+    "name": "Blade Plunge",
+    "primary_attribute": "strength",
+    "required_level": 14,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SkillGemShieldThrowParryDash": {
+    "id": "Metadata/Items/Gems/SkillGemShieldThrowParryDash",
+    "name": "Shield Throw",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gems/SkillGemWolfPounce": {
     "id": "Metadata/Items/Gems/SkillGemWolfPounce",
     "name": "Pounce",
@@ -2131,7 +2275,7 @@
   },
   "Metadata/Items/Gems/SupportGemCoursingCurrent": {
     "id": "Metadata/Items/Gems/SupportGemCoursingCurrent",
-    "name": "Shock Conduction",
+    "name": "Shock Conduction I",
     "primary_attribute": "intelligence",
     "required_level": 16,
     "is_support": true,
@@ -2196,14 +2340,23 @@
     "id": "Metadata/Items/Gems/SupportGemSearingFlame",
     "name": "Searing Flame I",
     "primary_attribute": "strength",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemSearingFlameTwo": {
+    "id": "Metadata/Items/Gems/SupportGemSearingFlameTwo",
+    "name": "Searing Flame II",
+    "primary_attribute": "strength",
     "required_level": 31,
     "is_support": true,
     "gem_kind": "support",
     "uncut_tier": 3
   },
-  "Metadata/Items/Gems/SupportGemSearingFlameTwo": {
-    "id": "Metadata/Items/Gems/SupportGemSearingFlameTwo",
-    "name": "Searing Flame II",
+  "Metadata/Items/Gems/SupportGemSearingFlameThree": {
+    "id": "Metadata/Items/Gems/SupportGemSearingFlameThree",
+    "name": "Searing Flame III",
     "primary_attribute": "strength",
     "required_level": 46,
     "is_support": true,
@@ -2230,7 +2383,7 @@
   },
   "Metadata/Items/Gems/SupportGemEternalFlameThree": {
     "id": "Metadata/Items/Gems/SupportGemEternalFlameThree",
-    "name": "Eternal Flame III",
+    "name": "Inferno",
     "primary_attribute": "strength",
     "required_level": 46,
     "is_support": true,
@@ -2434,6 +2587,15 @@
     "gem_kind": "skill",
     "uncut_tier": 7
   },
+  "Metadata/Items/Gem/SkillGemSulphiteGrenade": {
+    "id": "Metadata/Items/Gem/SkillGemSulphiteGrenade",
+    "name": "Sulphite Grenade",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gems/SkillGemPainOffering": {
     "id": "Metadata/Items/Gems/SkillGemPainOffering",
     "name": "Pain Offering",
@@ -2487,6 +2649,15 @@
     "is_support": false,
     "gem_kind": "skill",
     "uncut_tier": 3
+  },
+  "Metadata/Items/Gem/SkillGemMoltenForge": {
+    "id": "Metadata/Items/Gem/SkillGemMoltenForge",
+    "name": "Molten Forge",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SkillGemChaosbolt": {
     "id": "Metadata/Items/Gems/SkillGemChaosbolt",
@@ -2546,10 +2717,10 @@
     "id": "Metadata/Items/Gems/SupportGemPinpointCritical",
     "name": "Pinpoint Critical",
     "primary_attribute": "intelligence",
-    "required_level": 16,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemPerpetualCharge": {
     "id": "Metadata/Items/Gems/SupportGemPerpetualCharge",
@@ -2668,6 +2839,15 @@
     "gem_kind": "skill",
     "uncut_tier": 1
   },
+  "Metadata/Items/Gem/SkillGemGeyser": {
+    "id": "Metadata/Items/Gem/SkillGemGeyser",
+    "name": "Geyser",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gem/SkillGemFireball": {
     "id": "Metadata/Items/Gem/SkillGemFireball",
     "name": "Fireball",
@@ -2690,10 +2870,10 @@
     "id": "Metadata/Items/Gem/SkillGemColdSnap",
     "name": "Snap",
     "primary_attribute": "intelligence",
-    "required_level": 14,
+    "required_level": 6,
     "is_support": false,
     "gem_kind": "skill",
-    "uncut_tier": 5
+    "uncut_tier": 3
   },
   "Metadata/Items/Gem/SkillGemPerfectStrike": {
     "id": "Metadata/Items/Gem/SkillGemPerfectStrike",
@@ -2703,6 +2883,15 @@
     "is_support": false,
     "gem_kind": "skill",
     "uncut_tier": 5
+  },
+  "Metadata/Items/Gem/SkillGemStormhunt": {
+    "id": "Metadata/Items/Gem/SkillGemStormhunt",
+    "name": "Stormhunt",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SkillGemShieldBlock": {
     "id": "Metadata/Items/Gem/SkillGemShieldBlock",
@@ -2751,9 +2940,37 @@
     "uncut_tier": 4,
     "spirit_cost": 30
   },
+  "Metadata/Items/Gem/SkillGemArcaneParry": {
+    "id": "Metadata/Items/Gem/SkillGemArcaneParry",
+    "name": "Arcane Parry",
+    "primary_attribute": "strength",
+    "required_level": 10,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 4,
+    "spirit_cost": 30
+  },
   "Metadata/Items/Gems/SkillGemFreezingShards": {
     "id": "Metadata/Items/Gems/SkillGemFreezingShards",
     "name": "Freezing Shards",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemShardOfWinter": {
+    "id": "Metadata/Items/Gems/SkillGemShardOfWinter",
+    "name": "Shard of Winter",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemArohonguiBloodMoon": {
+    "id": "Metadata/Items/Gems/SkillGemArohonguiBloodMoon",
+    "name": "Arohongui's Bloodmoon",
     "primary_attribute": "intelligence",
     "required_level": 1,
     "is_support": false,
@@ -2942,6 +3159,15 @@
     "gem_kind": "support",
     "uncut_tier": 2
   },
+  "Metadata/Items/Gems/SupportGemCombustion": {
+    "id": "Metadata/Items/Gems/SupportGemCombustion",
+    "name": "Combustion",
+    "primary_attribute": "strength",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
   "Metadata/Items/Gem/SkillGemTwister": {
     "id": "Metadata/Items/Gem/SkillGemTwister",
     "name": "Twister",
@@ -3006,6 +3232,15 @@
     "gem_kind": "support",
     "uncut_tier": 2
   },
+  "Metadata/Items/Gems/SupportGemManaFlareTwo": {
+    "id": "Metadata/Items/Gems/SupportGemManaFlareTwo",
+    "name": "Mana Burst",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gems/SupportGemLockdown": {
     "id": "Metadata/Items/Gems/SupportGemLockdown",
     "name": "Lockdown",
@@ -3035,7 +3270,7 @@
   },
   "Metadata/Items/Gems/SupportGemOverpowerThree": {
     "id": "Metadata/Items/Gems/SupportGemOverpowerThree",
-    "name": "Stun III",
+    "name": "Relentless Stun",
     "primary_attribute": "strength",
     "required_level": 58,
     "is_support": true,
@@ -3053,7 +3288,7 @@
   },
   "Metadata/Items/Gems/SupportGemPin": {
     "id": "Metadata/Items/Gems/SupportGemPin",
-    "name": "Pin I",
+    "name": "Pin",
     "primary_attribute": "dexterity",
     "required_level": 1,
     "is_support": true,
@@ -3064,23 +3299,23 @@
     "id": "Metadata/Items/Gems/SupportGemPinTwo",
     "name": "Pin II",
     "primary_attribute": "dexterity",
-    "required_level": 16,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemPinThree": {
     "id": "Metadata/Items/Gems/SupportGemPinThree",
     "name": "Pin III",
     "primary_attribute": "dexterity",
-    "required_level": 58,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 5
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemAmbush": {
     "id": "Metadata/Items/Gems/SupportGemAmbush",
-    "name": "Ambush",
+    "name": "Find Weakness",
     "primary_attribute": "intelligence",
     "required_level": 1,
     "is_support": true,
@@ -3114,9 +3349,18 @@
     "gem_kind": "skill",
     "uncut_tier": 9
   },
+  "Metadata/Items/Gem/SkillGemFlameEffigy": {
+    "id": "Metadata/Items/Gem/SkillGemFlameEffigy",
+    "name": "Burning Effigy",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gems/SupportGemBounty": {
     "id": "Metadata/Items/Gems/SupportGemBounty",
-    "name": "Bounty I",
+    "name": "Bounty",
     "primary_attribute": "dexterity",
     "required_level": 16,
     "is_support": true,
@@ -3127,10 +3371,10 @@
     "id": "Metadata/Items/Gems/SupportGemBountyTwo",
     "name": "Bounty II",
     "primary_attribute": "dexterity",
-    "required_level": 46,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 4
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemManaBounty": {
     "id": "Metadata/Items/Gems/SupportGemManaBounty",
@@ -3173,10 +3417,10 @@
     "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
     "name": "Heightened Curse",
     "primary_attribute": "intelligence",
-    "required_level": 1,
+    "required_level": 58,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 1
+    "uncut_tier": 5
   },
   "Metadata/Items/Gem/SupportGemCorpseConservation": {
     "id": "Metadata/Items/Gem/SupportGemCorpseConservation",
@@ -3190,6 +3434,15 @@
   "Metadata/Items/Gem/SupportGemDecayingHex": {
     "id": "Metadata/Items/Gem/SupportGemDecayingHex",
     "name": "Decaying Hex",
+    "primary_attribute": "intelligence",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gem/SupportGemWastingHex": {
+    "id": "Metadata/Items/Gem/SupportGemWastingHex",
+    "name": "Wasting Hex",
     "primary_attribute": "intelligence",
     "required_level": 31,
     "is_support": true,
@@ -3407,6 +3660,24 @@
     "gem_kind": "skill",
     "uncut_tier": 13
   },
+  "Metadata/Items/Gem/SkillGemGuillotineDrop": {
+    "id": "Metadata/Items/Gem/SkillGemGuillotineDrop",
+    "name": "Guillotine",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemAnchorDrop": {
+    "id": "Metadata/Items/Gem/SkillGemAnchorDrop",
+    "name": "Anchor Drop",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gem/SkillGemLivingBombPlayer": {
     "id": "Metadata/Items/Gem/SkillGemLivingBombPlayer",
     "name": "Living Bomb",
@@ -3571,30 +3842,30 @@
   },
   "Metadata/Items/Gem/SkillGemGalvanicShards": {
     "id": "Metadata/Items/Gem/SkillGemGalvanicShards",
-    "name": "Galvanic Shards",
-    "primary_attribute": "strength",
-    "required_level": 14,
-    "is_support": false,
-    "gem_kind": "skill",
-    "uncut_tier": 5
-  },
-  "Metadata/Items/Gem/SkillGemStormblastBolts": {
-    "id": "Metadata/Items/Gem/SkillGemStormblastBolts",
-    "name": "Stormblast Bolts",
+    "name": "Shockburst Shards",
     "primary_attribute": "strength",
     "required_level": 31,
     "is_support": false,
     "gem_kind": "skill",
     "uncut_tier": 9
   },
-  "Metadata/Items/Gem/SkillGemShockburstRounds": {
-    "id": "Metadata/Items/Gem/SkillGemShockburstRounds",
-    "name": "Shockburst Rounds",
+  "Metadata/Items/Gem/SkillGemStormblastBolts": {
+    "id": "Metadata/Items/Gem/SkillGemStormblastBolts",
+    "name": "Stormblast Bolts",
     "primary_attribute": "strength",
     "required_level": 41,
     "is_support": false,
     "gem_kind": "skill",
     "uncut_tier": 11
+  },
+  "Metadata/Items/Gem/SkillGemShockburstRounds": {
+    "id": "Metadata/Items/Gem/SkillGemShockburstRounds",
+    "name": "Galvanic Rounds",
+    "primary_attribute": "strength",
+    "required_level": 14,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 5
   },
   "Metadata/Items/Gem/SupportGemRagingCry": {
     "id": "Metadata/Items/Gem/SupportGemRagingCry",
@@ -3659,6 +3930,42 @@
     "gem_kind": "skill",
     "uncut_tier": 1
   },
+  "Metadata/Items/Gem/SkillGemPlayerDefault1HSword": {
+    "id": "Metadata/Items/Gem/SkillGemPlayerDefault1HSword",
+    "name": "Sword Slash",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemPlayerDefaultSwordShield": {
+    "id": "Metadata/Items/Gem/SkillGemPlayerDefaultSwordShield",
+    "name": "Sword Slash",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemPlayerDefaultSwordSword": {
+    "id": "Metadata/Items/Gem/SkillGemPlayerDefaultSwordSword",
+    "name": "Sword Slash",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemPlayerDefault2HSword": {
+    "id": "Metadata/Items/Gem/SkillGemPlayerDefault2HSword",
+    "name": "Sword Slash",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gem/SkillGemPlayerDefault1HMace": {
     "id": "Metadata/Items/Gem/SkillGemPlayerDefault1HMace",
     "name": "Mace Strike",
@@ -3680,6 +3987,24 @@
   "Metadata/Items/Gem/SkillGemPlayerDefault2HMace": {
     "id": "Metadata/Items/Gem/SkillGemPlayerDefault2HMace",
     "name": "Mace Strike",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemPlayerDefaultDagger": {
+    "id": "Metadata/Items/Gem/SkillGemPlayerDefaultDagger",
+    "name": "Dagger Stab",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemPlayerDefaultDaggerDagger": {
+    "id": "Metadata/Items/Gem/SkillGemPlayerDefaultDaggerDagger",
+    "name": "Dagger Stab",
     "primary_attribute": "none",
     "required_level": 1,
     "is_support": false,
@@ -3821,6 +4146,33 @@
     "gem_kind": "spirit",
     "uncut_tier": 1
   },
+  "Metadata/Items/Gem/SkillGemAscendancyCovenantOfBeidat": {
+    "id": "Metadata/Items/Gem/SkillGemAscendancyCovenantOfBeidat",
+    "name": "Covenant of Beidat",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyCovenantOfGhorr": {
+    "id": "Metadata/Items/Gem/SkillGemAscendancyCovenantOfGhorr",
+    "name": "Covenant of Ghorr",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyCovenantOfKtash": {
+    "id": "Metadata/Items/Gem/SkillGemAscendancyCovenantOfKtash",
+    "name": "Covenant of K'Tash",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gem/SkillGemAscendancySummonInfernalHound": {
     "id": "Metadata/Items/Gem/SkillGemAscendancySummonInfernalHound",
     "name": "Summon Infernal Hound",
@@ -3866,9 +4218,27 @@
     "gem_kind": "spirit",
     "uncut_tier": 1
   },
+  "Metadata/Items/Gem/SkillGemBeetleSwarm": {
+    "id": "Metadata/Items/Gem/SkillGemBeetleSwarm",
+    "name": "Beetle Swarm",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gem/SkillGemAscendancyAlignFate": {
     "id": "Metadata/Items/Gem/SkillGemAscendancyAlignFate",
     "name": "Align Fate",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemIdleHands": {
+    "id": "Metadata/Items/Gem/SkillGemIdleHands",
+    "name": "Idle Hands",
     "primary_attribute": "none",
     "required_level": 1,
     "is_support": false,
@@ -3887,6 +4257,15 @@
   "Metadata/Items/Gem/SkillGemAscendancyTemporalRift": {
     "id": "Metadata/Items/Gem/SkillGemAscendancyTemporalRift",
     "name": "Temporal Rift",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemDancingMirages": {
+    "id": "Metadata/Items/Gem/SkillGemDancingMirages",
+    "name": "Dancing Mirages",
     "primary_attribute": "none",
     "required_level": 1,
     "is_support": false,
@@ -4091,6 +4470,15 @@
     "gem_kind": "spirit",
     "uncut_tier": 1
   },
+  "Metadata/Items/Gem/SkillGemShadowIllusion": {
+    "id": "Metadata/Items/Gem/SkillGemShadowIllusion",
+    "name": "Shadow Illusion",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gem/SupportGemArmourExplosion": {
     "id": "Metadata/Items/Gem/SupportGemArmourExplosion",
     "name": "Armour Explosion",
@@ -4099,6 +4487,15 @@
     "is_support": true,
     "gem_kind": "support",
     "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SupportGemArmourImplosion": {
+    "id": "Metadata/Items/Gem/SupportGemArmourImplosion",
+    "name": "Armour Implosion",
+    "primary_attribute": "strength",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
   },
   "Metadata/Items/Gem/SupportGemStompingGround": {
     "id": "Metadata/Items/Gem/SupportGemStompingGround",
@@ -4129,7 +4526,7 @@
   },
   "Metadata/Items/Gems/SupportGemCrescendoThree": {
     "id": "Metadata/Items/Gems/SupportGemCrescendoThree",
-    "name": "Crescendo III",
+    "name": "Ancestral Crescendo",
     "primary_attribute": "intelligence",
     "required_level": 58,
     "is_support": true,
@@ -4354,7 +4751,7 @@
   },
   "Metadata/Items/Gem/SupportGemSwiftAfflictionThree": {
     "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionThree",
-    "name": "Swift Affliction III",
+    "name": "Acute Affliction",
     "primary_attribute": "dexterity",
     "required_level": 58,
     "is_support": true,
@@ -4514,9 +4911,18 @@
     "gem_kind": "support",
     "uncut_tier": 4
   },
+  "Metadata/Items/Gems/SkillGemCorpsewadeCorpseCloud": {
+    "id": "Metadata/Items/Gems/SkillGemCorpsewadeCorpseCloud",
+    "name": "Decompose",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gem/SupportGemRupture": {
     "id": "Metadata/Items/Gem/SupportGemRupture",
-    "name": "Rupture",
+    "name": "Compound Fracture",
     "primary_attribute": "strength",
     "required_level": 31,
     "is_support": true,
@@ -4552,30 +4958,30 @@
   },
   "Metadata/Items/Gems/SupportGemSplinter": {
     "id": "Metadata/Items/Gems/SupportGemSplinter",
-    "name": "Armour Break I",
+    "name": "Armour Break",
     "primary_attribute": "strength",
-    "required_level": 16,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemSplinterTwo": {
     "id": "Metadata/Items/Gems/SupportGemSplinterTwo",
     "name": "Armour Break II",
     "primary_attribute": "strength",
-    "required_level": 31,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemSplinterThree": {
     "id": "Metadata/Items/Gems/SupportGemSplinterThree",
     "name": "Armour Break III",
     "primary_attribute": "strength",
-    "required_level": 46,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 4
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemLongshot": {
     "id": "Metadata/Items/Gems/SupportGemLongshot",
@@ -4640,6 +5046,15 @@
     "gem_kind": "support",
     "uncut_tier": 1
   },
+  "Metadata/Items/Gem/SupportGemMeginordsPride": {
+    "id": "Metadata/Items/Gem/SupportGemMeginordsPride",
+    "name": "Meginord's Pride",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gem/SupportGemHelbrymsHide": {
     "id": "Metadata/Items/Gem/SupportGemHelbrymsHide",
     "name": "Helbrym's Hide",
@@ -4669,7 +5084,7 @@
   },
   "Metadata/Items/Gems/SupportGemPrimalArmamentThree": {
     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentThree",
-    "name": "Elemental Armament III",
+    "name": "Elemental Confluence",
     "primary_attribute": "strength",
     "required_level": 58,
     "is_support": true,
@@ -4707,10 +5122,10 @@
     "id": "Metadata/Items/Gem/SkillGemIceShot",
     "name": "Ice Shot",
     "primary_attribute": "dexterity",
-    "required_level": 31,
+    "required_level": 14,
     "is_support": false,
     "gem_kind": "skill",
-    "uncut_tier": 9
+    "uncut_tier": 5
   },
   "Metadata/Items/Gem/SkillGemWarBanner": {
     "id": "Metadata/Items/Gem/SkillGemWarBanner",
@@ -4881,6 +5296,24 @@
     "gem_kind": "skill",
     "uncut_tier": 11
   },
+  "Metadata/Items/Gem/SkillGemBlazingVortex": {
+    "id": "Metadata/Items/Gem/SkillGemBlazingVortex",
+    "name": "Blazing Vortex",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemBlinkSandPlayer": {
+    "id": "Metadata/Items/Gem/SkillGemBlinkSandPlayer",
+    "name": "Sand Blink",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gem/SkillGemChargeInfusion": {
     "id": "Metadata/Items/Gem/SkillGemChargeInfusion",
     "name": "Charge Regulation",
@@ -4984,7 +5417,7 @@
   },
   "Metadata/Items/Gem/SupportGemAmmoConservationThree": {
     "id": "Metadata/Items/Gem/SupportGemAmmoConservationThree",
-    "name": "Ammo Conservation III",
+    "name": "Measured Ammo Conservation",
     "primary_attribute": "dexterity",
     "required_level": 58,
     "is_support": true,
@@ -5011,7 +5444,7 @@
   },
   "Metadata/Items/Gem/SupportGemFreshClip": {
     "id": "Metadata/Items/Gem/SupportGemFreshClip",
-    "name": "Fresh Clip I",
+    "name": "Fresh Clip",
     "primary_attribute": "strength",
     "required_level": 16,
     "is_support": true,
@@ -5020,7 +5453,7 @@
   },
   "Metadata/Items/Gem/SupportGemFreshClipTwo": {
     "id": "Metadata/Items/Gem/SupportGemFreshClipTwo",
-    "name": "Fresh Clip II",
+    "name": "Rapid Clip",
     "primary_attribute": "strength",
     "required_level": 46,
     "is_support": true,
@@ -5059,10 +5492,10 @@
     "id": "Metadata/Items/Gem/SkillGemAlchemistsBoon",
     "name": "Alchemist's Boon",
     "primary_attribute": "dexterity",
-    "required_level": 58,
+    "required_level": 10,
     "is_support": false,
     "gem_kind": "spirit",
-    "uncut_tier": 14,
+    "uncut_tier": 4,
     "spirit_cost": 30
   },
   "Metadata/Items/Gem/SkillGemReapersInvocation": {
@@ -5094,6 +5527,15 @@
     "gem_kind": "spirit",
     "uncut_tier": 14,
     "spirit_cost": 100
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyPyromanticPact": {
+    "id": "Metadata/Items/Gem/SkillGemAscendancyPyromanticPact",
+    "name": "Pyromantic Pact",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SkillGemMagneticSalvo": {
     "id": "Metadata/Items/Gem/SkillGemMagneticSalvo",
@@ -5143,6 +5585,15 @@
     "uncut_tier": 4,
     "spirit_cost": 30
   },
+  "Metadata/Items/Gem/SkillGemHeraldOfChayula": {
+    "id": "Metadata/Items/Gem/SkillGemHeraldOfChayula",
+    "name": "Herald of Chayula",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gem/SkillGemWitheringPresence": {
     "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
     "name": "Withering Presence",
@@ -5165,7 +5616,7 @@
   },
   "Metadata/Items/Gem/SkillGemMirageArcher": {
     "id": "Metadata/Items/Gem/SkillGemMirageArcher",
-    "name": "Mirage Archer",
+    "name": "Projected Mirage",
     "primary_attribute": "dexterity",
     "required_level": 26,
     "is_support": false,
@@ -5214,23 +5665,23 @@
     "id": "Metadata/Items/Gem/SupportGemBranchingFissures",
     "name": "Branching Fissures I",
     "primary_attribute": "strength",
-    "required_level": 31,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemBranchingFissuresTwo": {
     "id": "Metadata/Items/Gem/SupportGemBranchingFissuresTwo",
     "name": "Branching Fissures II",
     "primary_attribute": "strength",
-    "required_level": 58,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 5
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemUpheaval": {
     "id": "Metadata/Items/Gem/SupportGemUpheaval",
-    "name": "Upheaval I",
+    "name": "Upheaval",
     "primary_attribute": "strength",
     "required_level": 1,
     "is_support": true,
@@ -5239,7 +5690,7 @@
   },
   "Metadata/Items/Gem/SupportGemUpheavalTwo": {
     "id": "Metadata/Items/Gem/SupportGemUpheavalTwo",
-    "name": "Upheaval II",
+    "name": "Seismic Upheaval",
     "primary_attribute": "strength",
     "required_level": 58,
     "is_support": true,
@@ -5304,10 +5755,10 @@
     "id": "Metadata/Items/Gem/SupportGemAncestralUrgencyThree",
     "name": "Urgent Totems III",
     "primary_attribute": "strength",
-    "required_level": 46,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 4
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemLongFuse": {
     "id": "Metadata/Items/Gem/SupportGemLongFuse",
@@ -5349,19 +5800,19 @@
     "id": "Metadata/Items/Gem/SupportGemIronwood",
     "name": "Reinforced Totems I",
     "primary_attribute": "strength",
-    "required_level": 31,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemIronwoodTwo": {
     "id": "Metadata/Items/Gem/SupportGemIronwoodTwo",
     "name": "Reinforced Totems II",
     "primary_attribute": "strength",
-    "required_level": 58,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 5
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemConsideredCasting": {
     "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
@@ -5493,19 +5944,19 @@
     "id": "Metadata/Items/Gem/SupportGemExcise",
     "name": "Excise",
     "primary_attribute": "intelligence",
-    "required_level": 16,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemExecrate": {
     "id": "Metadata/Items/Gem/SupportGemExecrate",
     "name": "Execrate",
     "primary_attribute": "intelligence",
-    "required_level": 31,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemEnergyRetention": {
     "id": "Metadata/Items/Gem/SupportGemEnergyRetention",
@@ -5653,7 +6104,7 @@
   },
   "Metadata/Items/Gem/SupportGemBiddingThree": {
     "id": "Metadata/Items/Gem/SupportGemBiddingThree",
-    "name": "Bidding III",
+    "name": "Master's Will",
     "primary_attribute": "intelligence",
     "required_level": 58,
     "is_support": true,
@@ -5763,10 +6214,10 @@
     "id": "Metadata/Items/Gem/SupportGemAlignmentThree",
     "name": "Alignment III",
     "primary_attribute": "dexterity",
-    "required_level": 58,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 5
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemDerange": {
     "id": "Metadata/Items/Gem/SupportGemDerange",
@@ -5797,7 +6248,7 @@
   },
   "Metadata/Items/Gem/SupportGemProfanity": {
     "id": "Metadata/Items/Gem/SupportGemProfanity",
-    "name": "Profanity I",
+    "name": "Profanity",
     "primary_attribute": "intelligence",
     "required_level": 1,
     "is_support": true,
@@ -5806,7 +6257,7 @@
   },
   "Metadata/Items/Gem/SupportGemProfanityTwo": {
     "id": "Metadata/Items/Gem/SupportGemProfanityTwo",
-    "name": "Profanity II",
+    "name": "Pervasive Profanity",
     "primary_attribute": "intelligence",
     "required_level": 58,
     "is_support": true,
@@ -5851,7 +6302,7 @@
   },
   "Metadata/Items/Gem/SupportGemFlamepierce": {
     "id": "Metadata/Items/Gem/SupportGemFlamepierce",
-    "name": "Flamepierce",
+    "name": "Innocence's Ambition",
     "primary_attribute": "strength",
     "required_level": 1,
     "is_support": true,
@@ -5860,7 +6311,7 @@
   },
   "Metadata/Items/Gem/SupportGemFreezefork": {
     "id": "Metadata/Items/Gem/SupportGemFreezefork",
-    "name": "Freezefork",
+    "name": "Sin's Lament",
     "primary_attribute": "intelligence",
     "required_level": 1,
     "is_support": true,
@@ -5930,6 +6381,15 @@
     "gem_kind": "support",
     "uncut_tier": 4
   },
+  "Metadata/Items/Gem/SupportGemCrazedMinionsTwo": {
+    "id": "Metadata/Items/Gem/SupportGemCrazedMinionsTwo",
+    "name": "From the Icy Brink",
+    "primary_attribute": "intelligence",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
   "Metadata/Items/Gem/SupportGemSpectralVolley": {
     "id": "Metadata/Items/Gem/SupportGemSpectralVolley",
     "name": "Spectral Volley",
@@ -5977,7 +6437,7 @@
   },
   "Metadata/Items/Gem/SupportGemAmbrosia": {
     "id": "Metadata/Items/Gem/SupportGemAmbrosia",
-    "name": "Ambrosia",
+    "name": "Ambrosia I",
     "primary_attribute": "intelligence",
     "required_level": 16,
     "is_support": true,
@@ -6006,55 +6466,55 @@
     "id": "Metadata/Items/Gem/SupportGemDomainTwo",
     "name": "Persistent Ground II",
     "primary_attribute": "strength",
-    "required_level": 31,
+    "required_level": 58,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 5
   },
   "Metadata/Items/Gem/SupportGemDomainThree": {
     "id": "Metadata/Items/Gem/SupportGemDomainThree",
     "name": "Persistent Ground III",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SupportGemFigurehead": {
+    "id": "Metadata/Items/Gem/SupportGemFigurehead",
+    "name": "Selfless Remnants",
     "primary_attribute": "strength",
     "required_level": 58,
     "is_support": true,
     "gem_kind": "support",
     "uncut_tier": 5
   },
-  "Metadata/Items/Gem/SupportGemFigurehead": {
-    "id": "Metadata/Items/Gem/SupportGemFigurehead",
-    "name": "Selfless Remnants",
-    "primary_attribute": "strength",
-    "required_level": 16,
-    "is_support": true,
-    "gem_kind": "support",
-    "uncut_tier": 2
-  },
   "Metadata/Items/Gem/SupportGemInterlude": {
     "id": "Metadata/Items/Gem/SupportGemInterlude",
-    "name": "Remnant Potency I",
-    "primary_attribute": "strength",
-    "required_level": 16,
-    "is_support": true,
-    "gem_kind": "support",
-    "uncut_tier": 2
-  },
-  "Metadata/Items/Gem/SupportGemInterludeTwo": {
-    "id": "Metadata/Items/Gem/SupportGemInterludeTwo",
-    "name": "Remnant Potency II",
+    "name": "Remnant Potency",
     "primary_attribute": "strength",
     "required_level": 31,
     "is_support": true,
     "gem_kind": "support",
     "uncut_tier": 3
   },
+  "Metadata/Items/Gem/SupportGemInterludeTwo": {
+    "id": "Metadata/Items/Gem/SupportGemInterludeTwo",
+    "name": "Remnant Resonance",
+    "primary_attribute": "strength",
+    "required_level": 58,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 5
+  },
   "Metadata/Items/Gem/SupportGemInterludeThree": {
     "id": "Metadata/Items/Gem/SupportGemInterludeThree",
     "name": "Remnant Potency III",
     "primary_attribute": "strength",
-    "required_level": 46,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 4
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemReverberate": {
     "id": "Metadata/Items/Gem/SupportGemReverberate",
@@ -6087,10 +6547,10 @@
     "id": "Metadata/Items/Gem/SupportGemSyzygy",
     "name": "Syzygy",
     "primary_attribute": "strength",
-    "required_level": 46,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 4
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemOverextend": {
     "id": "Metadata/Items/Gem/SupportGemOverextend",
@@ -6159,19 +6619,19 @@
     "id": "Metadata/Items/Gem/SupportGemReach",
     "name": "Overreach",
     "primary_attribute": "dexterity",
-    "required_level": 16,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemCommiserate": {
     "id": "Metadata/Items/Gem/SupportGemCommiserate",
     "name": "Commiserate",
     "primary_attribute": "dexterity",
-    "required_level": 16,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemBlindside": {
     "id": "Metadata/Items/Gem/SupportGemBlindside",
@@ -6195,10 +6655,10 @@
     "id": "Metadata/Items/Gem/SupportGemCracklingBarrier",
     "name": "Crackling Barrier",
     "primary_attribute": "intelligence",
-    "required_level": 16,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemDefy": {
     "id": "Metadata/Items/Gem/SupportGemDefy",
@@ -6222,10 +6682,10 @@
     "id": "Metadata/Items/Gem/SupportGemVolatility",
     "name": "Volatility",
     "primary_attribute": "intelligence",
-    "required_level": 31,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemMuster": {
     "id": "Metadata/Items/Gem/SupportGemMuster",
@@ -6258,10 +6718,10 @@
     "id": "Metadata/Items/Gem/SupportGemHaemocrystals",
     "name": "Haemocrystals",
     "primary_attribute": "strength",
-    "required_level": 31,
+    "required_level": 16,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 2
   },
   "Metadata/Items/Gem/SupportGemSpar": {
     "id": "Metadata/Items/Gem/SupportGemSpar",
@@ -6307,6 +6767,15 @@
     "is_support": true,
     "gem_kind": "support",
     "uncut_tier": 5
+  },
+  "Metadata/Items/Gem/SupportGemAhuanasAid": {
+    "id": "Metadata/Items/Gem/SupportGemAhuanasAid",
+    "name": "Ahuana's Aid",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemQuillBurst": {
     "id": "Metadata/Items/Gem/SupportGemQuillBurst",
@@ -6357,10 +6826,10 @@
     "id": "Metadata/Items/Gem/SupportGemBarbsThree",
     "name": "Barbs III",
     "primary_attribute": "strength",
-    "required_level": 58,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 5
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemArmsLength": {
     "id": "Metadata/Items/Gem/SupportGemArmsLength",
@@ -6438,19 +6907,19 @@
     "id": "Metadata/Items/Gem/SupportGemUpwelling",
     "name": "Upwelling I",
     "primary_attribute": "intelligence",
-    "required_level": 16,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemUpwellingTwo": {
     "id": "Metadata/Items/Gem/SupportGemUpwellingTwo",
     "name": "Upwelling II",
     "primary_attribute": "intelligence",
-    "required_level": 46,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 4
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemWarmBlooded": {
     "id": "Metadata/Items/Gem/SupportGemWarmBlooded",
@@ -6508,7 +6977,7 @@
   },
   "Metadata/Items/Gem/SupportGemRefractionThree": {
     "id": "Metadata/Items/Gem/SupportGemRefractionThree",
-    "name": "Refraction III",
+    "name": "Subjugation",
     "primary_attribute": "strength",
     "required_level": 58,
     "is_support": true,
@@ -6627,19 +7096,19 @@
     "id": "Metadata/Items/Gem/SupportGemIncision",
     "name": "Incision",
     "primary_attribute": "strength",
-    "required_level": 46,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 4
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemCatharsis": {
     "id": "Metadata/Items/Gem/SupportGemCatharsis",
     "name": "Catharsis",
     "primary_attribute": "intelligence",
-    "required_level": 16,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemDelayedGratification": {
     "id": "Metadata/Items/Gem/SupportGemDelayedGratification",
@@ -6672,10 +7141,10 @@
     "id": "Metadata/Items/Gem/SupportGemRearm",
     "name": "Rearm I",
     "primary_attribute": "dexterity",
-    "required_level": 31,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemRearmTwo": {
     "id": "Metadata/Items/Gem/SupportGemRearmTwo",
@@ -6769,7 +7238,7 @@
   },
   "Metadata/Items/Gem/SupportGemSingleOut": {
     "id": "Metadata/Items/Gem/SupportGemSingleOut",
-    "name": "Mark for Death",
+    "name": "Mark for Death I",
     "primary_attribute": "strength",
     "required_level": 16,
     "is_support": true,
@@ -6789,10 +7258,10 @@
     "id": "Metadata/Items/Gem/SupportGemAdmixture",
     "name": "Admixture",
     "primary_attribute": "dexterity",
-    "required_level": 16,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemStoicism": {
     "id": "Metadata/Items/Gem/SupportGemStoicism",
@@ -6832,12 +7301,48 @@
   },
   "Metadata/Items/Gem/SupportGemInhibitor": {
     "id": "Metadata/Items/Gem/SupportGemInhibitor",
-    "name": "Inhibitor",
+    "name": "Charge Inhibitor",
     "primary_attribute": "dexterity",
     "required_level": 16,
     "is_support": true,
     "gem_kind": "support",
     "uncut_tier": 2
+  },
+  "Metadata/Items/Gem/SupportGemInfusionInhibitor": {
+    "id": "Metadata/Items/Gem/SupportGemInfusionInhibitor",
+    "name": "Infusion Inhibitor",
+    "primary_attribute": "intelligence",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gem/SupportGemFireInhibitor": {
+    "id": "Metadata/Items/Gem/SupportGemFireInhibitor",
+    "name": "Fire Inhibitor",
+    "primary_attribute": "strength",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
+  "Metadata/Items/Gem/SupportGemColdInhibitor": {
+    "id": "Metadata/Items/Gem/SupportGemColdInhibitor",
+    "name": "Cold Inhibitor",
+    "primary_attribute": "intelligence",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
+  "Metadata/Items/Gem/SupportGemLightningInhibitor": {
+    "id": "Metadata/Items/Gem/SupportGemLightningInhibitor",
+    "name": "Lightning Inhibitor",
+    "primary_attribute": "dexterity",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
   },
   "Metadata/Items/Gem/SupportGemStaticShocks": {
     "id": "Metadata/Items/Gem/SupportGemStaticShocks",
@@ -6847,6 +7352,33 @@
     "is_support": true,
     "gem_kind": "support",
     "uncut_tier": 3
+  },
+  "Metadata/Items/Gem/SupportGemGroundingRod": {
+    "id": "Metadata/Items/Gem/SupportGemGroundingRod",
+    "name": "Grounding Rod",
+    "primary_attribute": "intelligence",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gem/SkillGemUniqueDuskVigilTriggeredBlazingCluster": {
+    "id": "Metadata/Items/Gem/SkillGemUniqueDuskVigilTriggeredBlazingCluster",
+    "name": "Ember Fusillade",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark": {
+    "id": "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark",
+    "name": "Spark",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemHardyTotems": {
     "id": "Metadata/Items/Gem/SupportGemHardyTotems",
@@ -6985,6 +7517,33 @@
   },
   "Metadata/Items/Gem/SkillGemParry": {
     "id": "Metadata/Items/Gem/SkillGemParry",
+    "name": "Parry",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemParrySword": {
+    "id": "Metadata/Items/Gem/SkillGemParrySword",
+    "name": "Parry",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemParryDagger": {
+    "id": "Metadata/Items/Gem/SkillGemParryDagger",
+    "name": "Parry",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemParrySwordTwoHand": {
+    "id": "Metadata/Items/Gem/SkillGemParrySwordTwoHand",
     "name": "Parry",
     "primary_attribute": "none",
     "required_level": 1,
@@ -7248,6 +7807,15 @@
     "gem_kind": "spirit",
     "uncut_tier": 13
   },
+  "Metadata/Items/Gem/SkillGemBlessingOfLunaris": {
+    "id": "Metadata/Items/Gem/SkillGemBlessingOfLunaris",
+    "name": "Blessing of Lunaris",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gem/SkillGemWolfArcticHowl": {
     "id": "Metadata/Items/Gem/SkillGemWolfArcticHowl",
     "name": "Arctic Howl",
@@ -7259,7 +7827,7 @@
   },
   "Metadata/Items/Gem/SupportGemLivingLightning": {
     "id": "Metadata/Items/Gem/SupportGemLivingLightning",
-    "name": "Living Lightning",
+    "name": "Living Lightning I",
     "primary_attribute": "intelligence",
     "required_level": 16,
     "is_support": true,
@@ -7369,10 +7937,10 @@
     "id": "Metadata/Items/Gem/SupportGemVanguardTwo",
     "name": "Vanguard II",
     "primary_attribute": "strength",
-    "required_level": 16,
+    "required_level": 31,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 2
+    "uncut_tier": 3
   },
   "Metadata/Items/Gem/SupportGemCrystallineShards": {
     "id": "Metadata/Items/Gem/SupportGemCrystallineShards",
@@ -7421,7 +7989,7 @@
   },
   "Metadata/Items/Gem/SupportGemDurability": {
     "id": "Metadata/Items/Gem/SupportGemDurability",
-    "name": "Durability",
+    "name": "Durability I",
     "primary_attribute": "dexterity",
     "required_level": 16,
     "is_support": true,
@@ -7698,6 +8266,15 @@
     "gem_kind": "spirit",
     "uncut_tier": 13
   },
+  "Metadata/Items/Gem/SkillGemHolyflameLink": {
+    "id": "Metadata/Items/Gem/SkillGemHolyflameLink",
+    "name": "Holyflame Link",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gem/SkillGemPrimalBounty": {
     "id": "Metadata/Items/Gem/SkillGemPrimalBounty",
     "name": "Primal Bounty",
@@ -7711,6 +8288,15 @@
     "id": "Metadata/Items/Gem/SkillGemFeastOfFlesh",
     "name": "Feast of Flesh",
     "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemLightlessStalker": {
+    "id": "Metadata/Items/Gem/SkillGemLightlessStalker",
+    "name": "Lightless Stalker",
+    "primary_attribute": "none",
     "required_level": 1,
     "is_support": false,
     "gem_kind": "spirit",
@@ -7738,10 +8324,10 @@
     "id": "Metadata/Items/Gem/SkillGemIceTippedArrows",
     "name": "Ice-Tipped Arrows",
     "primary_attribute": "dexterity",
-    "required_level": 14,
+    "required_level": 31,
     "is_support": false,
     "gem_kind": "spirit",
-    "uncut_tier": 5
+    "uncut_tier": 9
   },
   "Metadata/Items/Gems/SkillGemCracklingPalm": {
     "id": "Metadata/Items/Gems/SkillGemCracklingPalm",
@@ -7806,6 +8392,15 @@
     "is_support": false,
     "gem_kind": "skill",
     "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SkillGemSoulCrystal": {
+    "id": "Metadata/Items/Gems/SkillGemSoulCrystal",
+    "name": "Soul Crystal: {0}",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
   },
   "Metadata/Items/Gem/SkillGemTriggeredAbyssalApparition": {
     "id": "Metadata/Items/Gem/SkillGemTriggeredAbyssalApparition",
@@ -7884,7 +8479,7 @@
   },
   "Metadata/Items/Gems/SupportGemMarkOfSiphoning": {
     "id": "Metadata/Items/Gems/SupportGemMarkOfSiphoning",
-    "name": "Mark of Siphoning",
+    "name": "Mark of Siphoning I",
     "primary_attribute": "intelligence",
     "required_level": 1,
     "is_support": true,
@@ -7902,7 +8497,7 @@
   },
   "Metadata/Items/Gems/SupportGemThrillOfTheKill": {
     "id": "Metadata/Items/Gems/SupportGemThrillOfTheKill",
-    "name": "Thrill of the Kill",
+    "name": "Thrill of the Kill I",
     "primary_attribute": "intelligence",
     "required_level": 1,
     "is_support": true,
@@ -7947,7 +8542,7 @@
   },
   "Metadata/Items/Gems/SupportGemExplosiveGrowthTwo": {
     "id": "Metadata/Items/Gems/SupportGemExplosiveGrowthTwo",
-    "name": "Accelerated Growth II",
+    "name": "Malignant Growth",
     "primary_attribute": "intelligence",
     "required_level": 58,
     "is_support": true,
@@ -7956,7 +8551,7 @@
   },
   "Metadata/Items/Gems/SupportGemFanTheFlames": {
     "id": "Metadata/Items/Gems/SupportGemFanTheFlames",
-    "name": "Fan The Flames",
+    "name": "Fan The Flames I",
     "primary_attribute": "strength",
     "required_level": 16,
     "is_support": true,
@@ -8057,7 +8652,25 @@
   },
   "Metadata/Items/Gems/SupportGemEmpoweredSparks": {
     "id": "Metadata/Items/Gems/SupportGemEmpoweredSparks",
-    "name": "Empowered Sparks I",
+    "name": "Charged Sparks",
+    "primary_attribute": "intelligence",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemEmpoweredSparksTwo": {
+    "id": "Metadata/Items/Gems/SupportGemEmpoweredSparksTwo",
+    "name": "Polar Sparks",
+    "primary_attribute": "intelligence",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
+  "Metadata/Items/Gems/SupportGemLunarBombardment": {
+    "id": "Metadata/Items/Gems/SupportGemLunarBombardment",
+    "name": "Lunar Bombardment",
     "primary_attribute": "intelligence",
     "required_level": 16,
     "is_support": true,
@@ -8086,14 +8699,14 @@
     "id": "Metadata/Items/Gems/SupportGemRendingApex",
     "name": "Rending Apex",
     "primary_attribute": "strength",
-    "required_level": 31,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 3
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemPracticalMagic": {
     "id": "Metadata/Items/Gems/SupportGemPracticalMagic",
-    "name": "Practical Magic I",
+    "name": "Practical Magic",
     "primary_attribute": "intelligence",
     "required_level": 31,
     "is_support": true,
@@ -8104,10 +8717,10 @@
     "id": "Metadata/Items/Gems/SupportGemPracticalMagicTwo",
     "name": "Practical Magic II",
     "primary_attribute": "intelligence",
-    "required_level": 58,
+    "required_level": 1,
     "is_support": true,
     "gem_kind": "support",
-    "uncut_tier": 5
+    "uncut_tier": 1
   },
   "Metadata/Items/Gems/SupportGemBlazingCritical": {
     "id": "Metadata/Items/Gems/SupportGemBlazingCritical",
@@ -8147,7 +8760,7 @@
   },
   "Metadata/Items/Gems/SupportGemNovaProjectilesTwo": {
     "id": "Metadata/Items/Gems/SupportGemNovaProjectilesTwo",
-    "name": "Nova Projectiles II",
+    "name": "Burst Nova",
     "primary_attribute": "dexterity",
     "required_level": 46,
     "is_support": true,
@@ -8181,9 +8794,45 @@
     "gem_kind": "support",
     "uncut_tier": 5
   },
+  "Metadata/Items/Gems/SkillGemBloodiedBlade": {
+    "id": "Metadata/Items/Gems/SkillGemBloodiedBlade",
+    "name": "Bloodied Blade",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemSandScour": {
+    "id": "Metadata/Items/Gems/SkillGemSandScour",
+    "name": "Sand Scour",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gems/SkillGemArchonOfChayula": {
     "id": "Metadata/Items/Gems/SkillGemArchonOfChayula",
     "name": "Archon of Chayula",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemByrnabasTornadoCold": {
+    "id": "Metadata/Items/Gems/SkillGemByrnabasTornadoCold",
+    "name": "Storm Caster",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemByrnabasTornadoLightning": {
+    "id": "Metadata/Items/Gems/SkillGemByrnabasTornadoLightning",
+    "name": "Storm Caster",
     "primary_attribute": "none",
     "required_level": 1,
     "is_support": false,
@@ -8199,10 +8848,37 @@
     "gem_kind": "spirit",
     "uncut_tier": 1
   },
+  "Metadata/Items/Gem/SkillGemCyclone": {
+    "id": "Metadata/Items/Gem/SkillGemCyclone",
+    "name": "Cyclone",
+    "primary_attribute": "strength",
+    "required_level": 22,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 7
+  },
+  "Metadata/Items/Gem/SkillGemArcticCyclone": {
+    "id": "Metadata/Items/Gem/SkillGemArcticCyclone",
+    "name": "Arctic Cyclone",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gems/SkillGemStarbornOnslaught": {
     "id": "Metadata/Items/Gems/SkillGemStarbornOnslaught",
     "name": "Starborn Onslaught",
     "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemEngage": {
+    "id": "Metadata/Items/Gems/SkillGemEngage",
+    "name": "Engage",
+    "primary_attribute": "strength",
     "required_level": 1,
     "is_support": false,
     "gem_kind": "skill",
@@ -8225,6 +8901,15 @@
     "is_support": false,
     "gem_kind": "spirit",
     "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemRendingDash": {
+    "id": "Metadata/Items/Gems/SkillGemRendingDash",
+    "name": "Rending Dash",
+    "primary_attribute": "strength",
+    "required_level": 14,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 5
   },
   "Metadata/Items/Gems/SkillGemGlacialClash": {
     "id": "Metadata/Items/Gems/SkillGemGlacialClash",
@@ -8311,6 +8996,33 @@
     "uncut_tier": 1,
     "spirit_cost": 30
   },
+  "Metadata/Items/Gems/SkillGemPerforate": {
+    "id": "Metadata/Items/Gems/SkillGemPerforate",
+    "name": "Perforate",
+    "primary_attribute": "strength",
+    "required_level": 14,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SkillGemChargedSlash": {
+    "id": "Metadata/Items/Gems/SkillGemChargedSlash",
+    "name": "Charged Slash",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemHaemorrhage": {
+    "id": "Metadata/Items/Gems/SkillGemHaemorrhage",
+    "name": "Haemorrhage",
+    "primary_attribute": "strength",
+    "required_level": 6,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 3
+  },
   "Metadata/Items/Gems/SkillGemMidnightStar": {
     "id": "Metadata/Items/Gems/SkillGemMidnightStar",
     "name": "Midnight Zenith",
@@ -8318,6 +9030,51 @@
     "required_level": 1,
     "is_support": false,
     "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemEchoingStrikes": {
+    "id": "Metadata/Items/Gems/SkillGemEchoingStrikes",
+    "name": "Echoing Strikes",
+    "primary_attribute": "strength",
+    "required_level": 31,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 9
+  },
+  "Metadata/Items/Gems/SkillGemWorldcutter": {
+    "id": "Metadata/Items/Gems/SkillGemWorldcutter",
+    "name": "Worldcutter",
+    "primary_attribute": "strength",
+    "required_level": 41,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 11
+  },
+  "Metadata/Items/Gems/SkillGemFangsOfAgnar": {
+    "id": "Metadata/Items/Gems/SkillGemFangsOfAgnar",
+    "name": "Fangs of Agnar",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemSlicingWinds": {
+    "id": "Metadata/Items/Gems/SkillGemSlicingWinds",
+    "name": "Slicing Winds",
+    "primary_attribute": "strength",
+    "required_level": 22,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 7
+  },
+  "Metadata/Items/Gems/SkillGemKineticOverload": {
+    "id": "Metadata/Items/Gems/SkillGemKineticOverload",
+    "name": "Kinetic Overload",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
     "uncut_tier": 1
   },
   "Metadata/Items/Gem/SupportGemEshsProwess": {
@@ -8465,6 +9222,24 @@
     "uncut_tier": 1,
     "spirit_cost": 30
   },
+  "Metadata/Items/Gems/SkillGemPowerLeylines": {
+    "id": "Metadata/Items/Gems/SkillGemPowerLeylines",
+    "name": "Power Leylines",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemOakswornFlame": {
+    "id": "Metadata/Items/Gems/SkillGemOakswornFlame",
+    "name": "Oaksworn Flame",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
   "Metadata/Items/Gems/SkillGemFrostflameNova": {
     "id": "Metadata/Items/Gems/SkillGemFrostflameNova",
     "name": "Frostflame Nova",
@@ -8472,6 +9247,15 @@
     "required_level": 1,
     "is_support": false,
     "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemBlueflameBracersFrostflame": {
+    "id": "Metadata/Items/Gems/SkillGemBlueflameBracersFrostflame",
+    "name": "Frostflame",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
     "uncut_tier": 1
   },
   "Metadata/Items/Gems/SkillGemHollowShell": {
@@ -8774,5 +9558,1758 @@
     "is_support": false,
     "gem_kind": "skill",
     "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemEviscerate": {
+    "id": "Metadata/Items/Gems/SkillGemEviscerate",
+    "name": "Eviscerate",
+    "primary_attribute": "strength",
+    "required_level": 41,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 11
+  },
+  "Metadata/Items/Gems/SkillGemEnduringLegacyReservation": {
+    "id": "Metadata/Items/Gems/SkillGemEnduringLegacyReservation",
+    "name": "Enduring Legacy",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "meta",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemMountainsWake": {
+    "id": "Metadata/Items/Gems/SkillGemMountainsWake",
+    "name": "Mountain's Wake",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemTasaliosCharge": {
+    "id": "Metadata/Items/Gems/SkillGemTasaliosCharge",
+    "name": "Tasalio's Charge",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemRainOfSteel": {
+    "id": "Metadata/Items/Gems/SkillGemRainOfSteel",
+    "name": "Rain of Steel",
+    "primary_attribute": "strength",
+    "required_level": 52,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 13
+  },
+  "Metadata/Items/Gems/SkillGemIntimidate": {
+    "id": "Metadata/Items/Gems/SkillGemIntimidate",
+    "name": "Intimidate",
+    "primary_attribute": "strength",
+    "required_level": 6,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SkillGemPerfectSquall": {
+    "id": "Metadata/Items/Gems/SkillGemPerfectSquall",
+    "name": "Perfect Squall",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredThunderousImpact": {
+    "id": "Metadata/Items/Gems/SkillGemTriggeredThunderousImpact",
+    "name": "Thunderous Impact",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemSeethingMetal": {
+    "id": "Metadata/Items/Gems/SkillGemSeethingMetal",
+    "name": "Seething Metal",
+    "primary_attribute": "strength",
+    "required_level": 10,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 4,
+    "spirit_cost": 30
+  },
+  "Metadata/Items/Gems/SkillGemPerfectDraw": {
+    "id": "Metadata/Items/Gems/SkillGemPerfectDraw",
+    "name": "Perfect Draw",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemInfernalStep": {
+    "id": "Metadata/Items/Gems/SkillGemInfernalStep",
+    "name": "Infernal Step",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemTearThroughReality": {
+    "id": "Metadata/Items/Gems/SkillGemTearThroughReality",
+    "name": "Tear Through Reality",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemAscendancySquireCompanion": {
+    "id": "Metadata/Items/Gems/SkillGemAscendancySquireCompanion",
+    "name": "Summon Squire",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "meta",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyCommandSquireLeapSlam": {
+    "id": "Metadata/Items/Gem/SkillGemAscendancyCommandSquireLeapSlam",
+    "name": "Rapid Reposition",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyCommandSquireShieldWall": {
+    "id": "Metadata/Items/Gem/SkillGemAscendancyCommandSquireShieldWall",
+    "name": "Bolstered Bulwark",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyCommandSquireWarcry": {
+    "id": "Metadata/Items/Gem/SkillGemAscendancyCommandSquireWarcry",
+    "name": "Fervent Cry",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemStoneWard": {
+    "id": "Metadata/Items/Gem/SkillGemStoneWard",
+    "name": "Stone Ward",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemSiegeOfSands": {
+    "id": "Metadata/Items/Gems/SkillGemSiegeOfSands",
+    "name": "Siege of Sands",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemSiegeOfTime": {
+    "id": "Metadata/Items/Gems/SkillGemSiegeOfTime",
+    "name": "Siege of Time",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemSirensScales": {
+    "id": "Metadata/Items/Gems/SkillGemSirensScales",
+    "name": "Siren's Scales",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemArcticTombPlayer": {
+    "id": "Metadata/Items/Gems/SkillGemArcticTombPlayer",
+    "name": "Arctic Tomb",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemLiguriumSelfSacrificePlayer": {
+    "id": "Metadata/Items/Gems/SkillGemLiguriumSelfSacrificePlayer",
+    "name": "Self Sacrifice",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemRadiance": {
+    "id": "Metadata/Items/Gems/SkillGemRadiance",
+    "name": "Radiance",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemOverpoweringFury": {
+    "id": "Metadata/Items/Gems/SupportGemOverpoweringFury",
+    "name": "Overpowering Fury",
+    "primary_attribute": "strength",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SkillGemBladeConduit": {
+    "id": "Metadata/Items/Gems/SkillGemBladeConduit",
+    "name": "Blade Conduit",
+    "primary_attribute": "strength",
+    "required_level": 31,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 9
+  },
+  "Metadata/Items/Gems/SupportGemElementalPenetration": {
+    "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
+    "name": "Elemental Penetration",
+    "primary_attribute": "intelligence",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemSharpenedBlades": {
+    "id": "Metadata/Items/Gems/SupportGemSharpenedBlades",
+    "name": "Sharpened Blades",
+    "primary_attribute": "dexterity",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemBloodReave": {
+    "id": "Metadata/Items/Gems/SupportGemBloodReave",
+    "name": "Blood Reave",
+    "primary_attribute": "dexterity",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
+  "Metadata/Items/Gems/SupportGemShatteringParry": {
+    "id": "Metadata/Items/Gems/SupportGemShatteringParry",
+    "name": "Shattering Parry",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemOpenWound": {
+    "id": "Metadata/Items/Gems/SupportGemOpenWound",
+    "name": "Open Wound",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemOpenWoundTwo": {
+    "id": "Metadata/Items/Gems/SupportGemOpenWoundTwo",
+    "name": "Open Wound II",
+    "primary_attribute": "strength",
+    "required_level": 58,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SupportGemErodingSands": {
+    "id": "Metadata/Items/Gems/SupportGemErodingSands",
+    "name": "Eroding Sands",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemVampirism": {
+    "id": "Metadata/Items/Gems/SupportGemVampirism",
+    "name": "Vampirism",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemSandstorm": {
+    "id": "Metadata/Items/Gems/SupportGemSandstorm",
+    "name": "Sandstorm",
+    "primary_attribute": "dexterity",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemWindBlades": {
+    "id": "Metadata/Items/Gems/SupportGemWindBlades",
+    "name": "Wind Blades",
+    "primary_attribute": "dexterity",
+    "required_level": 58,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SupportGemBladeEruption": {
+    "id": "Metadata/Items/Gems/SupportGemBladeEruption",
+    "name": "Blade Eruption",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemOverchannel": {
+    "id": "Metadata/Items/Gems/SupportGemOverchannel",
+    "name": "Overchannel",
+    "primary_attribute": "dexterity",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemAncestralAdvantage": {
+    "id": "Metadata/Items/Gems/SupportGemAncestralAdvantage",
+    "name": "Ancestral Advantage",
+    "primary_attribute": "strength",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SupportGemDefensiveStance": {
+    "id": "Metadata/Items/Gems/SupportGemDefensiveStance",
+    "name": "Defensive Stance",
+    "primary_attribute": "strength",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemAdditionalRemnant": {
+    "id": "Metadata/Items/Gems/SupportGemAdditionalRemnant",
+    "name": "Abundant Remnants I",
+    "primary_attribute": "intelligence",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo": {
+    "id": "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo",
+    "name": "Abundant Remnants II",
+    "primary_attribute": "intelligence",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
+  "Metadata/Items/Gems/SupportGemImpendingDoomTwo": {
+    "id": "Metadata/Items/Gems/SupportGemImpendingDoomTwo",
+    "name": "Imminent Doom",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemImpalingBlade": {
+    "id": "Metadata/Items/Gems/SupportGemImpalingBlade",
+    "name": "Impaling Blade I",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemAtmosphericMana": {
+    "id": "Metadata/Items/Gems/SupportGemAtmosphericMana",
+    "name": "Atmospheric Mana",
+    "primary_attribute": "intelligence",
+    "required_level": 58,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SupportGemSpectralTwinshot": {
+    "id": "Metadata/Items/Gems/SupportGemSpectralTwinshot",
+    "name": "Spectral Twinshot",
+    "primary_attribute": "dexterity",
+    "required_level": 58,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SupportGemSpectralStaggershot": {
+    "id": "Metadata/Items/Gems/SupportGemSpectralStaggershot",
+    "name": "Spectral Staggershot",
+    "primary_attribute": "dexterity",
+    "required_level": 58,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SupportGemDurabilityTwo": {
+    "id": "Metadata/Items/Gems/SupportGemDurabilityTwo",
+    "name": "Durability II",
+    "primary_attribute": "dexterity",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
+  "Metadata/Items/Gems/SupportGemDecay": {
+    "id": "Metadata/Items/Gems/SupportGemDecay",
+    "name": "Decay",
+    "primary_attribute": "intelligence",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SupportGemHyrrisDraw": {
+    "id": "Metadata/Items/Gems/SupportGemHyrrisDraw",
+    "name": "Hyrri's Draw",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemMountedCharge": {
+    "id": "Metadata/Items/Gem/SkillGemMountedCharge",
+    "name": "Liberator's Chariot",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemAmplification": {
+    "id": "Metadata/Items/Gems/SupportGemAmplification",
+    "name": "Amplification",
+    "primary_attribute": "dexterity",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemPinned": {
+    "id": "Metadata/Items/Gems/SupportGemPinned",
+    "name": "Pinned",
+    "primary_attribute": "intelligence",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemGloriousCarnage": {
+    "id": "Metadata/Items/Gems/SupportGemGloriousCarnage",
+    "name": "Glorious Carnage",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemBloodRage": {
+    "id": "Metadata/Items/Gems/SupportGemBloodRage",
+    "name": "Bloodthirst",
+    "primary_attribute": "strength",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemCleavingStance": {
+    "id": "Metadata/Items/Gems/SupportGemCleavingStance",
+    "name": "Cleaving Stance",
+    "primary_attribute": "dexterity",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SupportGemReprieve": {
+    "id": "Metadata/Items/Gems/SupportGemReprieve",
+    "name": "Reprieve",
+    "primary_attribute": "intelligence",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SupportGemGouge": {
+    "id": "Metadata/Items/Gems/SupportGemGouge",
+    "name": "Gouge",
+    "primary_attribute": "strength",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemDismember": {
+    "id": "Metadata/Items/Gems/SupportGemDismember",
+    "name": "Dismember I",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemDismemberTwo": {
+    "id": "Metadata/Items/Gems/SupportGemDismemberTwo",
+    "name": "Dismember II",
+    "primary_attribute": "dexterity",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SupportGemGrowingStorms": {
+    "id": "Metadata/Items/Gems/SupportGemGrowingStorms",
+    "name": "Growing Storm",
+    "primary_attribute": "intelligence",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
+  "Metadata/Items/Gems/SupportGemPuppetMaster": {
+    "id": "Metadata/Items/Gems/SupportGemPuppetMaster",
+    "name": "Puppet Master I",
+    "primary_attribute": "intelligence",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemPuppetMasterTwo": {
+    "id": "Metadata/Items/Gems/SupportGemPuppetMasterTwo",
+    "name": "Puppet Master II",
+    "primary_attribute": "intelligence",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
+  "Metadata/Items/Gems/SupportGemUnstableGround": {
+    "id": "Metadata/Items/Gems/SupportGemUnstableGround",
+    "name": "Unstable Ground",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemChayulaClone": {
+    "id": "Metadata/Items/Gems/SkillGemChayulaClone",
+    "name": "Keeper of the Flame",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "meta",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemEscalatingTotems": {
+    "id": "Metadata/Items/Gems/SupportGemEscalatingTotems",
+    "name": "Escalating Totems",
+    "primary_attribute": "strength",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SupportGemNgamahusFire": {
+    "id": "Metadata/Items/Gems/SupportGemNgamahusFire",
+    "name": "Ngamahu's Fire",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemFireAncestralBoost": {
+    "id": "Metadata/Items/Gems/SupportGemFireAncestralBoost",
+    "name": "Ancestral Inferno",
+    "primary_attribute": "strength",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
+  "Metadata/Items/Gems/SupportGemSevirasDevotion": {
+    "id": "Metadata/Items/Gems/SupportGemSevirasDevotion",
+    "name": "Sevira's Devotion",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemChayulaCloneBodySwap": {
+    "id": "Metadata/Items/Gems/SkillGemChayulaCloneBodySwap",
+    "name": "Dreamer's Path",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemBreakingPin": {
+    "id": "Metadata/Items/Gems/SupportGemBreakingPin",
+    "name": "Breaking Pin",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemSittingDuck": {
+    "id": "Metadata/Items/Gems/SupportGemSittingDuck",
+    "name": "Sitting Duck",
+    "primary_attribute": "dexterity",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SupportGemFontofAnger": {
+    "id": "Metadata/Items/Gems/SupportGemFontofAnger",
+    "name": "Font of Anger",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemLineageViridisLead": {
+    "id": "Metadata/Items/Gems/SupportGemLineageViridisLead",
+    "name": "Viridi's Lead",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredBloodMoonCrystal": {
+    "id": "Metadata/Items/Gems/SkillGemTriggeredBloodMoonCrystal",
+    "name": "Bloodmoon Crystals",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemInfernalEmpowerment": {
+    "id": "Metadata/Items/Gems/SupportGemInfernalEmpowerment",
+    "name": "Infernal Empowerment",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemQuench": {
+    "id": "Metadata/Items/Gems/SupportGemQuench",
+    "name": "Quench",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemGalvanisingBlades": {
+    "id": "Metadata/Items/Gems/SupportGemGalvanisingBlades",
+    "name": "Galvanising Blades I",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemGalvanisingBladesTwo": {
+    "id": "Metadata/Items/Gems/SupportGemGalvanisingBladesTwo",
+    "name": "Galvanising Blades II",
+    "primary_attribute": "dexterity",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SkillGemShroud": {
+    "id": "Metadata/Items/Gems/SkillGemShroud",
+    "name": "Shroud",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyBloodstalker": {
+    "id": "Metadata/Items/Gems/SkillGemAscendancyBloodstalker",
+    "name": "Bloodstalker",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerMaraketh": {
+    "id": "Metadata/Items/Gems/SkillGemCulturalBannerMaraketh",
+    "name": "Maraketh Standard",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerKarui": {
+    "id": "Metadata/Items/Gems/SkillGemCulturalBannerKarui",
+    "name": "Karui Standard",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerVaal": {
+    "id": "Metadata/Items/Gems/SkillGemCulturalBannerVaal",
+    "name": "Vaal Standard",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerEzomyte": {
+    "id": "Metadata/Items/Gems/SkillGemCulturalBannerEzomyte",
+    "name": "Ezomyte Standard",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "meta",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerKalguur": {
+    "id": "Metadata/Items/Gems/SkillGemCulturalBannerKalguur",
+    "name": "Kalguuran Standard",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemChayulasGrasp": {
+    "id": "Metadata/Items/Gems/SkillGemChayulasGrasp",
+    "name": "Chayula's Grasp",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemShrapnelTrap": {
+    "id": "Metadata/Items/Gems/SkillGemShrapnelTrap",
+    "name": "Shrapnel Trap",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemPoisonTrap": {
+    "id": "Metadata/Items/Gems/SkillGemPoisonTrap",
+    "name": "Poison Trap",
+    "primary_attribute": "dexterity",
+    "required_level": 22,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 7
+  },
+  "Metadata/Items/Gem/SkillGemReleaseToxins": {
+    "id": "Metadata/Items/Gem/SkillGemReleaseToxins",
+    "name": "Release Toxins",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemTrapConduit": {
+    "id": "Metadata/Items/Gem/SkillGemTrapConduit",
+    "name": "Conduit",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemFireTrap": {
+    "id": "Metadata/Items/Gems/SkillGemFireTrap",
+    "name": "Fire Trap",
+    "primary_attribute": "dexterity",
+    "required_level": 14,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SkillGemConcussiveTrap": {
+    "id": "Metadata/Items/Gems/SkillGemConcussiveTrap",
+    "name": "Concussive Trap",
+    "primary_attribute": "dexterity",
+    "required_level": 6,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SkillGemFreezingTrap": {
+    "id": "Metadata/Items/Gems/SkillGemFreezingTrap",
+    "name": "Freezing Trap",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemElectrocutionTrap": {
+    "id": "Metadata/Items/Gems/SkillGemElectrocutionTrap",
+    "name": "Electrocution Trap",
+    "primary_attribute": "dexterity",
+    "required_level": 31,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 9
+  },
+  "Metadata/Items/Gems/SkillGemHonourboundBlade": {
+    "id": "Metadata/Items/Gems/SkillGemHonourboundBlade",
+    "name": "Honourbound Blade",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemBloodRage": {
+    "id": "Metadata/Items/Gems/SkillGemBloodRage",
+    "name": "Blood Rage",
+    "primary_attribute": "strength",
+    "required_level": 22,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 7
+  },
+  "Metadata/Items/Gems/SkillGemEternalScreams": {
+    "id": "Metadata/Items/Gems/SkillGemEternalScreams",
+    "name": "Eternal Screams",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemBlazingGlare": {
+    "id": "Metadata/Items/Gems/SkillGemBlazingGlare",
+    "name": "Blazing Glare",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemDetonate": {
+    "id": "Metadata/Items/Gems/SkillGemDetonate",
+    "name": "Detonate",
+    "primary_attribute": "dexterity",
+    "required_level": 31,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 9
+  },
+  "Metadata/Items/Gem/SupportGemLundarasGale": {
+    "id": "Metadata/Items/Gem/SupportGemLundarasGale",
+    "name": "Lundara's Gale",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemSummonSpiritOfNgamahu": {
+    "id": "Metadata/Items/Gems/SkillGemSummonSpiritOfNgamahu",
+    "name": "Spirit of Ngamahu",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemImpalingBladeTwo": {
+    "id": "Metadata/Items/Gems/SupportGemImpalingBladeTwo",
+    "name": "Impaling Blade II",
+    "primary_attribute": "dexterity",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SupportGemImpalingBladeThree": {
+    "id": "Metadata/Items/Gems/SupportGemImpalingBladeThree",
+    "name": "Impaling Blade III",
+    "primary_attribute": "dexterity",
+    "required_level": 58,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gem/SupportGemSplinteringIce": {
+    "id": "Metadata/Items/Gem/SupportGemSplinteringIce",
+    "name": "Splintering Ice",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemProlongedElectrocution": {
+    "id": "Metadata/Items/Gems/SupportGemProlongedElectrocution",
+    "name": "Prolonged Electrocution",
+    "primary_attribute": "intelligence",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SkillGemWerewolfPack": {
+    "id": "Metadata/Items/Gems/SkillGemWerewolfPack",
+    "name": "Werewolf Pack",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemDominate": {
+    "id": "Metadata/Items/Gems/SkillGemDominate",
+    "name": "Dominate",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemBloodHarvestReservation": {
+    "id": "Metadata/Items/Gems/SkillGemBloodHarvestReservation",
+    "name": "Feasting Blade",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemEtherealKnives": {
+    "id": "Metadata/Items/Gems/SkillGemEtherealKnives",
+    "name": "Ethereal Knives",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemBatwingBrume": {
+    "id": "Metadata/Items/Gems/SkillGemBatwingBrume",
+    "name": "Batwing Brume",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemEmpoweredMedallion": {
+    "id": "Metadata/Items/Gems/SkillGemEmpoweredMedallion",
+    "name": "Empower Medallion",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemFlamewalker": {
+    "id": "Metadata/Items/Gems/SkillGemFlamewalker",
+    "name": "Flamewalker",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemPestilentVolley": {
+    "id": "Metadata/Items/Gems/SkillGemPestilentVolley",
+    "name": "Pestilent Volley",
+    "primary_attribute": "dexterity",
+    "required_level": 6,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SkillGemBladeOfNight": {
+    "id": "Metadata/Items/Gems/SkillGemBladeOfNight",
+    "name": "Blade of Night",
+    "primary_attribute": "dexterity",
+    "required_level": 6,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gem/SkillGemShadowstep": {
+    "id": "Metadata/Items/Gem/SkillGemShadowstep",
+    "name": "Shadowstep",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemShadowAssault": {
+    "id": "Metadata/Items/Gem/SkillGemShadowAssault",
+    "name": "Shadow Assault",
+    "primary_attribute": "dexterity",
+    "required_level": 14,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SkillGemBunkerbuster": {
+    "id": "Metadata/Items/Gems/SkillGemBunkerbuster",
+    "name": "Bunkerbuster",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemShadowExtraction": {
+    "id": "Metadata/Items/Gems/SkillGemShadowExtraction",
+    "name": "Shadow Extraction",
+    "primary_attribute": "dexterity",
+    "required_level": 22,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 7
+  },
+  "Metadata/Items/Gem/SkillGemUniqueSandsOfTimeSuspendInTime": {
+    "id": "Metadata/Items/Gem/SkillGemUniqueSandsOfTimeSuspendInTime",
+    "name": "Suspend in Time",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemWhirlingBlades": {
+    "id": "Metadata/Items/Gems/SkillGemWhirlingBlades",
+    "name": "Whirling Blades",
+    "primary_attribute": "dexterity",
+    "required_level": 22,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 7
+  },
+  "Metadata/Items/Gems/SkillGemNullTrap": {
+    "id": "Metadata/Items/Gems/SkillGemNullTrap",
+    "name": "Null Trap",
+    "primary_attribute": "dexterity",
+    "required_level": 41,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 11
+  },
+  "Metadata/Items/Gems/SkillGemClusterTrap": {
+    "id": "Metadata/Items/Gems/SkillGemClusterTrap",
+    "name": "Cluster Trap",
+    "primary_attribute": "dexterity",
+    "required_level": 52,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 13
+  },
+  "Metadata/Items/Gems/SkillGemWhispersOfTheDamned": {
+    "id": "Metadata/Items/Gems/SkillGemWhispersOfTheDamned",
+    "name": "Whispers of the Damned",
+    "primary_attribute": "dexterity",
+    "required_level": 14,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SkillGemContingencyPlan": {
+    "id": "Metadata/Items/Gems/SkillGemContingencyPlan",
+    "name": "Contingency Plan",
+    "primary_attribute": "dexterity",
+    "required_level": 41,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 11
+  },
+  "Metadata/Items/Gems/SkillGemBlueflameBracersChargedflame": {
+    "id": "Metadata/Items/Gems/SkillGemBlueflameBracersChargedflame",
+    "name": "Chargedflame",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemPlannedFuse": {
+    "id": "Metadata/Items/Gems/SupportGemPlannedFuse",
+    "name": "Planned Fuse",
+    "primary_attribute": "strength",
+    "required_level": 58,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SkillGemBladeVortex": {
+    "id": "Metadata/Items/Gems/SkillGemBladeVortex",
+    "name": "Blade Vortex",
+    "primary_attribute": "dexterity",
+    "required_level": 41,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 11
+  },
+  "Metadata/Items/Gems/SkillGemVipersBite": {
+    "id": "Metadata/Items/Gems/SkillGemVipersBite",
+    "name": "Viper's Bite",
+    "primary_attribute": "dexterity",
+    "required_level": 31,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 9
+  },
+  "Metadata/Items/Gems/SkillGemCobraLash": {
+    "id": "Metadata/Items/Gems/SkillGemCobraLash",
+    "name": "Cobra Lash",
+    "primary_attribute": "dexterity",
+    "required_level": 14,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SkillGemBastionOfLight": {
+    "id": "Metadata/Items/Gems/SkillGemBastionOfLight",
+    "name": "Bastion of Light",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemScrapCollector": {
+    "id": "Metadata/Items/Gem/SkillGemScrapCollector",
+    "name": "Scrap Collector",
+    "primary_attribute": "dexterity",
+    "required_level": 10,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 4,
+    "spirit_cost": 30
+  },
+  "Metadata/Items/Gems/SkillGemGrimBargain": {
+    "id": "Metadata/Items/Gems/SkillGemGrimBargain",
+    "name": "Grim Bargain",
+    "primary_attribute": "dexterity",
+    "required_level": 26,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 8,
+    "spirit_cost": 60
+  },
+  "Metadata/Items/Gems/SkillGemCloakOfDarkness": {
+    "id": "Metadata/Items/Gems/SkillGemCloakOfDarkness",
+    "name": "Cloak of Darkness",
+    "primary_attribute": "dexterity",
+    "required_level": 58,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 14,
+    "spirit_cost": 60
+  },
+  "Metadata/Items/Gems/SkillGemIzarosPrototype": {
+    "id": "Metadata/Items/Gems/SkillGemIzarosPrototype",
+    "name": "Izaro's Prototype",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemEclipse": {
+    "id": "Metadata/Items/Gems/SkillGemEclipse",
+    "name": "Eclipse",
+    "primary_attribute": "dexterity",
+    "required_level": 52,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 13
+  },
+  "Metadata/Items/Gems/SkillGemJaggedEdge": {
+    "id": "Metadata/Items/Gems/SkillGemJaggedEdge",
+    "name": "Jagged Edge",
+    "primary_attribute": "dexterity",
+    "required_level": 10,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 4,
+    "spirit_cost": 30
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyScapegoat": {
+    "id": "Metadata/Items/Gems/SkillGemAscendancyScapegoat",
+    "name": "Scapegoat",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyDartTraps": {
+    "id": "Metadata/Items/Gems/SkillGemAscendancyDartTraps",
+    "name": "Dart Traps",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemBeguilingShades": {
+    "id": "Metadata/Items/Gems/SupportGemBeguilingShades",
+    "name": "Beguiling Shades",
+    "primary_attribute": "intelligence",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SupportGemVolatileShades": {
+    "id": "Metadata/Items/Gems/SupportGemVolatileShades",
+    "name": "Volatile Shades",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemResilientShades": {
+    "id": "Metadata/Items/Gems/SupportGemResilientShades",
+    "name": "Resilient Shades I",
+    "primary_attribute": "intelligence",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gems/SupportGemResilientShadesTwo": {
+    "id": "Metadata/Items/Gems/SupportGemResilientShadesTwo",
+    "name": "Resilient Shades II",
+    "primary_attribute": "intelligence",
+    "required_level": 58,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SupportGemExcision": {
+    "id": "Metadata/Items/Gems/SupportGemExcision",
+    "name": "Excision",
+    "primary_attribute": "dexterity",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SkillGemNightmare": {
+    "id": "Metadata/Items/Gems/SkillGemNightmare",
+    "name": "Nightmare",
+    "primary_attribute": "dexterity",
+    "required_level": 52,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 13
+  },
+  "Metadata/Items/Gem/SupportGemConceal": {
+    "id": "Metadata/Items/Gem/SupportGemConceal",
+    "name": "Conceal",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemSevirasMalice": {
+    "id": "Metadata/Items/Gems/SupportGemSevirasMalice",
+    "name": "Sevira's Malice",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemGravenStakes": {
+    "id": "Metadata/Items/Gem/SkillGemGravenStakes",
+    "name": "Graven Stakes",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemBloodSacrifice": {
+    "id": "Metadata/Items/Gem/SkillGemBloodSacrifice",
+    "name": "Blood Sacrifice",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemRedirection": {
+    "id": "Metadata/Items/Gem/SkillGemRedirection",
+    "name": "Redirection",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemDuplicity": {
+    "id": "Metadata/Items/Gems/SkillGemDuplicity",
+    "name": "Duplicity",
+    "primary_attribute": "dexterity",
+    "required_level": 31,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 9
+  },
+  "Metadata/Items/Gem/SupportGemDarktonguesReproach": {
+    "id": "Metadata/Items/Gem/SupportGemDarktonguesReproach",
+    "name": "Darktongue's Reproach",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemExplosiveRetreat": {
+    "id": "Metadata/Items/Gems/SupportGemExplosiveRetreat",
+    "name": "Explosive Retreat",
+    "primary_attribute": "dexterity",
+    "required_level": 16,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 2
+  },
+  "Metadata/Items/Gem/SkillGemEngulfInDarknessFromHitWithChaosSkills": {
+    "id": "Metadata/Items/Gem/SkillGemEngulfInDarknessFromHitWithChaosSkills",
+    "name": "Engulf in Darkness",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemGreatwolfsBane": {
+    "id": "Metadata/Items/Gems/SupportGemGreatwolfsBane",
+    "name": "Greatwolf's Bane",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyRedbladeForge": {
+    "id": "Metadata/Items/Gem/SkillGemAscendancyRedbladeForge",
+    "name": "Forge of the Molten One",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemBrinerotConduit": {
+    "id": "Metadata/Items/Gems/SkillGemBrinerotConduit",
+    "name": "Conduit of the Stormy Seas",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemSoleraisSpite": {
+    "id": "Metadata/Items/Gems/SupportGemSoleraisSpite",
+    "name": "Solerai's Spite",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemStunforged": {
+    "id": "Metadata/Items/Gems/SupportGemStunforged",
+    "name": "Stunforged",
+    "primary_attribute": "strength",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemMultitrap": {
+    "id": "Metadata/Items/Gems/SupportGemMultitrap",
+    "name": "Multitrap",
+    "primary_attribute": "dexterity",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
+  "Metadata/Items/Gems/SupportGemCalculatedTraps": {
+    "id": "Metadata/Items/Gems/SupportGemCalculatedTraps",
+    "name": "Calculated Traps",
+    "primary_attribute": "intelligence",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
+  "Metadata/Items/Gems/SkillGemDeadRinger": {
+    "id": "Metadata/Items/Gems/SkillGemDeadRinger",
+    "name": "Dead Ringer",
+    "primary_attribute": "intelligence",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "meta",
+    "uncut_tier": 1,
+    "spirit_cost": 100
+  },
+  "Metadata/Items/Gems/SkillGemMaligarosPerfection": {
+    "id": "Metadata/Items/Gems/SkillGemMaligarosPerfection",
+    "name": "Maligaro's Extraction",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemCurtainCall": {
+    "id": "Metadata/Items/Gems/SkillGemCurtainCall",
+    "name": "Curtain Call",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemSilasHunger": {
+    "id": "Metadata/Items/Gems/SupportGemSilasHunger",
+    "name": "Silas' Hunger",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyCadigansMasterwork": {
+    "id": "Metadata/Items/Gem/SkillGemAscendancyCadigansMasterwork",
+    "name": "Cadigan's Masterwork",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemTempestOfTheMutewind": {
+    "id": "Metadata/Items/Gems/SkillGemTempestOfTheMutewind",
+    "name": "Tempest of the Snowy Peaks",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemGladiatorsProwess": {
+    "id": "Metadata/Items/Gems/SkillGemGladiatorsProwess",
+    "name": "Gladiator's Prowess",
+    "primary_attribute": "strength",
+    "required_level": 31,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 9
+  },
+  "Metadata/Items/Gems/SkillGemSkewer": {
+    "id": "Metadata/Items/Gems/SkillGemSkewer",
+    "name": "Skewer",
+    "primary_attribute": "strength",
+    "required_level": 22,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 7
+  },
+  "Metadata/Items/Gems/SkillGemShockAndAwe": {
+    "id": "Metadata/Items/Gems/SkillGemShockAndAwe",
+    "name": "Shock and Awe",
+    "primary_attribute": "strength",
+    "required_level": 52,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 13
+  },
+  "Metadata/Items/Gems/SkillGemSandblast": {
+    "id": "Metadata/Items/Gems/SkillGemSandblast",
+    "name": "Sandblast",
+    "primary_attribute": "strength",
+    "required_level": 52,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 13
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredSandDiskBloodGround": {
+    "id": "Metadata/Items/Gems/SkillGemTriggeredSandDiskBloodGround",
+    "name": "Blood Pool",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyBloodOfTheArena": {
+    "id": "Metadata/Items/Gems/SkillGemAscendancyBloodOfTheArena",
+    "name": "Blood of the Arena",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyIntoTheShadows": {
+    "id": "Metadata/Items/Gems/SkillGemAscendancyIntoTheShadows",
+    "name": "Into The Shadows",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemAscendancySandOfTheSlums": {
+    "id": "Metadata/Items/Gems/SkillGemAscendancySandOfTheSlums",
+    "name": "Sand of the Dunes",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemFrenzyOnDismember": {
+    "id": "Metadata/Items/Gems/SupportGemFrenzyOnDismember",
+    "name": "Frenzied Slicing",
+    "primary_attribute": "dexterity",
+    "required_level": 1,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemInnerRage": {
+    "id": "Metadata/Items/Gems/SupportGemInnerRage",
+    "name": "Inner Rage",
+    "primary_attribute": "strength",
+    "required_level": 58,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SkillGemAssassinsMark": {
+    "id": "Metadata/Items/Gems/SkillGemAssassinsMark",
+    "name": "Assassin's Mark",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemDarkTorture": {
+    "id": "Metadata/Items/Gems/SupportGemDarkTorture",
+    "name": "Dark Torture",
+    "primary_attribute": "dexterity",
+    "required_level": 58,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SkillGemWeaponmasterTriggeredBladePillar": {
+    "id": "Metadata/Items/Gems/SkillGemWeaponmasterTriggeredBladePillar",
+    "name": "Blades of the Blackguard",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemChainReaction": {
+    "id": "Metadata/Items/Gems/SupportGemChainReaction",
+    "name": "Chain Reaction",
+    "primary_attribute": "dexterity",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SupportGemCloudOfVipers": {
+    "id": "Metadata/Items/Gems/SupportGemCloudOfVipers",
+    "name": "Cloud Of Vipers",
+    "primary_attribute": "dexterity",
+    "required_level": 31,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 3
+  },
+  "Metadata/Items/Gems/SkillGemWeaverTrap": {
+    "id": "Metadata/Items/Gems/SkillGemWeaverTrap",
+    "name": "Weaver's Trap",
+    "primary_attribute": "dexterity",
+    "required_level": 52,
+    "is_support": false,
+    "gem_kind": "meta",
+    "uncut_tier": 13
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredBloodNovaFromLifeFlask": {
+    "id": "Metadata/Items/Gems/SkillGemTriggeredBloodNovaFromLifeFlask",
+    "name": "Blood Nova",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredToxicPustuleOnPoison": {
+    "id": "Metadata/Items/Gems/SkillGemTriggeredToxicPustuleOnPoison",
+    "name": "Toxic Pustules",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredFleshChunksOnKill": {
+    "id": "Metadata/Items/Gems/SkillGemTriggeredFleshChunksOnKill",
+    "name": "Flesh Chunks",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredImpalingBladeOnStun": {
+    "id": "Metadata/Items/Gems/SkillGemTriggeredImpalingBladeOnStun",
+    "name": "Impaling Blade",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredMoonbeamFromPowerCharge": {
+    "id": "Metadata/Items/Gems/SkillGemTriggeredMoonbeamFromPowerCharge",
+    "name": "Moonbeams",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredBuriedBladeFromFrenzyCharge": {
+    "id": "Metadata/Items/Gems/SkillGemTriggeredBuriedBladeFromFrenzyCharge",
+    "name": "Buried Blade",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredSkitteringStoneOnSlam": {
+    "id": "Metadata/Items/Gems/SkillGemTriggeredSkitteringStoneOnSlam",
+    "name": "Skittering Stone",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SupportGemSkitterbots": {
+    "id": "Metadata/Items/Gems/SupportGemSkitterbots",
+    "name": "Skitterbots",
+    "primary_attribute": "intelligence",
+    "required_level": 58,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 5
+  },
+  "Metadata/Items/Gems/SkillGemReflection": {
+    "id": "Metadata/Items/Gems/SkillGemReflection",
+    "name": "Reflection",
+    "primary_attribute": "none",
+    "required_level": 1,
+    "is_support": false,
+    "gem_kind": "skill",
+    "uncut_tier": 1
+  },
+  "Metadata/Items/Gems/SkillGemSpiritsOfSolerai": {
+    "id": "Metadata/Items/Gems/SkillGemSpiritsOfSolerai",
+    "name": "Spirits of Solerai",
+    "primary_attribute": "intelligence",
+    "required_level": 10,
+    "is_support": false,
+    "gem_kind": "spirit",
+    "uncut_tier": 4,
+    "spirit_cost": 30
+  },
+  "Metadata/Items/Gems/SupportGemSandCoated": {
+    "id": "Metadata/Items/Gems/SupportGemSandCoated",
+    "name": "Sand and Death",
+    "primary_attribute": "dexterity",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
+  },
+  "Metadata/Items/Gem/SupportGemDeatheater": {
+    "id": "Metadata/Items/Gem/SupportGemDeatheater",
+    "name": "Deatheater",
+    "primary_attribute": "dexterity",
+    "required_level": 46,
+    "is_support": true,
+    "gem_kind": "support",
+    "uncut_tier": 4
   }
 }

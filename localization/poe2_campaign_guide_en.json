@@ -17296,62 +17296,6 @@
     "taskOrder": 46
   },
   {
-    "id": "PoE2.Act4.G4_town.Task.052.Title",
-    "text": "Collect Reward from Hooded one",
-    "context": "Act 4 — Kingsmarch (G4_town): Required progression step #52 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-4",
-      "g4_town",
-      "task"
-    ],
-    "areaId": "G4_town",
-    "field": "taskTitle",
-    "index": 4,
-    "taskOrder": 52
-  },
-  {
-    "id": "PoE2.Act4.G4_town.Task.052.Note",
-    "text": "+2 Weapon Set & Passive Points",
-    "context": "Act 4 — Kingsmarch (G4_town): Reward/tactical note for required progression step #52 (\"Collect Reward from Hooded one\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-4",
-      "g4_town",
-      "task"
-    ],
-    "areaId": "G4_town",
-    "field": "taskNote",
-    "index": 4,
-    "taskOrder": 52
-  },
-  {
-    "id": "PoE2.Act4.G4_town.Task.053.Title",
-    "text": "Talk to Doryani and Travel to Endgame",
-    "context": "Act 4 — Kingsmarch (G4_town): Required progression step #53 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-4",
-      "g4_town",
-      "task"
-    ],
-    "areaId": "G4_town",
-    "field": "taskTitle",
-    "index": 5,
-    "taskOrder": 53
-  },
-  {
     "id": "PoE2.Act4.G4_town.TownNpc.Rog.Role",
     "text": "Rog sells Wands,Sceptres,Foci, Jewellery & Flasks.",
     "context": "Act 4 — Kingsmarch (G4_town): Town NPC \"Rog\" service/vendor/unlock description.",
@@ -17514,9 +17458,42 @@
     "npcName": "Rhodri"
   },
   {
-    "id": "PoE2.Interlude1.P1_1.Task.002.Title",
-    "text": "Loot the Corpse at the Checkpoint",
-    "context": "Interlude 1 — Scorched Farmlands (P1_1): Optional progression step #2 displayed in HUD checklist. Max 140 chars.",
+    "id": "PoE2.Act5.G5_1.SimpleRead",
+    "text": "Simple Read: Follow the docks inland around the blockade to reach Odyg and unlock The Hideaway.",
+    "context": "Act 5 — Oriath Harbour (G5_1): HUD Simple Read summary tip for navigating the zone.",
+    "category": "Tutorial",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_1",
+      "simple-read"
+    ],
+    "areaId": "G5_1",
+    "field": "simpleRead"
+  },
+  {
+    "id": "PoE2.Act5.G5_1.POI.01",
+    "text": "Odyg, the Watch Sergeant - Guards the passage into The Hideaway",
+    "context": "Act 5 — Oriath Harbour (G5_1): Zone Point of Interest & reward description #1.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_1",
+      "poi"
+    ],
+    "areaId": "G5_1",
+    "field": "pointsOfInterest",
+    "index": 0
+  },
+  {
+    "id": "PoE2.Act5.G5_1.Task.001.Title",
+    "text": "Defeat Odyg, the Watch Sergeant and enter The Hideaway",
+    "context": "Act 5 — Oriath Harbour (G5_1): Required progression step #1 displayed in HUD checklist. Max 140 chars.",
     "category": "Quest",
     "tone": "concise gaming guide, Path of Exile 2 terminology",
     "maxLength": 140,
@@ -17524,553 +17501,36 @@
     "tags": [
       "poe2",
       "act-5",
-      "p1_1",
-      "task",
-      "optional"
-    ],
-    "areaId": "P1_1",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 2
-  },
-  {
-    "id": "PoE2.Interlude1.P1_1.Task.002.Note",
-    "text": "Drops a LvL 13 Uncut Skill Gem",
-    "context": "Interlude 1 — Scorched Farmlands (P1_1): Reward/tactical note for optional progression step #2 (\"Loot the Corpse at the Checkpoint\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_1",
-      "task",
-      "optional"
-    ],
-    "areaId": "P1_1",
-    "field": "taskNote",
-    "index": 0,
-    "taskOrder": 2
-  },
-  {
-    "id": "PoE2.Interlude1.P1_1.Task.003.Title",
-    "text": "Kill Isolde of the White Shroud and Heldra of the Black Pyre",
-    "context": "Interlude 1 — Scorched Farmlands (P1_1): Required progression step #3 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_1",
+      "g5_1",
       "task"
     ],
-    "areaId": "P1_1",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 3
-  },
-  {
-    "id": "PoE2.Interlude1.P1_1.Task.004.Title",
-    "text": "Enter Stones of Serle",
-    "context": "Interlude 1 — Scorched Farmlands (P1_1): Required progression step #4 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_1",
-      "task"
-    ],
-    "areaId": "P1_1",
-    "field": "taskTitle",
-    "index": 2,
-    "taskOrder": 4
-  },
-  {
-    "id": "PoE2.Interlude1.P1_1.Task.008.Title",
-    "text": "Enter Blackwood",
-    "context": "Interlude 1 — Scorched Farmlands (P1_1): Required progression step #8 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_1",
-      "task"
-    ],
-    "areaId": "P1_1",
-    "field": "taskTitle",
-    "index": 3,
-    "taskOrder": 8
-  },
-  {
-    "id": "PoE2.Interlude1.P1_1.LeagueReward.Reward",
-    "text": "LvL 4 Support Gem",
-    "context": "Interlude 1 — Scorched Farmlands (P1_1): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_1",
-      "league-reward"
-    ],
-    "areaId": "P1_1",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude1.P1_1.LeagueReward.Priority",
-    "text": "Recommended",
-    "context": "Interlude 1 — Scorched Farmlands (P1_1): Priority badge for League Mechanic reward (\"LvL 4 Support Gem\"). Max 60 chars.",
-    "category": "UI",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_1",
-      "league-reward"
-    ],
-    "areaId": "P1_1",
-    "field": "leaguePriority"
-  },
-  {
-    "id": "PoE2.Interlude1.P1_2.Task.005.Title",
-    "text": "Activate all MEgaliths",
-    "context": "Interlude 1 — Stones of Serle (P1_2): Required progression step #5 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_2",
-      "task"
-    ],
-    "areaId": "P1_2",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 5
-  },
-  {
-    "id": "PoE2.Interlude1.P1_2.Task.006.Title",
-    "text": "Kill Siora, Blade of the Mists",
-    "context": "Interlude 1 — Stones of Serle (P1_2): Required progression step #6 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_2",
-      "task"
-    ],
-    "areaId": "P1_2",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 6
-  },
-  {
-    "id": "PoE2.Interlude1.P1_2.Task.007.Title",
-    "text": "Summon and talk to Una. Then Return to Scorched Farmlands",
-    "context": "Interlude 1 — Stones of Serle (P1_2): Required progression step #7 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_2",
-      "task"
-    ],
-    "areaId": "P1_2",
-    "field": "taskTitle",
-    "index": 2,
-    "taskOrder": 7
-  },
-  {
-    "id": "PoE2.Interlude1.P1_2.Task.007.Note",
-    "text": "Checkpoint to Waypoint and WP to Scorched Farmlands",
-    "context": "Interlude 1 — Stones of Serle (P1_2): Reward/tactical note for required progression step #7 (\"Summon and talk to Una. Then Return to Scorched Farmlands\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_2",
-      "task"
-    ],
-    "areaId": "P1_2",
-    "field": "taskNote",
-    "index": 2,
-    "taskOrder": 7
-  },
-  {
-    "id": "PoE2.Interlude1.P1_2.LeagueReward.Reward",
-    "text": "Exalted Orb",
-    "context": "Interlude 1 — Stones of Serle (P1_2): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_2",
-      "league-reward"
-    ],
-    "areaId": "P1_2",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude1.P1_2.LeagueReward.Priority",
-    "text": "Recommended",
-    "context": "Interlude 1 — Stones of Serle (P1_2): Priority badge for League Mechanic reward (\"Exalted Orb\"). Max 60 chars.",
-    "category": "UI",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_2",
-      "league-reward"
-    ],
-    "areaId": "P1_2",
-    "field": "leaguePriority"
-  },
-  {
-    "id": "PoE2.Interlude1.P1_3.Task.009.Title",
-    "text": "Loot 2 Dark Omens",
-    "context": "Interlude 1 — The Blackwood (P1_3): Optional progression step #9 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_3",
-      "task",
-      "optional"
-    ],
-    "areaId": "P1_3",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 9
-  },
-  {
-    "id": "PoE2.Interlude1.P1_3.Task.009.Note",
-    "text": "you can only Loot 2 Omens here",
-    "context": "Interlude 1 — The Blackwood (P1_3): Reward/tactical note for optional progression step #9 (\"Loot 2 Dark Omens\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_3",
-      "task",
-      "optional"
-    ],
-    "areaId": "P1_3",
-    "field": "taskNote",
-    "index": 0,
-    "taskOrder": 9
-  },
-  {
-    "id": "PoE2.Interlude1.P1_3.Task.010.Title",
-    "text": "Enter Holten",
-    "context": "Interlude 1 — The Blackwood (P1_3): Required progression step #10 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_3",
-      "task"
-    ],
-    "areaId": "P1_3",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 10
-  },
-  {
-    "id": "PoE2.Interlude1.P1_3.LeagueReward.Reward",
-    "text": "Greater Orb of Transmutation",
-    "context": "Interlude 1 — The Blackwood (P1_3): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_3",
-      "league-reward"
-    ],
-    "areaId": "P1_3",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude1.P1_4.Task.011.Title",
-    "text": "Trade with the Ferryman",
-    "context": "Interlude 1 — Holten (P1_4): Optional progression step #11 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_4",
-      "task",
-      "optional"
-    ],
-    "areaId": "P1_4",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 11
-  },
-  {
-    "id": "PoE2.Interlude1.P1_4.Task.011.Note",
-    "text": "Ferryman sells various Greater Runes",
-    "context": "Interlude 1 — Holten (P1_4): Reward/tactical note for optional progression step #11 (\"Trade with the Ferryman\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_4",
-      "task",
-      "optional"
-    ],
-    "areaId": "P1_4",
-    "field": "taskNote",
-    "index": 0,
-    "taskOrder": 11
-  },
-  {
-    "id": "PoE2.Interlude1.P1_4.Task.012.Title",
-    "text": "Enter Wolvenhold",
-    "context": "Interlude 1 — Holten (P1_4): Required progression step #12 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_4",
-      "task"
-    ],
-    "areaId": "P1_4",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 12
-  },
-  {
-    "id": "PoE2.Interlude1.P1_4.Task.015.Title",
-    "text": "Enter holten Estate",
-    "context": "Interlude 1 — Holten (P1_4): Required progression step #15 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_4",
-      "task"
-    ],
-    "areaId": "P1_4",
-    "field": "taskTitle",
-    "index": 2,
-    "taskOrder": 15
-  },
-  {
-    "id": "PoE2.Interlude1.P1_4.LeagueReward.Reward",
-    "text": "Random Greater Rune",
-    "context": "Interlude 1 — Holten (P1_4): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_4",
-      "league-reward"
-    ],
-    "areaId": "P1_4",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude1.P1_5.Task.013.Title",
-    "text": "Kill Oswin, the Dread Warden",
-    "context": "Interlude 1 — Wolvenhold (P1_5): Required progression step #13 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_5",
-      "task"
-    ],
-    "areaId": "P1_5",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 13
-  },
-  {
-    "id": "PoE2.Interlude1.P1_5.Task.013.Note",
-    "text": "+2 Weapon Set & Passive Pooints",
-    "context": "Interlude 1 — Wolvenhold (P1_5): Reward/tactical note for required progression step #13 (\"Kill Oswin, the Dread Warden\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_5",
-      "task"
-    ],
-    "areaId": "P1_5",
-    "field": "taskNote",
-    "index": 0,
-    "taskOrder": 13
-  },
-  {
-    "id": "PoE2.Interlude1.P1_5.Task.014.Title",
-    "text": "Checkpoint to Entrance and return to Holten",
-    "context": "Interlude 1 — Wolvenhold (P1_5): Required progression step #14 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_5",
-      "task"
-    ],
-    "areaId": "P1_5",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 14
-  },
-  {
-    "id": "PoE2.Interlude1.P1_5.LeagueReward.Reward",
-    "text": "Greater Orb of Augmentation",
-    "context": "Interlude 1 — Wolvenhold (P1_5): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_5",
-      "league-reward"
-    ],
-    "areaId": "P1_5",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude1.P1_6.Task.016.Title",
-    "text": "Kill Lady Elswyth and Thane Wulfric",
-    "context": "Interlude 1 — Holten Estate (P1_6): Required progression step #16 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_6",
-      "task"
-    ],
-    "areaId": "P1_6",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 16
-  },
-  {
-    "id": "PoE2.Interlude1.P1_6.Task.016.Note",
-    "text": "Near the Entrance is a Door directly into the Boss Room",
-    "context": "Interlude 1 — Holten Estate (P1_6): Reward/tactical note for required progression step #16 (\"Kill Lady Elswyth and Thane Wulfric\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_6",
-      "task"
-    ],
-    "areaId": "P1_6",
-    "field": "taskNote",
-    "index": 0,
-    "taskOrder": 16
-  },
-  {
-    "id": "PoE2.Interlude1.P1_6.LeagueReward.Reward",
-    "text": "Artificer's Orb",
-    "context": "Interlude 1 — Holten Estate (P1_6): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_6",
-      "league-reward"
-    ],
-    "areaId": "P1_6",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude1.P1_Town.Task.001.Title",
-    "text": "Enter Scorched Farmlands",
-    "context": "Interlude 1 — The Refuge (P1_Town): Required progression step #1 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-5",
-      "p1_town",
-      "task"
-    ],
-    "areaId": "P1_Town",
+    "areaId": "G5_1",
     "field": "taskTitle",
     "index": 0,
     "taskOrder": 1
   },
   {
-    "id": "PoE2.Interlude1.P1_Town.Task.017.Title",
-    "text": "Talk to the Hodded One and Travel to Vastiri",
-    "context": "Interlude 1 — The Refuge (P1_Town): Required progression step #17 displayed in HUD checklist. Max 140 chars.",
+    "id": "PoE2.Act5.G5_1.Task.001.Note",
+    "text": "Unlocks Act 5 town hub",
+    "context": "Act 5 — Oriath Harbour (G5_1): Reward/tactical note for required progression step #1 (\"Defeat Odyg, the Watch Sergeant and enter The Hideaway\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_1",
+      "task"
+    ],
+    "areaId": "G5_1",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 1
+  },
+  {
+    "id": "PoE2.Act5.G5_10.Task.010.Title",
+    "text": "Connect toward Den of Pleasure and Estate of the High Templar",
+    "context": "Act 5 — Fallen Estates (G5_10): Required progression step #10 displayed in HUD checklist. Max 140 chars.",
     "category": "Quest",
     "tone": "concise gaming guide, Path of Exile 2 terminology",
     "maxLength": 140,
@@ -18078,84 +17538,860 @@
     "tags": [
       "poe2",
       "act-5",
-      "p1_town",
+      "g5_10",
       "task"
     ],
-    "areaId": "P1_Town",
+    "areaId": "G5_10",
     "field": "taskTitle",
-    "index": 1,
+    "index": 0,
+    "taskOrder": 10
+  },
+  {
+    "id": "PoE2.Act5.G5_10.Task.010.Note",
+    "text": "Grab waypoint",
+    "context": "Act 5 — Fallen Estates (G5_10): Reward/tactical note for required progression step #10 (\"Connect toward Den of Pleasure and Estate of the High Templar\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_10",
+      "task"
+    ],
+    "areaId": "G5_10",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 10
+  },
+  {
+    "id": "PoE2.Act5.G5_11.Task.012.Title",
+    "text": "Defeat Siro, the Tortured Beast and descend to The Undercroft",
+    "context": "Act 5 — Estate of the High Templar (G5_11): Required progression step #12 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_11",
+      "task"
+    ],
+    "areaId": "G5_11",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 12
+  },
+  {
+    "id": "PoE2.Act5.G5_11.Task.012.Note",
+    "text": "Grab waypoint",
+    "context": "Act 5 — Estate of the High Templar (G5_11): Reward/tactical note for required progression step #12 (\"Defeat Siro, the Tortured Beast and descend to The Undercroft\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_11",
+      "task"
+    ],
+    "areaId": "G5_11",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 12
+  },
+  {
+    "id": "PoE2.Act5.G5_12.Task.013.Title",
+    "text": "Traverse underground to Cradle of the Nine",
+    "context": "Act 5 — The Undercroft (G5_12): Required progression step #13 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_12",
+      "task"
+    ],
+    "areaId": "G5_12",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 13
+  },
+  {
+    "id": "PoE2.Act5.G5_12.Task.013.Note",
+    "text": "Grab waypoint",
+    "context": "Act 5 — The Undercroft (G5_12): Reward/tactical note for required progression step #13 (\"Traverse underground to Cradle of the Nine\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_12",
+      "task"
+    ],
+    "areaId": "G5_12",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 13
+  },
+  {
+    "id": "PoE2.Act5.G5_13.Task.014.Title",
+    "text": "Defeat Paulius, Protector of the Nine",
+    "context": "Act 5 — Cradle of the Nine (G5_13): Required progression step #14 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_13",
+      "task"
+    ],
+    "areaId": "G5_13",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 14
+  },
+  {
+    "id": "PoE2.Act5.G5_13.Task.014.Note",
+    "text": "Grab waypoint",
+    "context": "Act 5 — Cradle of the Nine (G5_13): Reward/tactical note for required progression step #14 (\"Defeat Paulius, Protector of the Nine\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_13",
+      "task"
+    ],
+    "areaId": "G5_13",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 14
+  },
+  {
+    "id": "PoE2.Act5.G5_14.Task.015.Title",
+    "text": "Defeat Nero, Pontifex of Utopia",
+    "context": "Act 5 — The Procession Hall (G5_14): Required progression step #15 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_14",
+      "task"
+    ],
+    "areaId": "G5_14",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 15
+  },
+  {
+    "id": "PoE2.Act5.G5_14.Task.015.Note",
+    "text": "Grab waypoint",
+    "context": "Act 5 — The Procession Hall (G5_14): Reward/tactical note for required progression step #15 (\"Defeat Nero, Pontifex of Utopia\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_14",
+      "task"
+    ],
+    "areaId": "G5_14",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 15
+  },
+  {
+    "id": "PoE2.Act5.G5_15.Task.016.Title",
+    "text": "Defeat Magnus, Gavel of the Saviour and climb to Square of the Saviour",
+    "context": "Act 5 — Noble Terraces (G5_15): Required progression step #16 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_15",
+      "task"
+    ],
+    "areaId": "G5_15",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 16
+  },
+  {
+    "id": "PoE2.Act5.G5_15.Task.016.Note",
+    "text": "Grab waypoint",
+    "context": "Act 5 — Noble Terraces (G5_15): Reward/tactical note for required progression step #16 (\"Defeat Magnus, Gavel of the Saviour and climb to Square of the Saviour\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_15",
+      "task"
+    ],
+    "areaId": "G5_15",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 16
+  },
+  {
+    "id": "PoE2.Act5.G5_16.SimpleRead",
+    "text": "Simple Read: Straight ascent from Noble Terraces into the central Oriath plaza for Lumerius, the Saviour.",
+    "context": "Act 5 — Square of the Saviour (G5_16): HUD Simple Read summary tip for navigating the zone.",
+    "category": "Tutorial",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_16",
+      "simple-read"
+    ],
+    "areaId": "G5_16",
+    "field": "simpleRead"
+  },
+  {
+    "id": "PoE2.Act5.G5_16.POI.01",
+    "text": "Lumerius, the Saviour - Act 5 Boss; opens passage into Act 6 (All That Remains)",
+    "context": "Act 5 — Square of the Saviour (G5_16): Zone Point of Interest & reward description #1.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_16",
+      "poi"
+    ],
+    "areaId": "G5_16",
+    "field": "pointsOfInterest",
+    "index": 0
+  },
+  {
+    "id": "PoE2.Act5.G5_16.Task.017.Title",
+    "text": "Defeat Lumerius, the Saviour and advance to All That Remains",
+    "context": "Act 5 — Square of the Saviour (G5_16): Required progression step #17 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_16",
+      "task"
+    ],
+    "areaId": "G5_16",
+    "field": "taskTitle",
+    "index": 0,
     "taskOrder": 17
   },
   {
-    "id": "PoE2.Interlude1.P1_Town.TownNpc.Hooded_One.Role",
-    "text": "Access to Travel between the Interludes",
-    "context": "Interlude 1 — The Refuge (P1_Town): Town NPC \"Hooded One\" service/vendor/unlock description.",
+    "id": "PoE2.Act5.G5_16.Task.017.Note",
+    "text": "Act 5 Finale (-40% Res Penalty)",
+    "context": "Act 5 — Square of the Saviour (G5_16): Reward/tactical note for required progression step #17 (\"Defeat Lumerius, the Saviour and advance to All That Remains\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_16",
+      "task"
+    ],
+    "areaId": "G5_16",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 17
+  },
+  {
+    "id": "PoE2.Act5.G5_2.Task.002.Title",
+    "text": "Traverse the slums to The Cisterns",
+    "context": "Act 5 — Slums of Theopolis (G5_2): Required progression step #2 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_2",
+      "task"
+    ],
+    "areaId": "G5_2",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 2
+  },
+  {
+    "id": "PoE2.Act5.G5_2.Task.002.Note",
+    "text": "No waypoint; keep moving forward",
+    "context": "Act 5 — Slums of Theopolis (G5_2): Reward/tactical note for required progression step #2 (\"Traverse the slums to The Cisterns\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_2",
+      "task"
+    ],
+    "areaId": "G5_2",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 2
+  },
+  {
+    "id": "PoE2.Act5.G5_3_1.SimpleRead",
+    "text": "Simple Read: Sweep along the water channels toward the central Waterwheel to destroy the Roach Nests, then finish The Vermin Lord.",
+    "context": "Act 5 — The Cisterns (G5_3_1): HUD Simple Read summary tip for navigating the zone.",
+    "category": "Tutorial",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_3_1",
+      "simple-read"
+    ],
+    "areaId": "G5_3_1",
+    "field": "simpleRead"
+  },
+  {
+    "id": "PoE2.Act5.G5_3_1.POI.01",
+    "text": "Waterwheel Roach Nests - Restoring the Supply (+5% Max Life from Elwynian)",
+    "context": "Act 5 — The Cisterns (G5_3_1): Zone Point of Interest & reward description #1.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_3_1",
+      "poi"
+    ],
+    "areaId": "G5_3_1",
+    "field": "pointsOfInterest",
+    "index": 0
+  },
+  {
+    "id": "PoE2.Act5.G5_3_1.POI.02",
+    "text": "The Vermin Lord - Main progression boss guarding Plaza of Patrons exit",
+    "context": "Act 5 — The Cisterns (G5_3_1): Zone Point of Interest & reward description #2.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_3_1",
+      "poi"
+    ],
+    "areaId": "G5_3_1",
+    "field": "pointsOfInterest",
+    "index": 1
+  },
+  {
+    "id": "PoE2.Act5.G5_3_1.Task.003.Title",
+    "text": "Destroy Roach Nests on the Waterwheel and defeat The Vermin Lord",
+    "context": "Act 5 — The Cisterns (G5_3_1): Required progression step #3 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_3_1",
+      "task"
+    ],
+    "areaId": "G5_3_1",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 3
+  },
+  {
+    "id": "PoE2.Act5.G5_3_1.Task.003.Note",
+    "text": "Restoring the Supply (+5% Max Life at Elwynian in The Hideaway)",
+    "context": "Act 5 — The Cisterns (G5_3_1): Reward/tactical note for required progression step #3 (\"Destroy Roach Nests on the Waterwheel and defeat The Vermin Lord\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_3_1",
+      "task"
+    ],
+    "areaId": "G5_3_1",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 3
+  },
+  {
+    "id": "PoE2.Act5.G5_4.SimpleRead",
+    "text": "Simple Read: Located between Fallen Estates and The Undercroft — push toward the main stage to confront Armando.",
+    "context": "Act 5 — Den of Pleasure (G5_4): HUD Simple Read summary tip for navigating the zone.",
+    "category": "Tutorial",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_4",
+      "simple-read"
+    ],
+    "areaId": "G5_4",
+    "field": "simpleRead"
+  },
+  {
+    "id": "PoE2.Act5.G5_4.POI.01",
+    "text": "Armando, the Showman - Completes Pleasure and Pain (+2 Weapon Set Passive Points)",
+    "context": "Act 5 — Den of Pleasure (G5_4): Zone Point of Interest & reward description #1.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_4",
+      "poi"
+    ],
+    "areaId": "G5_4",
+    "field": "pointsOfInterest",
+    "index": 0
+  },
+  {
+    "id": "PoE2.Act5.G5_4.Task.011.Title",
+    "text": "Defeat Armando, the Showman",
+    "context": "Act 5 — Den of Pleasure (G5_4): Required progression step #11 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_4",
+      "task"
+    ],
+    "areaId": "G5_4",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 11
+  },
+  {
+    "id": "PoE2.Act5.G5_4.Task.011.Note",
+    "text": "Pleasure and Pain (+2 Weapon Set Passive Points)",
+    "context": "Act 5 — Den of Pleasure (G5_4): Reward/tactical note for required progression step #11 (\"Defeat Armando, the Showman\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_4",
+      "task"
+    ],
+    "areaId": "G5_4",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 11
+  },
+  {
+    "id": "PoE2.Act5.G5_5.Task.004.Title",
+    "text": "Defeat The Profane Colossus and take side exit to The Grand Arena",
+    "context": "Act 5 — Plaza of Patrons (G5_5): Required progression step #4 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_5",
+      "task"
+    ],
+    "areaId": "G5_5",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 4
+  },
+  {
+    "id": "PoE2.Act5.G5_5.Task.004.Note",
+    "text": "Optional arena grants Weapon Set points",
+    "context": "Act 5 — Plaza of Patrons (G5_5): Reward/tactical note for required progression step #4 (\"Defeat The Profane Colossus and take side exit to The Grand Arena\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_5",
+      "task"
+    ],
+    "areaId": "G5_5",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 4
+  },
+  {
+    "id": "PoE2.Act5.G5_6.SimpleRead",
+    "text": "Simple Read: Linear arena approach off Plaza of Patrons — clear straight into Thrax's fighting pit.",
+    "context": "Act 5 — The Grand Arena (G5_6): HUD Simple Read summary tip for navigating the zone.",
+    "category": "Tutorial",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_6",
+      "simple-read"
+    ],
+    "areaId": "G5_6",
+    "field": "simpleRead"
+  },
+  {
+    "id": "PoE2.Act5.G5_6.POI.01",
+    "text": "Thrax, Cyclops of Trarthus - Rescues Veronica (+2 Weapon Set Passive Points)",
+    "context": "Act 5 — The Grand Arena (G5_6): Zone Point of Interest & reward description #1.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_6",
+      "poi"
+    ],
+    "areaId": "G5_6",
+    "field": "pointsOfInterest",
+    "index": 0
+  },
+  {
+    "id": "PoE2.Act5.G5_6.Task.005.Title",
+    "text": "Defeat Thrax, Cyclops of Trarthus and rescue Veronica",
+    "context": "Act 5 — The Grand Arena (G5_6): Required progression step #5 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_6",
+      "task"
+    ],
+    "areaId": "G5_6",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 5
+  },
+  {
+    "id": "PoE2.Act5.G5_6.Task.005.Note",
+    "text": "Dear Veronica (+2 Weapon Set Passive Points at The Hideaway)",
+    "context": "Act 5 — The Grand Arena (G5_6): Reward/tactical note for required progression step #5 (\"Defeat Thrax, Cyclops of Trarthus and rescue Veronica\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_6",
+      "task"
+    ],
+    "areaId": "G5_6",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 5
+  },
+  {
+    "id": "PoE2.Act5.G5_7.Task.006.Title",
+    "text": "Cross the pantheon to The Hallowed Tombs",
+    "context": "Act 5 — Eternal Pantheon (G5_7): Required progression step #6 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_7",
+      "task"
+    ],
+    "areaId": "G5_7",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 6
+  },
+  {
+    "id": "PoE2.Act5.G5_7.Task.006.Note",
+    "text": "Grab waypoint",
+    "context": "Act 5 — Eternal Pantheon (G5_7): Reward/tactical note for required progression step #6 (\"Cross the pantheon to The Hallowed Tombs\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_7",
+      "task"
+    ],
+    "areaId": "G5_7",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 6
+  },
+  {
+    "id": "PoE2.Act5.G5_8_1.Task.007.Title",
+    "text": "Defeat Caelus, Blighted Knight and enter Blighted Crypt",
+    "context": "Act 5 — The Hallowed Tombs (G5_8_1): Required progression step #7 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_8_1",
+      "task"
+    ],
+    "areaId": "G5_8_1",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 7
+  },
+  {
+    "id": "PoE2.Act5.G5_8_1.Task.007.Note",
+    "text": "Side crypt holds final campaign Spirit",
+    "context": "Act 5 — The Hallowed Tombs (G5_8_1): Reward/tactical note for required progression step #7 (\"Defeat Caelus, Blighted Knight and enter Blighted Crypt\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_8_1",
+      "task"
+    ],
+    "areaId": "G5_8_1",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 7
+  },
+  {
+    "id": "PoE2.Act5.G5_8_2.SimpleRead",
+    "text": "Simple Read: Follow the outer crypt corridors off The Hallowed Tombs directly to the central ritual chamber.",
+    "context": "Act 5 — Blighted Crypt (G5_8_2): HUD Simple Read summary tip for navigating the zone.",
+    "category": "Tutorial",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_8_2",
+      "simple-read"
+    ],
+    "areaId": "G5_8_2",
+    "field": "simpleRead"
+  },
+  {
+    "id": "PoE2.Act5.G5_8_2.POI.01",
+    "text": "Heart of the Blight - Drops Gemcrust Skull (+40 permanent Spirit)",
+    "context": "Act 5 — Blighted Crypt (G5_8_2): Zone Point of Interest & reward description #1.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_8_2",
+      "poi"
+    ],
+    "areaId": "G5_8_2",
+    "field": "pointsOfInterest",
+    "index": 0
+  },
+  {
+    "id": "PoE2.Act5.G5_8_2.Task.008.Title",
+    "text": "Defeat Heart of the Blight and smash Gemcrust Skull",
+    "context": "Act 5 — Blighted Crypt (G5_8_2): Required progression step #8 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_8_2",
+      "task"
+    ],
+    "areaId": "G5_8_2",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 8
+  },
+  {
+    "id": "PoE2.Act5.G5_8_2.Task.008.Note",
+    "text": "+40 Spirit (100 Campaign Spirit total)",
+    "context": "Act 5 — Blighted Crypt (G5_8_2): Reward/tactical note for required progression step #8 (\"Defeat Heart of the Blight and smash Gemcrust Skull\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_8_2",
+      "task"
+    ],
+    "areaId": "G5_8_2",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 8
+  },
+  {
+    "id": "PoE2.Act5.G5_9.Task.009.Title",
+    "text": "Traverse gardens into Fallen Estates",
+    "context": "Act 5 — Gardens of Cecilia (G5_9): Required progression step #9 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_9",
+      "task"
+    ],
+    "areaId": "G5_9",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 9
+  },
+  {
+    "id": "PoE2.Act5.G5_9.Task.009.Note",
+    "text": "Grab waypoint",
+    "context": "Act 5 — Gardens of Cecilia (G5_9): Reward/tactical note for required progression step #9 (\"Traverse gardens into Fallen Estates\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-5",
+      "g5_9",
+      "task"
+    ],
+    "areaId": "G5_9",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 9
+  },
+  {
+    "id": "PoE2.Act5.G5_town.TownNpc.Cedrus.Role",
+    "text": "Resistance Base & Story Hub",
+    "context": "Act 5 — The Hideaway (G5_town): Town NPC \"Cedrus\" service/vendor/unlock description.",
     "category": "UI",
     "tone": "concise gaming guide, Path of Exile 2 terminology",
     "status": "untranslated",
     "tags": [
       "poe2",
       "act-5",
-      "p1_town",
+      "g5_town",
       "town-npc"
     ],
-    "areaId": "P1_Town",
-    "mirrorAreaIds": [
-      "P2_Town",
-      "P3_Town"
-    ],
+    "areaId": "G5_town",
     "field": "townNpcRole",
     "index": 0,
-    "npcName": "Hooded One"
+    "npcName": "Cedrus"
   },
   {
-    "id": "PoE2.Interlude1.P1_Town.TownNpc.Risu.Role",
-    "text": "Quest Reward",
-    "context": "Interlude 1 — The Refuge (P1_Town): Town NPC \"Risu\" service/vendor/unlock description.",
+    "id": "PoE2.Act5.G5_town.TownNpc.Elwynian.Role",
+    "text": "Restoring the Supply (+5% Max Life)",
+    "context": "Act 5 — The Hideaway (G5_town): Town NPC \"Elwynian\" service/vendor/unlock description.",
     "category": "UI",
     "tone": "concise gaming guide, Path of Exile 2 terminology",
     "status": "untranslated",
     "tags": [
       "poe2",
       "act-5",
-      "p1_town",
+      "g5_town",
       "town-npc"
     ],
-    "areaId": "P1_Town",
-    "mirrorAreaIds": [
-      "P2_Town",
-      "P3_Town"
-    ],
+    "areaId": "G5_town",
     "field": "townNpcRole",
     "index": 1,
-    "npcName": "Risu"
+    "npcName": "Elwynian"
   },
   {
-    "id": "PoE2.Interlude1.P1_Town.TownNpc.Hilda.Role",
-    "text": "Quest Reward",
-    "context": "Interlude 1 — The Refuge (P1_Town): Town NPC \"Hilda\" service/vendor/unlock description.",
+    "id": "PoE2.Act5.G5_town.TownNpc.Veronica.Role",
+    "text": "Dear Veronica (+2 Weapon Set Points)",
+    "context": "Act 5 — The Hideaway (G5_town): Town NPC \"Veronica\" service/vendor/unlock description.",
     "category": "UI",
     "tone": "concise gaming guide, Path of Exile 2 terminology",
     "status": "untranslated",
     "tags": [
       "poe2",
       "act-5",
-      "p1_town",
+      "g5_town",
       "town-npc"
     ],
-    "areaId": "P1_Town",
-    "mirrorAreaIds": [
-      "P2_Town",
-      "P3_Town"
-    ],
+    "areaId": "G5_town",
     "field": "townNpcRole",
     "index": 2,
-    "npcName": "Hilda"
+    "npcName": "Veronica"
   },
   {
-    "id": "PoE2.Interlude2.P2_1.Task.019.Title",
-    "text": "Kill Akthi, the final Sting and Anundr, the Sandworm",
-    "context": "Interlude 2 — The Khari Crossing (P2_1): Required progression step #19 displayed in HUD checklist. Max 140 chars.",
+    "id": "PoE2.Act6.G6_1.SimpleRead",
+    "text": "Simple Read: Central hub connecting Asala's Dream, Doryani's Dream, and Tavakai's Dream before opening Oriana's Dream.",
+    "context": "Act 6 — Corrupted Expanse (G6_1): HUD Simple Read summary tip for navigating the zone.",
+    "category": "Tutorial",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_1",
+      "simple-read"
+    ],
+    "areaId": "G6_1",
+    "field": "simpleRead"
+  },
+  {
+    "id": "PoE2.Act6.G6_1.POI.01",
+    "text": "Dream Portals - Clear all three guardians to unlock Oriana's Dream",
+    "context": "Act 6 — Corrupted Expanse (G6_1): Zone Point of Interest & reward description #1.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_1",
+      "poi"
+    ],
+    "areaId": "G6_1",
+    "field": "pointsOfInterest",
+    "index": 0
+  },
+  {
+    "id": "PoE2.Act6.G6_1.Task.002.Title",
+    "text": "Unlock and clear the three Dream portals in any order",
+    "context": "Act 6 — Corrupted Expanse (G6_1): Required progression step #2 displayed in HUD checklist. Max 140 chars.",
     "category": "Quest",
     "tone": "concise gaming guide, Path of Exile 2 terminology",
     "maxLength": 140,
@@ -18163,55 +18399,36 @@
     "tags": [
       "poe2",
       "act-6",
-      "p2_1",
+      "g6_1",
       "task"
     ],
-    "areaId": "P2_1",
+    "areaId": "G6_1",
     "field": "taskTitle",
     "index": 0,
-    "taskOrder": 19
+    "taskOrder": 2
   },
   {
-    "id": "PoE2.Interlude2.P2_1.Task.020.Title",
-    "text": "Enter the Skullmaw Stariway and Collect Molten One's Gift",
-    "context": "Interlude 2 — The Khari Crossing (P2_1): Required progression step #20 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_1",
-      "task"
-    ],
-    "areaId": "P2_1",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 20
-  },
-  {
-    "id": "PoE2.Interlude2.P2_1.Task.020.Note",
-    "text": "+5% Maximum Life Perm Buff",
-    "context": "Interlude 2 — The Khari Crossing (P2_1): Reward/tactical note for required progression step #20 (\"Enter the Skullmaw Stariway and Collect Molten One's Gift\").",
+    "id": "PoE2.Act6.G6_1.Task.002.Note",
+    "text": "Grab central waypoint",
+    "context": "Act 6 — Corrupted Expanse (G6_1): Reward/tactical note for required progression step #2 (\"Unlock and clear the three Dream portals in any order\").",
     "category": "Quest",
     "tone": "concise gaming guide, Path of Exile 2 terminology",
     "status": "untranslated",
     "tags": [
       "poe2",
       "act-6",
-      "p2_1",
+      "g6_1",
       "task"
     ],
-    "areaId": "P2_1",
+    "areaId": "G6_1",
     "field": "taskNote",
-    "index": 1,
-    "taskOrder": 20
+    "index": 0,
+    "taskOrder": 2
   },
   {
-    "id": "PoE2.Interlude2.P2_1.Task.021.Title",
-    "text": "Enter Pools of Khatal",
-    "context": "Interlude 2 — The Khari Crossing (P2_1): Required progression step #21 displayed in HUD checklist. Max 140 chars.",
+    "id": "PoE2.Act6.G6_2.Task.003.Title",
+    "text": "Defeat Asala, the Divine Sekhema and open the cocoon",
+    "context": "Act 6 — Asala's Dream (G6_2): Required progression step #3 displayed in HUD checklist. Max 140 chars.",
     "category": "Quest",
     "tone": "concise gaming guide, Path of Exile 2 terminology",
     "maxLength": 140,
@@ -18219,18 +18436,36 @@
     "tags": [
       "poe2",
       "act-6",
-      "p2_1",
+      "g6_2",
       "task"
     ],
-    "areaId": "P2_1",
+    "areaId": "G6_2",
     "field": "taskTitle",
-    "index": 2,
-    "taskOrder": 21
+    "index": 0,
+    "taskOrder": 3
   },
   {
-    "id": "PoE2.Interlude2.P2_1.Task.028.Title",
-    "text": "Enter Galai Gates",
-    "context": "Interlude 2 — The Khari Crossing (P2_1): Required progression step #28 displayed in HUD checklist. Max 140 chars.",
+    "id": "PoE2.Act6.G6_2.Task.003.Note",
+    "text": "Frees Asala",
+    "context": "Act 6 — Asala's Dream (G6_2): Reward/tactical note for required progression step #3 (\"Defeat Asala, the Divine Sekhema and open the cocoon\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_2",
+      "task"
+    ],
+    "areaId": "G6_2",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 3
+  },
+  {
+    "id": "PoE2.Act6.G6_3.Task.004.Title",
+    "text": "Defeat Doryani, the Prodigium and open the cocoon",
+    "context": "Act 6 — Doryani's Dream (G6_3): Required progression step #4 displayed in HUD checklist. Max 140 chars.",
     "category": "Quest",
     "tone": "concise gaming guide, Path of Exile 2 terminology",
     "maxLength": 140,
@@ -18238,1101 +18473,317 @@
     "tags": [
       "poe2",
       "act-6",
-      "p2_1",
+      "g6_3",
       "task"
     ],
-    "areaId": "P2_1",
+    "areaId": "G6_3",
     "field": "taskTitle",
-    "index": 3,
-    "taskOrder": 28
+    "index": 0,
+    "taskOrder": 4
   },
   {
-    "id": "PoE2.Interlude2.P2_1.LeagueReward.Reward",
-    "text": "Gemcutter's Prism",
-    "context": "Interlude 2 — The Khari Crossing (P2_1): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
+    "id": "PoE2.Act6.G6_3.Task.004.Note",
+    "text": "Frees Doryani",
+    "context": "Act 6 — Doryani's Dream (G6_3): Reward/tactical note for required progression step #4 (\"Defeat Doryani, the Prodigium and open the cocoon\").",
+    "category": "Quest",
     "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
     "status": "untranslated",
     "tags": [
       "poe2",
       "act-6",
-      "p2_1",
-      "league-reward"
+      "g6_3",
+      "task"
     ],
-    "areaId": "P2_1",
-    "field": "leagueReward"
+    "areaId": "G6_3",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 4
   },
   {
-    "id": "PoE2.Interlude2.P2_1.LeagueReward.Priority",
-    "text": "Recommended",
-    "context": "Interlude 2 — The Khari Crossing (P2_1): Priority badge for League Mechanic reward (\"Gemcutter's Prism\"). Max 60 chars.",
+    "id": "PoE2.Act6.G6_4.Task.005.Title",
+    "text": "Defeat Tavakai, the Ngakuramakoi and open the cocoon",
+    "context": "Act 6 — Tavakai's Dream (G6_4): Required progression step #5 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_4",
+      "task"
+    ],
+    "areaId": "G6_4",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 5
+  },
+  {
+    "id": "PoE2.Act6.G6_4.Task.005.Note",
+    "text": "Frees Tavakai",
+    "context": "Act 6 — Tavakai's Dream (G6_4): Reward/tactical note for required progression step #5 (\"Defeat Tavakai, the Ngakuramakoi and open the cocoon\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_4",
+      "task"
+    ],
+    "areaId": "G6_4",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 5
+  },
+  {
+    "id": "PoE2.Act6.G6_5.SimpleRead",
+    "text": "Simple Read: Advance across the fractured cathedral wings toward the Church of the Fractured to face Oriana.",
+    "context": "Act 6 — Oriana's Dream (G6_5): HUD Simple Read summary tip for navigating the zone.",
+    "category": "Tutorial",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_5",
+      "simple-read"
+    ],
+    "areaId": "G6_5",
+    "field": "simpleRead"
+  },
+  {
+    "id": "PoE2.Act6.G6_5.POI.01",
+    "text": "Oriana, the Fractured - Rewards +2 Weapon Set Passive Points and opens Domain of the Beast",
+    "context": "Act 6 — Oriana's Dream (G6_5): Zone Point of Interest & reward description #1.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_5",
+      "poi"
+    ],
+    "areaId": "G6_5",
+    "field": "pointsOfInterest",
+    "index": 0
+  },
+  {
+    "id": "PoE2.Act6.G6_5.Task.006.Title",
+    "text": "Enter from Corrupted Expanse and defeat Oriana, the Fractured",
+    "context": "Act 6 — Oriana's Dream (G6_5): Required progression step #6 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_5",
+      "task"
+    ],
+    "areaId": "G6_5",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 6
+  },
+  {
+    "id": "PoE2.Act6.G6_5.Task.006.Note",
+    "text": "+2 Weapon Set Passive Points",
+    "context": "Act 6 — Oriana's Dream (G6_5): Reward/tactical note for required progression step #6 (\"Enter from Corrupted Expanse and defeat Oriana, the Fractured\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_5",
+      "task"
+    ],
+    "areaId": "G6_5",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 6
+  },
+  {
+    "id": "PoE2.Act6.G6_6_1.Task.007.Title",
+    "text": "Traverse the beast's interior to Nexus of Nightmare",
+    "context": "Act 6 — Domain of the Beast (G6_6_1): Required progression step #7 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_6_1",
+      "task"
+    ],
+    "areaId": "G6_6_1",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 7
+  },
+  {
+    "id": "PoE2.Act6.G6_6_1.Task.007.Note",
+    "text": "Grab waypoint",
+    "context": "Act 6 — Domain of the Beast (G6_6_1): Reward/tactical note for required progression step #7 (\"Traverse the beast's interior to Nexus of Nightmare\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_6_1",
+      "task"
+    ],
+    "areaId": "G6_6_1",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 7
+  },
+  {
+    "id": "PoE2.Act6.G6_6_2.SimpleRead",
+    "text": "Simple Read: Linear final gauntlet from Domain of the Beast straight into The Beast's arena.",
+    "context": "Act 6 — Nexus of Nightmare (G6_6_2): HUD Simple Read summary tip for navigating the zone.",
+    "category": "Tutorial",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_6_2",
+      "simple-read"
+    ],
+    "areaId": "G6_6_2",
+    "field": "simpleRead"
+  },
+  {
+    "id": "PoE2.Act6.G6_6_2.POI.01",
+    "text": "The Beast - Final campaign boss; talk to Doryani afterward for +2 Weapon Set Points and Atlas access",
+    "context": "Act 6 — Nexus of Nightmare (G6_6_2): Zone Point of Interest & reward description #1.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_6_2",
+      "poi"
+    ],
+    "areaId": "G6_6_2",
+    "field": "pointsOfInterest",
+    "index": 0
+  },
+  {
+    "id": "PoE2.Act6.G6_6_2.Task.008.Title",
+    "text": "Defeat The Beast and speak with Doryani in The Ziggurat Refuge",
+    "context": "Act 6 — Nexus of Nightmare (G6_6_2): Required progression step #8 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_6_2",
+      "task"
+    ],
+    "areaId": "G6_6_2",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 8
+  },
+  {
+    "id": "PoE2.Act6.G6_6_2.Task.008.Note",
+    "text": "+2 Weapon Set Passive Points; unlocks Endgame Atlas (-50% -> -60% Res Penalty)",
+    "context": "Act 6 — Nexus of Nightmare (G6_6_2): Reward/tactical note for required progression step #8 (\"Defeat The Beast and speak with Doryani in The Ziggurat Refuge\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_6_2",
+      "task"
+    ],
+    "areaId": "G6_6_2",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 8
+  },
+  {
+    "id": "PoE2.Act6.G6_town.Task.001.Title",
+    "text": "Speak with The Hooded One and enter Corrupted Expanse",
+    "context": "Act 6 — All That Remains (G6_town): Required progression step #1 displayed in HUD checklist. Max 140 chars.",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "maxLength": 140,
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_town",
+      "task"
+    ],
+    "areaId": "G6_town",
+    "field": "taskTitle",
+    "index": 0,
+    "taskOrder": 1
+  },
+  {
+    "id": "PoE2.Act6.G6_town.Task.001.Note",
+    "text": "Act 6 town hub",
+    "context": "Act 6 — All That Remains (G6_town): Reward/tactical note for required progression step #1 (\"Speak with The Hooded One and enter Corrupted Expanse\").",
+    "category": "Quest",
+    "tone": "concise gaming guide, Path of Exile 2 terminology",
+    "status": "untranslated",
+    "tags": [
+      "poe2",
+      "act-6",
+      "g6_town",
+      "task"
+    ],
+    "areaId": "G6_town",
+    "field": "taskNote",
+    "index": 0,
+    "taskOrder": 1
+  },
+  {
+    "id": "PoE2.Act6.G6_town.TownNpc.The_Hooded_One.Role",
+    "text": "Act 6 Campaign Progression",
+    "context": "Act 6 — All That Remains (G6_town): Town NPC \"The Hooded One\" service/vendor/unlock description.",
     "category": "UI",
     "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
     "status": "untranslated",
     "tags": [
       "poe2",
       "act-6",
-      "p2_1",
-      "league-reward"
+      "g6_town",
+      "town-npc"
     ],
-    "areaId": "P2_1",
-    "field": "leaguePriority"
-  },
-  {
-    "id": "PoE2.Interlude2.P2_2.Task.022.Title",
-    "text": "Enter Sel Khari Sanctuary",
-    "context": "Interlude 2 — Pools of Khatal (P2_2): Required progression step #22 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_2",
-      "task"
-    ],
-    "areaId": "P2_2",
-    "field": "taskTitle",
+    "areaId": "G6_town",
+    "field": "townNpcRole",
     "index": 0,
-    "taskOrder": 22
+    "npcName": "The Hooded One"
   },
   {
-    "id": "PoE2.Interlude2.P2_2.LeagueReward.Reward",
-    "text": "Orb of Alcehmy",
-    "context": "Interlude 2 — Pools of Khatal (P2_2): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_2",
-      "league-reward"
-    ],
-    "areaId": "P2_2",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude2.P2_3.Task.023.Title",
-    "text": "Collect Yoon's Barya and Rangeen's Barya (Drop from Random Enemies)",
-    "context": "Interlude 2 — Sel Khari Sanctuary (P2_3): Optional progression step #23 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_3",
-      "task",
-      "optional"
-    ],
-    "areaId": "P2_3",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 23
-  },
-  {
-    "id": "PoE2.Interlude2.P2_3.Task.024.Title",
-    "text": "Place Yoon's Barya and Claim Reward",
-    "context": "Interlude 2 — Sel Khari Sanctuary (P2_3): Optional progression step #24 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_3",
-      "task",
-      "optional"
-    ],
-    "areaId": "P2_3",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 24
-  },
-  {
-    "id": "PoE2.Interlude2.P2_3.Task.024.Note",
-    "text": "Rewards Rare Ring Selection, Rare Amulet Selection or Rare Ring Selection",
-    "context": "Interlude 2 — Sel Khari Sanctuary (P2_3): Reward/tactical note for optional progression step #24 (\"Place Yoon's Barya and Claim Reward\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_3",
-      "task",
-      "optional"
-    ],
-    "areaId": "P2_3",
-    "field": "taskNote",
-    "index": 1,
-    "taskOrder": 24
-  },
-  {
-    "id": "PoE2.Interlude2.P2_3.Task.025.Title",
-    "text": "Place Rangeen's Barya and Claim Reward",
-    "context": "Interlude 2 — Sel Khari Sanctuary (P2_3): Optional progression step #25 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_3",
-      "task",
-      "optional"
-    ],
-    "areaId": "P2_3",
-    "field": "taskTitle",
-    "index": 2,
-    "taskOrder": 25
-  },
-  {
-    "id": "PoE2.Interlude2.P2_3.Task.025.Note",
-    "text": "Rewards Rare Ring Selection, Rare Amulet Selection or Rare Ring Selection, but cannot choose same as on Yoon's.",
-    "context": "Interlude 2 — Sel Khari Sanctuary (P2_3): Reward/tactical note for optional progression step #25 (\"Place Rangeen's Barya and Claim Reward\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_3",
-      "task",
-      "optional"
-    ],
-    "areaId": "P2_3",
-    "field": "taskNote",
-    "index": 2,
-    "taskOrder": 25
-  },
-  {
-    "id": "PoE2.Interlude2.P2_3.Task.026.Title",
-    "text": "Kill Elzarah, the Cobra Lord and talk to Jado",
-    "context": "Interlude 2 — Sel Khari Sanctuary (P2_3): Required progression step #26 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_3",
-      "task"
-    ],
-    "areaId": "P2_3",
-    "field": "taskTitle",
-    "index": 3,
-    "taskOrder": 26
-  },
-  {
-    "id": "PoE2.Interlude2.P2_3.LeagueReward.Reward",
-    "text": "Orb of Chance",
-    "context": "Interlude 2 — Sel Khari Sanctuary (P2_3): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_3",
-      "league-reward"
-    ],
-    "areaId": "P2_3",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude2.P2_3.LeagueReward.Priority",
-    "text": "Recommended",
-    "context": "Interlude 2 — Sel Khari Sanctuary (P2_3): Priority badge for League Mechanic reward (\"Orb of Chance\"). Max 60 chars.",
+    "id": "PoE2.Act6.G6_town.TownNpc.Doryani.Role",
+    "text": "Endgame Atlas Transition & +2 Weapon Set Points",
+    "context": "Act 6 — All That Remains (G6_town): Town NPC \"Doryani\" service/vendor/unlock description.",
     "category": "UI",
     "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
     "status": "untranslated",
     "tags": [
       "poe2",
       "act-6",
-      "p2_3",
-      "league-reward"
+      "g6_town",
+      "town-npc"
     ],
-    "areaId": "P2_3",
-    "field": "leaguePriority"
-  },
-  {
-    "id": "PoE2.Interlude2.P2_5.Task.029.Title",
-    "text": "Kiill Vornas, the Fell Flame and Enter Qimah",
-    "context": "Interlude 2 — The Galai Gates (P2_5): Required progression step #29 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_5",
-      "task"
-    ],
-    "areaId": "P2_5",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 29
-  },
-  {
-    "id": "PoE2.Interlude2.P2_5.LeagueReward.Reward",
-    "text": "Greater Orb of Augmentation",
-    "context": "Interlude 2 — The Galai Gates (P2_5): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_5",
-      "league-reward"
-    ],
-    "areaId": "P2_5",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude2.P2_6.Task.030.Title",
-    "text": "Take Perm Buff from Orbala's Pillar",
-    "context": "Interlude 2 — Qimah (P2_6): Required progression step #30 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_6",
-      "task"
-    ],
-    "areaId": "P2_6",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 30
-  },
-  {
-    "id": "PoE2.Interlude2.P2_6.Task.031.Title",
-    "text": "Enter Qimah Reservoir",
-    "context": "Interlude 2 — Qimah (P2_6): Required progression step #31 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_6",
-      "task"
-    ],
-    "areaId": "P2_6",
-    "field": "taskTitle",
+    "areaId": "G6_town",
+    "field": "townNpcRole",
     "index": 1,
-    "taskOrder": 31
-  },
-  {
-    "id": "PoE2.Interlude2.P2_6.LeagueReward.Reward",
-    "text": "Exalted Orb",
-    "context": "Interlude 2 — Qimah (P2_6): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_6",
-      "league-reward"
-    ],
-    "areaId": "P2_6",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude2.P2_6.LeagueReward.Priority",
-    "text": "Recommended",
-    "context": "Interlude 2 — Qimah (P2_6): Priority badge for League Mechanic reward (\"Exalted Orb\"). Max 60 chars.",
-    "category": "UI",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_6",
-      "league-reward"
-    ],
-    "areaId": "P2_6",
-    "field": "leaguePriority"
-  },
-  {
-    "id": "PoE2.Interlude2.P2_7.Task.032.Title",
-    "text": "Kill Rare Bloodbilge",
-    "context": "Interlude 2 — Qimah Reservoir (P2_7): Optional progression step #32 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_7",
-      "task",
-      "optional"
-    ],
-    "areaId": "P2_7",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 32
-  },
-  {
-    "id": "PoE2.Interlude2.P2_7.Task.032.Note",
-    "text": "Drops a LvL 14 Uncut Skill Gem",
-    "context": "Interlude 2 — Qimah Reservoir (P2_7): Reward/tactical note for optional progression step #32 (\"Kill Rare Bloodbilge\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_7",
-      "task",
-      "optional"
-    ],
-    "areaId": "P2_7",
-    "field": "taskNote",
-    "index": 0,
-    "taskOrder": 32
-  },
-  {
-    "id": "PoE2.Interlude2.P2_7.Task.033.Title",
-    "text": "Collect Vial of Sacred Water and fill Sacred Well twice",
-    "context": "Interlude 2 — Qimah Reservoir (P2_7): Optional progression step #33 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_7",
-      "task",
-      "optional"
-    ],
-    "areaId": "P2_7",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 33
-  },
-  {
-    "id": "PoE2.Interlude2.P2_7.Task.033.Note",
-    "text": "Drops 1 rare Currency like Vaal Orb or Exalted Orb. I do not recommend to go out of your way for this",
-    "context": "Interlude 2 — Qimah Reservoir (P2_7): Reward/tactical note for optional progression step #33 (\"Collect Vial of Sacred Water and fill Sacred Well twice\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_7",
-      "task",
-      "optional"
-    ],
-    "areaId": "P2_7",
-    "field": "taskNote",
-    "index": 1,
-    "taskOrder": 33
-  },
-  {
-    "id": "PoE2.Interlude2.P2_7.Task.034.Title",
-    "text": "Kill Azmadi, the Faridun Prince",
-    "context": "Interlude 2 — Qimah Reservoir (P2_7): Required progression step #34 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_7",
-      "task"
-    ],
-    "areaId": "P2_7",
-    "field": "taskTitle",
-    "index": 2,
-    "taskOrder": 34
-  },
-  {
-    "id": "PoE2.Interlude2.P2_7.LeagueReward.Reward",
-    "text": "Greater Orb of Transmutation",
-    "context": "Interlude 2 — Qimah Reservoir (P2_7): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_7",
-      "league-reward"
-    ],
-    "areaId": "P2_7",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude2.P2_Town.Task.018.Title",
-    "text": "Enter Khari Crossing",
-    "context": "Interlude 2 — The Khari Bazaar (P2_Town): Required progression step #18 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_town",
-      "task"
-    ],
-    "areaId": "P2_Town",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 18
-  },
-  {
-    "id": "PoE2.Interlude2.P2_Town.Task.027.Title",
-    "text": "Enter Khari Crossing",
-    "context": "Interlude 2 — The Khari Bazaar (P2_Town): Required progression step #27 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_town",
-      "task"
-    ],
-    "areaId": "P2_Town",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 27
-  },
-  {
-    "id": "PoE2.Interlude2.P2_Town.Task.027.Note",
-    "text": "Take +2 Weapon Set & Passive Points from Risu",
-    "context": "Interlude 2 — The Khari Bazaar (P2_Town): Reward/tactical note for required progression step #27 (\"Enter Khari Crossing\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_town",
-      "task"
-    ],
-    "areaId": "P2_Town",
-    "field": "taskNote",
-    "index": 1,
-    "taskOrder": 27
-  },
-  {
-    "id": "PoE2.Interlude2.P2_Town.Task.035.Title",
-    "text": "Talk to the Hooded One and Travel to Vaal",
-    "context": "Interlude 2 — The Khari Bazaar (P2_Town): Required progression step #35 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-6",
-      "p2_town",
-      "task"
-    ],
-    "areaId": "P2_Town",
-    "field": "taskTitle",
-    "index": 2,
-    "taskOrder": 35
-  },
-  {
-    "id": "PoE2.Interlude3.P3_1.Task.037.Title",
-    "text": "Interact with Ancient Monument",
-    "context": "Interlude 3 — Ashen Forest (P3_1): Optional progression step #37 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_1",
-      "task",
-      "optional"
-    ],
-    "areaId": "P3_1",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 37
-  },
-  {
-    "id": "PoE2.Interlude3.P3_1.Task.037.Note",
-    "text": "Drops a LvL 13 Uncut Skill Gem",
-    "context": "Interlude 3 — Ashen Forest (P3_1): Reward/tactical note for optional progression step #37 (\"Interact with Ancient Monument\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_1",
-      "task",
-      "optional"
-    ],
-    "areaId": "P3_1",
-    "field": "taskNote",
-    "index": 0,
-    "taskOrder": 37
-  },
-  {
-    "id": "PoE2.Interlude3.P3_1.Task.038.Title",
-    "text": "Enter Kriar Village",
-    "context": "Interlude 3 — Ashen Forest (P3_1): Required progression step #38 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_1",
-      "task"
-    ],
-    "areaId": "P3_1",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 38
-  },
-  {
-    "id": "PoE2.Interlude3.P3_1.LeagueReward.Reward",
-    "text": "Rare Belt",
-    "context": "Interlude 3 — Ashen Forest (P3_1): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_1",
-      "league-reward"
-    ],
-    "areaId": "P3_1",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude3.P3_1.LeagueReward.Priority",
-    "text": "Recommended, force if Belt is weak",
-    "context": "Interlude 3 — Ashen Forest (P3_1): Priority badge for League Mechanic reward (\"Rare Belt\"). Max 60 chars.",
-    "category": "UI",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_1",
-      "league-reward"
-    ],
-    "areaId": "P3_1",
-    "field": "leaguePriority"
-  },
-  {
-    "id": "PoE2.Interlude3.P3_2.Task.039.Title",
-    "text": "Kill Lythara, The Wayward Spear and Collect Gemcrust Skull",
-    "context": "Interlude 3 — Kriar Village (P3_2): Required progression step #39 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_2",
-      "task"
-    ],
-    "areaId": "P3_2",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 39
-  },
-  {
-    "id": "PoE2.Interlude3.P3_2.Task.039.Note",
-    "text": "+40 Spirit and LvL 14 Uncut Spirit Gem",
-    "context": "Interlude 3 — Kriar Village (P3_2): Reward/tactical note for required progression step #39 (\"Kill Lythara, The Wayward Spear and Collect Gemcrust Skull\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_2",
-      "task"
-    ],
-    "areaId": "P3_2",
-    "field": "taskNote",
-    "index": 0,
-    "taskOrder": 39
-  },
-  {
-    "id": "PoE2.Interlude3.P3_2.Task.040.Title",
-    "text": "Enter Glacial Tarn",
-    "context": "Interlude 3 — Kriar Village (P3_2): Required progression step #40 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_2",
-      "task"
-    ],
-    "areaId": "P3_2",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 40
-  },
-  {
-    "id": "PoE2.Interlude3.P3_2.LeagueReward.Reward",
-    "text": "Random Greater Rune",
-    "context": "Interlude 3 — Kriar Village (P3_2): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_2",
-      "league-reward"
-    ],
-    "areaId": "P3_2",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude3.P3_3.Task.041.Title",
-    "text": "Kill Essence at Checkpoint",
-    "context": "Interlude 3 — Glacial Tarn (P3_3): Optional progression step #41 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_3",
-      "task",
-      "optional"
-    ],
-    "areaId": "P3_3",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 41
-  },
-  {
-    "id": "PoE2.Interlude3.P3_3.Task.042.Title",
-    "text": "Enter Howling Caves",
-    "context": "Interlude 3 — Glacial Tarn (P3_3): Required progression step #42 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_3",
-      "task"
-    ],
-    "areaId": "P3_3",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 42
-  },
-  {
-    "id": "PoE2.Interlude3.P3_3.Task.044.Title",
-    "text": "Kill Rakkar, the Frozen Talon and Enter Kriar Peaks",
-    "context": "Interlude 3 — Glacial Tarn (P3_3): Required progression step #44 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_3",
-      "task"
-    ],
-    "areaId": "P3_3",
-    "field": "taskTitle",
-    "index": 2,
-    "taskOrder": 44
-  },
-  {
-    "id": "PoE2.Interlude3.P3_3.LeagueReward.Reward",
-    "text": "Greater Orb of Augmentation",
-    "context": "Interlude 3 — Glacial Tarn (P3_3): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_3",
-      "league-reward"
-    ],
-    "areaId": "P3_3",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude3.P3_4.Task.043.Title",
-    "text": "Kill Abominable Yeti and Collect Ice Tusks. Return to Glacial Tarn",
-    "context": "Interlude 3 — Howling Caves (P3_4): Required progression step #43 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_4",
-      "task"
-    ],
-    "areaId": "P3_4",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 43
-  },
-  {
-    "id": "PoE2.Interlude3.P3_4.LeagueReward.Reward",
-    "text": "Chaos Orb",
-    "context": "Interlude 3 — Howling Caves (P3_4): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_4",
-      "league-reward"
-    ],
-    "areaId": "P3_4",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude3.P3_4.LeagueReward.Priority",
-    "text": "Recommended",
-    "context": "Interlude 3 — Howling Caves (P3_4): Priority badge for League Mechanic reward (\"Chaos Orb\"). Max 60 chars.",
-    "category": "UI",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_4",
-      "league-reward"
-    ],
-    "areaId": "P3_4",
-    "field": "leaguePriority"
-  },
-  {
-    "id": "PoE2.Interlude3.P3_5.Task.045.Title",
-    "text": "Talk to Elder Madox and Take Random Unique",
-    "context": "Interlude 3 — Kriar Peaks (P3_5): Optional progression step #45 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_5",
-      "task",
-      "optional"
-    ],
-    "areaId": "P3_5",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 45
-  },
-  {
-    "id": "PoE2.Interlude3.P3_5.Task.045.Note",
-    "text": "Acts as a One time Nameless Seer",
-    "context": "Interlude 3 — Kriar Peaks (P3_5): Reward/tactical note for optional progression step #45 (\"Talk to Elder Madox and Take Random Unique\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_5",
-      "task",
-      "optional"
-    ],
-    "areaId": "P3_5",
-    "field": "taskNote",
-    "index": 0,
-    "taskOrder": 45
-  },
-  {
-    "id": "PoE2.Interlude3.P3_5.Task.046.Title",
-    "text": "Enter Etched Ravine",
-    "context": "Interlude 3 — Kriar Peaks (P3_5): Required progression step #46 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_5",
-      "task"
-    ],
-    "areaId": "P3_5",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 46
-  },
-  {
-    "id": "PoE2.Interlude3.P3_5.LeagueReward.Reward",
-    "text": "Greater Orb of Transmutation",
-    "context": "Interlude 3 — Kriar Peaks (P3_5): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_5",
-      "league-reward"
-    ],
-    "areaId": "P3_5",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude3.P3_6.Task.047.Title",
-    "text": "Kill Stomrgore, the Guardian and Enter Cuachic Vault",
-    "context": "Interlude 3 — Etched Ravine (P3_6): Required progression step #47 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_6",
-      "task"
-    ],
-    "areaId": "P3_6",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 47
-  },
-  {
-    "id": "PoE2.Interlude3.P3_6.LeagueReward.Reward",
-    "text": "Exalted Orb",
-    "context": "Interlude 3 — Etched Ravine (P3_6): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_6",
-      "league-reward"
-    ],
-    "areaId": "P3_6",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude3.P3_6.LeagueReward.Priority",
-    "text": "Recommended",
-    "context": "Interlude 3 — Etched Ravine (P3_6): Priority badge for League Mechanic reward (\"Exalted Orb\"). Max 60 chars.",
-    "category": "UI",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_6",
-      "league-reward"
-    ],
-    "areaId": "P3_6",
-    "field": "leaguePriority"
-  },
-  {
-    "id": "PoE2.Interlude3.P3_7.Task.048.Title",
-    "text": "Collect Small Soul Core and open Vaults",
-    "context": "Interlude 3 — The Cuachic Vault (P3_7): Optional progression step #48 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_7",
-      "task",
-      "optional"
-    ],
-    "areaId": "P3_7",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 48
-  },
-  {
-    "id": "PoE2.Interlude3.P3_7.Task.048.Note",
-    "text": "Contain several Magic Wall Chests",
-    "context": "Interlude 3 — The Cuachic Vault (P3_7): Reward/tactical note for optional progression step #48 (\"Collect Small Soul Core and open Vaults\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_7",
-      "task",
-      "optional"
-    ],
-    "areaId": "P3_7",
-    "field": "taskNote",
-    "index": 0,
-    "taskOrder": 48
-  },
-  {
-    "id": "PoE2.Interlude3.P3_7.Task.049.Title",
-    "text": "Kill Zelina, Blood Priestess and Zolin, Blood Priest",
-    "context": "Interlude 3 — The Cuachic Vault (P3_7): Required progression step #49 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_7",
-      "task"
-    ],
-    "areaId": "P3_7",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 49
-  },
-  {
-    "id": "PoE2.Interlude3.P3_7.Task.050.Title",
-    "text": "Talk to Doryani",
-    "context": "Interlude 3 — The Cuachic Vault (P3_7): Required progression step #50 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_7",
-      "task"
-    ],
-    "areaId": "P3_7",
-    "field": "taskTitle",
-    "index": 2,
-    "taskOrder": 50
-  },
-  {
-    "id": "PoE2.Interlude3.P3_7.LeagueReward.Reward",
-    "text": "Vaal Orb",
-    "context": "Interlude 3 — The Cuachic Vault (P3_7): Guaranteed in-zone League Mechanic reward item/orb name. Max 60 chars.",
-    "category": "Item",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 60,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_7",
-      "league-reward"
-    ],
-    "areaId": "P3_7",
-    "field": "leagueReward"
-  },
-  {
-    "id": "PoE2.Interlude3.P3_Town.Task.036.Title",
-    "text": "Talk to Doryani and enter Ashen Forest",
-    "context": "Interlude 3 — The Glade (P3_Town): Required progression step #36 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_town",
-      "task"
-    ],
-    "areaId": "P3_Town",
-    "field": "taskTitle",
-    "index": 0,
-    "taskOrder": 36
-  },
-  {
-    "id": "PoE2.Interlude3.P3_Town.Task.051.Title",
-    "text": "Collect Reward from Hilda and travel to Kingsmarch in Act 4",
-    "context": "Interlude 3 — The Glade (P3_Town): Required progression step #51 displayed in HUD checklist. Max 140 chars.",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "maxLength": 140,
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_town",
-      "task"
-    ],
-    "areaId": "P3_Town",
-    "field": "taskTitle",
-    "index": 1,
-    "taskOrder": 51
-  },
-  {
-    "id": "PoE2.Interlude3.P3_Town.Task.051.Note",
-    "text": "+2 Weapon Set & Passive Points",
-    "context": "Interlude 3 — The Glade (P3_Town): Reward/tactical note for required progression step #51 (\"Collect Reward from Hilda and travel to Kingsmarch in Act 4\").",
-    "category": "Quest",
-    "tone": "concise gaming guide, Path of Exile 2 terminology",
-    "status": "untranslated",
-    "tags": [
-      "poe2",
-      "act-7",
-      "p3_town",
-      "task"
-    ],
-    "areaId": "P3_Town",
-    "field": "taskNote",
-    "index": 1,
-    "taskOrder": 51
+    "npcName": "Doryani"
   }
 ]

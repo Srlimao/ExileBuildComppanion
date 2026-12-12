@@ -148,7 +148,7 @@ export class Poe2CampaignGameAdapter implements GameAdapter {
   }
 
   getResistancePenaltyForAct(highestUnlockedAct: number): number {
-    if (highestUnlockedAct >= 8) return -60;
+    if (highestUnlockedAct >= 7) return -60;
     if (highestUnlockedAct >= 6) return -50;
     if (highestUnlockedAct >= 5) return -40;
     if (highestUnlockedAct >= 4) return -30;
@@ -202,14 +202,13 @@ export class Poe2CampaignGameAdapter implements GameAdapter {
   }
 
   getCampaignStageCount(): number {
-    return 7;
+    return 6;
   }
 
   getActDisplayLabel(act: number, locale: "en" | "pt-BR" = "en"): string {
     const clamped = Math.max(1, act);
-    if (clamped >= 5 && clamped <= 7) {
-      const interlude = clamped - 4;
-      return locale === "pt-BR" ? `Interlúdio ${interlude}` : `Interlude ${interlude}`;
+    if (clamped >= 7) {
+      return "Endgame";
     }
     return locale === "pt-BR" ? `Ato ${clamped}` : `Act ${clamped}`;
   }

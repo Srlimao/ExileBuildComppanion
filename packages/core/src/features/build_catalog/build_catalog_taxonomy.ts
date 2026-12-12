@@ -23,12 +23,14 @@ export const POE1_CLASS_CATALOG: readonly ClassCatalogDefinition[] = [
 export const POE2_CLASS_CATALOG: readonly ClassCatalogDefinition[] = [
   { baseClass: "Warrior", ascendancies: ["Titan", "Warbringer", "Smith of Kitava"] },
   { baseClass: "Ranger", ascendancies: ["Deadeye", "Pathfinder"] },
-  { baseClass: "Huntress", ascendancies: ["Amazon", "Ritualist"] },
+  { baseClass: "Huntress", ascendancies: ["Amazon", "Ritualist", "Spirit Walker"] },
   { baseClass: "Mercenary", ascendancies: ["Witchhunter", "Gemling Legionnaire", "Tactician"] },
   { baseClass: "Monk", ascendancies: ["Invoker", "Acolyte of Chayula", "Martial Artist"] },
   { baseClass: "Sorceress", ascendancies: ["Stormweaver", "Chronomancer", "Disciple of Varashta"] },
-  { baseClass: "Witch", ascendancies: ["Blood Mage", "Infernalist", "Lich"] },
-  { baseClass: "Druid", ascendancies: ["Shaman", "Oracle", "Spirit Walker"] },
+  { baseClass: "Witch", ascendancies: ["Blood Mage", "Infernalist", "Abyssal Lich", "Lich"] },
+  { baseClass: "Druid", ascendancies: ["Shaman", "Oracle"] },
+  { baseClass: "Duelist", ascendancies: ["Master at Arms", "Knight"] },
+  { baseClass: "Shadow", ascendancies: ["Assassin", "Infiltrator"] },
 ];
 
 export function getClassCatalogForGame(gameId: SupportedGameId): readonly ClassCatalogDefinition[] {
@@ -109,7 +111,7 @@ const PLAYSTYLE_RULES: ReadonlyArray<{ tag: BuildPlaystyleTag; pattern: RegExp }
   { tag: "trap_mine", pattern: /\b(trap|traps|mine|mines|miner|trapper|saboteur|seismic|hexblast|pyroclast|exsang)\b/i },
   { tag: "dot_rf", pattern: /\b(righteous fire|\brf\b|\bdot\b|damage over time|poison|bleed|ignite|burning|viper strike|toxic rain|caustic|essence drain|bane|blight|death's oath)\b/i },
   { tag: "trigger", pattern: /\b(cast on crit|\bcoc\b|cast while channelling|\bcwc\b|wardloop|mjolner|cospri|flicker|trigger|auto[- ]?bomber)\b/i },
-  { tag: "melee", pattern: /\b(melee|slam|slams|strike|cyclone|boneshatter|lacerate|molten strike|lightning strike|smite|cleave|sunder|earthshatter|bladestorm|rage vortex|shield crush|shield charge|hollow palm|tempest|ice strike|quarterstaff|mace)\b/i },
+  { tag: "melee", pattern: /\b(melee|slam|slams|strike|cyclone|boneshatter|lacerate|molten strike|lightning strike|smite|cleave|sunder|earthshatter|bladestorm|rage vortex|shield crush|shield charge|hollow palm|tempest|ice strike|quarterstaff|mace|sword|dagger|cobra lash)\b/i },
   { tag: "ranged", pattern: /\b(bow|ranged|arrow|shot|wand|wander|kinetic|crossbow|galvanic|lightning arrow|tornado shot|rain of arrows|splitting steel|lancing steel|shattering steel|spectral throw)\b/i },
   { tag: "caster", pattern: /\b(caster|spell|spells|self[- ]?cast|arc|spark|ball lightning|fireball|frostbolt|ice nova|winter orb|vortex|blade vortex|\bbv\b|detonate dead|\bdd\b|cremation|forbidden rite|divine ire|divine blast|wave|curse)\b/i },
 ];
@@ -149,7 +151,7 @@ export function normalizeBuildTags(
   return { playstyleTags, goalTags, damageTags };
 }
 
-/** Extracts a normalized patch version such as "3.30" or "0.5" from heterogeneous league/tag labels. */
+/** Extracts a normalized patch version such as "3.30" or "1.0" from heterogeneous league/tag labels. */
 export function extractPatchVersion(rawStrings: readonly string[]): string {
   for (const raw of rawStrings) {
     const dotted = /(?:^|[^\d])(\d+\.\d{1,2})(?:\.\d+)?(?:$|[^\d])/.exec(raw);

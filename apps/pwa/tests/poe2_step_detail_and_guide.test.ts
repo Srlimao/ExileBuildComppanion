@@ -16,7 +16,7 @@ import { describe, expect, it, vi } from "vitest";
 import { applyTranslatedUnitsToGuides } from "../../../scripts/import_poe2_guide_gameloc.mjs";
 
 describe("poe2_step_detail_and_guide", () => {
-  it("resolves compiled PoE 2 campaign guides across Acts 1-4, towns, and Interludes", () => {
+  it("resolves compiled PoE 2 campaign guides across Acts 1-6 and towns", () => {
     const expectedAreaIds = [
       "G1_2",
       "G1_4",
@@ -30,9 +30,12 @@ describe("poe2_step_detail_and_guide", () => {
       "G3_town",
       "G4_4_2",
       "G4_town",
-      "P1_1",
-      "P2_1",
-      "P3_2",
+      "G5_town",
+      "G5_3_1",
+      "G5_8_2",
+      "G6_town",
+      "G6_1",
+      "G6_6_2",
     ];
     for (const areaId of expectedAreaIds) {
       const guide = poe2GameAdapter.getCampaignZoneGuide(areaId);
@@ -141,7 +144,7 @@ describe("poe2_step_detail_and_guide", () => {
         "PoE2.Act1.G1_2.Task.004.Note": { text: "Bônus permanente +10% Res Gelo" },
         "PoE2.Act1.G1_2.LeagueReward.Reward": { text: "Orbe de Transmutação" },
         "PoE2.Act2.G2_3.SimpleRead": { text: "Portões de Halani espelhado PT-BR" },
-        "PoE2.Interlude1.P1_Town.TownNpc.Hooded_One.Role": { text: "Viajar entre os Interlúdios" },
+        "PoE2.Act6.G6_town.TownNpc.Doryani.Role": { text: "Transição para o Atlas Endgame e +2 Pontos" },
       },
     };
 
@@ -158,14 +161,11 @@ describe("poe2_step_detail_and_guide", () => {
     });
     expect(guides.G1_2?.leagueReward?.reward).toBe("Orbe de Transmutação");
 
-    // Verify mirrorAreaIds propagation for duplicate Halani Gates & Interlude Town NPCs
+    // Verify mirrorAreaIds propagation for duplicate Halani Gates & Act 6 town NPC injection
     expect(guides.G2_3a?.simpleRead).toBe("Portões de Halani espelhado PT-BR");
     expect(guides.G2_3s?.simpleRead).toBe("Portões de Halani espelhado PT-BR");
-    expect(guides.P2_Town?.townNpcs.find((n: { npc: string }) => n.npc === "Hooded One")?.role).toBe(
-      "Viajar entre os Interlúdios",
-    );
-    expect(guides.P3_Town?.townNpcs.find((n: { npc: string }) => n.npc === "Hooded One")?.role).toBe(
-      "Viajar entre os Interlúdios",
+    expect(guides.G6_town?.townNpcs.find((n: { npc: string }) => n.npc === "Doryani")?.role).toBe(
+      "Transição para o Atlas Endgame e +2 Pontos",
     );
   });
 

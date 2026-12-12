@@ -68,7 +68,7 @@ function classifyBySkillNames(linkGroups: TargetLinkGroupSummary[]): TwinkArchet
 
 function classifyByAscendancyOrClass(characterClass: string, ascendancyName: string): TwinkArchetypeId {
   const asc = ascendancyName.trim().toLowerCase();
-  if (asc === "necromancer" || asc === "infernalist" || asc === "lich") return "minion";
+  if (asc === "necromancer" || asc === "infernalist" || asc === "lich" || asc === "abyssal lich") return "minion";
   if (
     asc === "deadeye" ||
     asc === "pathfinder" ||
@@ -90,7 +90,12 @@ function classifyByAscendancyOrClass(characterClass: string, ascendancyName: str
     asc === "smith of kitava" ||
     asc === "invoker" ||
     asc === "acolyte of chayula" ||
-    asc === "ritualist"
+    asc === "ritualist" ||
+    asc === "master at arms" ||
+    asc === "knight" ||
+    asc === "martial artist" ||
+    asc === "spirit walker" ||
+    asc === "assassin"
   ) {
     return "melee";
   }
@@ -102,7 +107,10 @@ function classifyByAscendancyOrClass(characterClass: string, ascendancyName: str
     asc === "stormweaver" ||
     asc === "chronomancer" ||
     asc === "blood mage" ||
-    asc === "oracle"
+    asc === "oracle" ||
+    asc === "infiltrator" ||
+    asc === "disciple of varashta" ||
+    asc === "shaman"
   ) {
     return "spell";
   }

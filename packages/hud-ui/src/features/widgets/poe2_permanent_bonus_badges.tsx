@@ -10,7 +10,7 @@ const REWARD_BY_ID = new Map<string, Poe2PermanentBonusReward>(
   poe2GameAdapter.getPermanentCampaignBonuses().map((b) => [b.id, b]),
 );
 
-/** Resolves the checklist widget header using Interlude 1-3 labels for PoE 2 stages 5-7. */
+/** Resolves the checklist widget header using localized Act 1-6 labels for PoE 2. */
 export function resolveChecklistHeaderTitle(
   snapshot: HudSessionSnapshot,
   locale: HudLocale,

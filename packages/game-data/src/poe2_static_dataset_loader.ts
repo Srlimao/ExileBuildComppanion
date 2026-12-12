@@ -38,7 +38,7 @@ export const poe2UniqueItemIcons = uniqueItemIconsJson as Record<string, string>
 export const poe2LeagueStarterFilterMeta = leagueStarterFilterMetaJson as LeagueStarterFilterMetadata;
 
 export const POE2_EMPTY_GRAPH_META: PassiveTreeGraphMetadata = {
-  version: "poe2-0.4",
+  version: "poe2-1_0",
   minX: -1000,
   minY: -1000,
   maxX: 1000,
@@ -54,10 +54,9 @@ export const POE2_ACT_ENTRY_AREA_BY_ACT: Readonly<Record<number, string>> = {
   2: "G2_1",
   3: "G3_1",
   4: "G4_town",
-  5: "P1_Town",
-  6: "P2_Town",
-  7: "P3_Town",
-  8: "G_Endgame_Town",
+  5: "G5_1",
+  6: "G6_town",
+  7: "G_Endgame_Town",
 };
 
 export const POE2_ACT_FINAL_AREA_BY_ACT: Readonly<Record<number, string>> = {
@@ -65,9 +64,8 @@ export const POE2_ACT_FINAL_AREA_BY_ACT: Readonly<Record<number, string>> = {
   2: "G2_12",
   3: "G3_17",
   4: "G4_11_2",
-  5: "P1_6",
-  6: "P2_7",
-  7: "P3_7",
+  5: "G5_16",
+  6: "G6_6_2",
 };
 
 export const POE2_OPTIONAL_DETOUR_AREA_IDS: ReadonlySet<string> = new Set([
@@ -80,6 +78,9 @@ export const POE2_OPTIONAL_DETOUR_AREA_IDS: ReadonlySet<string> = new Set([
   "G4_7",
   "G4_13",
   "G4_14",
+  "G5_6",
+  "G5_8_2",
+  "G5_4",
 ]);
 
 export const POE2_TRIALS: LabTrialMeta[] = [
@@ -100,16 +101,16 @@ export const POE2_TRIALS: LabTrialMeta[] = [
   {
     difficulty: "merciless",
     areaId: "Sanctum_2",
-    areaName: "Sekhemas Floor 3 / Chaos 7-Room (3rd Asc)",
+    areaName: "Sekhemas Floor 3 / Chaos 10-Room (3rd Asc)",
     act: 5,
-    hint: "Lv 60+ Djinn Barya (3 Trials) or 7-room Inscribed Ultimatum",
+    hint: "Lv 60+ Djinn Barya (3 Floors) or 10-room Inscribed Ultimatum",
   },
   {
     difficulty: "eternal",
     areaId: "G3_10",
-    areaName: "Pinnacle Trial Floor 4 / Trialmaster (4th Asc)",
-    act: 7,
-    hint: "Lv 75+ Djinn Barya (4 Floors) or 10-room Ultimatum + Fates",
+    areaName: "Sekhemas Floor 4 / Trialmaster (4th Asc)",
+    act: 6,
+    hint: "Lv 75+ Djinn Barya (4 Floors) or 10-room Ultimatum + 3 Fates",
   },
 ];
 
@@ -155,13 +156,23 @@ export const POE2_BOSS_WARNINGS: BossElementalWarning[] = [
     warningText: "Heavy Fire & Physical slams (-30% res penalty active) — complete Halls of the Dead",
   },
   {
-    act: 7,
-    areaId: "P3_7",
-    bossName: "Zelina & Zolin",
-    recommendedFire: 65,
-    recommendedCold: 55,
-    recommendedLightning: 65,
+    act: 5,
+    areaId: "G5_16",
+    bossName: "Lumerius, the Saviour",
+    recommendedFire: 60,
+    recommendedCold: 50,
+    recommendedLightning: 60,
     recommendedChaos: 10,
-    warningText: "Interlude finale (-50% res penalty) — socket Elemental Runes before Vault",
+    warningText: "Act 5 Oriath finale (-40% res penalty) — heavy Fire & Lightning beams",
+  },
+  {
+    act: 6,
+    areaId: "G6_6_2",
+    bossName: "The Beast",
+    recommendedFire: 65,
+    recommendedCold: 65,
+    recommendedLightning: 65,
+    recommendedChaos: 15,
+    warningText: "Campaign finale (-50% res penalty) — multi-phase Physical & tri-elemental beams",
   },
 ];

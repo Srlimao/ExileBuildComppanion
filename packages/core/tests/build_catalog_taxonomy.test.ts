@@ -30,6 +30,30 @@ describe("build_catalog_taxonomy", () => {
       baseClass: "Monk",
       ascendancy: "Invoker",
     });
+    expect(normalizeClassAndAscendancy("poe2", ["master-at-arms", "duelist"])).toEqual({
+      baseClass: "Duelist",
+      ascendancy: "Master at Arms",
+    });
+    expect(normalizeClassAndAscendancy("poe2", ["poe2-knight"])).toEqual({
+      baseClass: "Duelist",
+      ascendancy: "Knight",
+    });
+    expect(normalizeClassAndAscendancy("poe2", ["assassin", "shadow"])).toEqual({
+      baseClass: "Shadow",
+      ascendancy: "Assassin",
+    });
+    expect(normalizeClassAndAscendancy("poe2", ["infiltrator"])).toEqual({
+      baseClass: "Shadow",
+      ascendancy: "Infiltrator",
+    });
+    expect(normalizeClassAndAscendancy("poe2", ["abyssal-lich"])).toEqual({
+      baseClass: "Witch",
+      ascendancy: "Abyssal Lich",
+    });
+    expect(normalizeClassAndAscendancy("poe2", ["spirit-walker"])).toEqual({
+      baseClass: "Huntress",
+      ascendancy: "Spirit Walker",
+    });
   });
 
   it("extracts playstyle, goal, and damage tags from titles and taxonomies", () => {
@@ -48,6 +72,7 @@ describe("build_catalog_taxonomy", () => {
     expect(extractPatchVersion(["3.30 Covens"])).toBe("3.30");
     expect(extractPatchVersion(["3-30-covens-of-umbra"])).toBe("3.30");
     expect(extractPatchVersion(["the-forbidden-rites-0-5-5"])).toBe("0.5");
+    expect(extractPatchVersion(["1.0 Conquerors of Wraeclast"])).toBe("1.0");
     expect(extractPatchVersion(["[3.29] Boneshatter"])).toBe("3.29");
   });
 });

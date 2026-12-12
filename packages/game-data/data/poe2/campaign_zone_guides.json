@@ -3142,17 +3142,6 @@
         "title": "Talk to the Hodded One to Travel to diffrent Intermission Towns",
         "note": "Hand Shark Fin to Kaima for Uncut Gem of Choice",
         "optional": false
-      },
-      {
-        "order": 52,
-        "title": "Collect Reward from Hooded one",
-        "note": "+2 Weapon Set & Passive Points",
-        "optional": false
-      },
-      {
-        "order": 53,
-        "title": "Talk to Doryani and Travel to Endgame",
-        "optional": false
       }
     ],
     "townNpcs": [
@@ -3198,104 +3187,48 @@
       }
     ]
   },
-  "P1_1": {
-    "areaId": "P1_1",
-    "areaName": "Scorched Farmlands",
+  "G5_1": {
+    "areaId": "G5_1",
+    "areaName": "Oriath Harbour",
     "act": 5,
     "layoutClues": [],
     "decisionSteps": [],
-    "pointsOfInterest": [],
+    "pointsOfInterest": [
+      "Odyg, the Watch Sergeant - Guards the passage into The Hideaway"
+    ],
     "notes": [],
     "tasks": [
       {
-        "order": 2,
-        "title": "Loot the Corpse at the Checkpoint",
-        "note": "Drops a LvL 13 Uncut Skill Gem",
-        "optional": true
-      },
-      {
-        "order": 3,
-        "title": "Kill Isolde of the White Shroud and Heldra of the Black Pyre",
-        "optional": false
-      },
-      {
-        "order": 4,
-        "title": "Enter Stones of Serle",
-        "optional": false
-      },
-      {
-        "order": 8,
-        "title": "Enter Blackwood",
+        "order": 1,
+        "title": "Defeat Odyg, the Watch Sergeant and enter The Hideaway",
+        "note": "Unlocks Act 5 town hub",
         "optional": false
       }
     ],
     "townNpcs": [],
-    "leagueReward": {
-      "reward": "LvL 4 Support Gem",
-      "priority": "Recommended"
-    }
+    "simpleRead": "Simple Read: Follow the docks inland around the blockade to reach Odyg and unlock The Hideaway."
   },
-  "P1_2": {
-    "areaId": "P1_2",
-    "areaName": "Stones of Serle",
+  "G5_10": {
+    "areaId": "G5_10",
+    "areaName": "Fallen Estates",
     "act": 5,
     "layoutClues": [],
     "decisionSteps": [],
     "pointsOfInterest": [],
     "notes": [],
     "tasks": [
-      {
-        "order": 5,
-        "title": "Activate all MEgaliths",
-        "optional": false
-      },
-      {
-        "order": 6,
-        "title": "Kill Siora, Blade of the Mists",
-        "optional": false
-      },
-      {
-        "order": 7,
-        "title": "Summon and talk to Una. Then Return to Scorched Farmlands",
-        "note": "Checkpoint to Waypoint and WP to Scorched Farmlands",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Exalted Orb",
-      "priority": "Recommended"
-    }
-  },
-  "P1_3": {
-    "areaId": "P1_3",
-    "areaName": "The Blackwood",
-    "act": 5,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 9,
-        "title": "Loot 2 Dark Omens",
-        "note": "you can only Loot 2 Omens here",
-        "optional": true
-      },
       {
         "order": 10,
-        "title": "Enter Holten",
+        "title": "Connect toward Den of Pleasure and Estate of the High Templar",
+        "note": "Grab waypoint",
         "optional": false
       }
     ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Greater Orb of Transmutation"
-    }
+    "townNpcs": []
   },
-  "P1_4": {
-    "areaId": "P1_4",
-    "areaName": "Holten",
+  "G5_11": {
+    "areaId": "G5_11",
+    "areaName": "Estate of the High Templar",
     "act": 5,
     "layoutClues": [],
     "decisionSteps": [],
@@ -3303,30 +3236,17 @@
     "notes": [],
     "tasks": [
       {
-        "order": 11,
-        "title": "Trade with the Ferryman",
-        "note": "Ferryman sells various Greater Runes",
-        "optional": true
-      },
-      {
         "order": 12,
-        "title": "Enter Wolvenhold",
-        "optional": false
-      },
-      {
-        "order": 15,
-        "title": "Enter holten Estate",
+        "title": "Defeat Siro, the Tortured Beast and descend to The Undercroft",
+        "note": "Grab waypoint",
         "optional": false
       }
     ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Random Greater Rune"
-    }
+    "townNpcs": []
   },
-  "P1_5": {
-    "areaId": "P1_5",
-    "areaName": "Wolvenhold",
+  "G5_12": {
+    "areaId": "G5_12",
+    "areaName": "The Undercroft",
     "act": 5,
     "layoutClues": [],
     "decisionSteps": [],
@@ -3335,24 +3255,52 @@
     "tasks": [
       {
         "order": 13,
-        "title": "Kill Oswin, the Dread Warden",
-        "note": "+2 Weapon Set & Passive Pooints",
-        "optional": false
-      },
-      {
-        "order": 14,
-        "title": "Checkpoint to Entrance and return to Holten",
+        "title": "Traverse underground to Cradle of the Nine",
+        "note": "Grab waypoint",
         "optional": false
       }
     ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Greater Orb of Augmentation"
-    }
+    "townNpcs": []
   },
-  "P1_6": {
-    "areaId": "P1_6",
-    "areaName": "Holten Estate",
+  "G5_13": {
+    "areaId": "G5_13",
+    "areaName": "Cradle of the Nine",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 14,
+        "title": "Defeat Paulius, Protector of the Nine",
+        "note": "Grab waypoint",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G5_14": {
+    "areaId": "G5_14",
+    "areaName": "The Procession Hall",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 15,
+        "title": "Defeat Nero, Pontifex of Utopia",
+        "note": "Grab waypoint",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G5_15": {
+    "areaId": "G5_15",
+    "areaName": "Noble Terraces",
     "act": 5,
     "layoutClues": [],
     "decisionSteps": [],
@@ -3361,19 +3309,37 @@
     "tasks": [
       {
         "order": 16,
-        "title": "Kill Lady Elswyth and Thane Wulfric",
-        "note": "Near the Entrance is a Door directly into the Boss Room",
+        "title": "Defeat Magnus, Gavel of the Saviour and climb to Square of the Saviour",
+        "note": "Grab waypoint",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G5_16": {
+    "areaId": "G5_16",
+    "areaName": "Square of the Saviour",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "Lumerius, the Saviour - Act 5 Boss; opens passage into Act 6 (All That Remains)"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 17,
+        "title": "Defeat Lumerius, the Saviour and advance to All That Remains",
+        "note": "Act 5 Finale (-40% Res Penalty)",
         "optional": false
       }
     ],
     "townNpcs": [],
-    "leagueReward": {
-      "reward": "Artificer's Orb"
-    }
+    "simpleRead": "Simple Read: Straight ascent from Noble Terraces into the central Oriath plaza for Lumerius, the Saviour."
   },
-  "P1_Town": {
-    "areaId": "P1_Town",
-    "areaName": "The Refuge",
+  "G5_2": {
+    "areaId": "G5_2",
+    "areaName": "Slums of Theopolis",
     "act": 5,
     "layoutClues": [],
     "decisionSteps": [],
@@ -3381,460 +3347,354 @@
     "notes": [],
     "tasks": [
       {
+        "order": 2,
+        "title": "Traverse the slums to The Cisterns",
+        "note": "No waypoint; keep moving forward",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G5_3_1": {
+    "areaId": "G5_3_1",
+    "areaName": "The Cisterns",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "Waterwheel Roach Nests - Restoring the Supply (+5% Max Life from Elwynian)",
+      "The Vermin Lord - Main progression boss guarding Plaza of Patrons exit"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 3,
+        "title": "Destroy Roach Nests on the Waterwheel and defeat The Vermin Lord",
+        "note": "Restoring the Supply (+5% Max Life at Elwynian in The Hideaway)",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "simpleRead": "Simple Read: Sweep along the water channels toward the central Waterwheel to destroy the Roach Nests, then finish The Vermin Lord."
+  },
+  "G5_4": {
+    "areaId": "G5_4",
+    "areaName": "Den of Pleasure",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "Armando, the Showman - Completes Pleasure and Pain (+2 Weapon Set Passive Points)"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 11,
+        "title": "Defeat Armando, the Showman",
+        "note": "Pleasure and Pain (+2 Weapon Set Passive Points)",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "simpleRead": "Simple Read: Located between Fallen Estates and The Undercroft — push toward the main stage to confront Armando."
+  },
+  "G5_5": {
+    "areaId": "G5_5",
+    "areaName": "Plaza of Patrons",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 4,
+        "title": "Defeat The Profane Colossus and take side exit to The Grand Arena",
+        "note": "Optional arena grants Weapon Set points",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G5_6": {
+    "areaId": "G5_6",
+    "areaName": "The Grand Arena",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "Thrax, Cyclops of Trarthus - Rescues Veronica (+2 Weapon Set Passive Points)"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 5,
+        "title": "Defeat Thrax, Cyclops of Trarthus and rescue Veronica",
+        "note": "Dear Veronica (+2 Weapon Set Passive Points at The Hideaway)",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "simpleRead": "Simple Read: Linear arena approach off Plaza of Patrons — clear straight into Thrax's fighting pit."
+  },
+  "G5_7": {
+    "areaId": "G5_7",
+    "areaName": "Eternal Pantheon",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 6,
+        "title": "Cross the pantheon to The Hallowed Tombs",
+        "note": "Grab waypoint",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G5_8_1": {
+    "areaId": "G5_8_1",
+    "areaName": "The Hallowed Tombs",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 7,
+        "title": "Defeat Caelus, Blighted Knight and enter Blighted Crypt",
+        "note": "Side crypt holds final campaign Spirit",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G5_8_2": {
+    "areaId": "G5_8_2",
+    "areaName": "Blighted Crypt",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "Heart of the Blight - Drops Gemcrust Skull (+40 permanent Spirit)"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 8,
+        "title": "Defeat Heart of the Blight and smash Gemcrust Skull",
+        "note": "+40 Spirit (100 Campaign Spirit total)",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "simpleRead": "Simple Read: Follow the outer crypt corridors off The Hallowed Tombs directly to the central ritual chamber."
+  },
+  "G5_9": {
+    "areaId": "G5_9",
+    "areaName": "Gardens of Cecilia",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 9,
+        "title": "Traverse gardens into Fallen Estates",
+        "note": "Grab waypoint",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G5_town": {
+    "areaId": "G5_town",
+    "areaName": "The Hideaway",
+    "act": 5,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [],
+    "townNpcs": [
+      {
+        "npc": "Cedrus",
+        "role": "Resistance Base & Story Hub"
+      },
+      {
+        "npc": "Elwynian",
+        "role": "Restoring the Supply (+5% Max Life)"
+      },
+      {
+        "npc": "Veronica",
+        "role": "Dear Veronica (+2 Weapon Set Points)"
+      }
+    ]
+  },
+  "G6_1": {
+    "areaId": "G6_1",
+    "areaName": "Corrupted Expanse",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "Dream Portals - Clear all three guardians to unlock Oriana's Dream"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 2,
+        "title": "Unlock and clear the three Dream portals in any order",
+        "note": "Grab central waypoint",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "simpleRead": "Simple Read: Central hub connecting Asala's Dream, Doryani's Dream, and Tavakai's Dream before opening Oriana's Dream."
+  },
+  "G6_2": {
+    "areaId": "G6_2",
+    "areaName": "Asala's Dream",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 3,
+        "title": "Defeat Asala, the Divine Sekhema and open the cocoon",
+        "note": "Frees Asala",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G6_3": {
+    "areaId": "G6_3",
+    "areaName": "Doryani's Dream",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 4,
+        "title": "Defeat Doryani, the Prodigium and open the cocoon",
+        "note": "Frees Doryani",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G6_4": {
+    "areaId": "G6_4",
+    "areaName": "Tavakai's Dream",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 5,
+        "title": "Defeat Tavakai, the Ngakuramakoi and open the cocoon",
+        "note": "Frees Tavakai",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G6_5": {
+    "areaId": "G6_5",
+    "areaName": "Oriana's Dream",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "Oriana, the Fractured - Rewards +2 Weapon Set Passive Points and opens Domain of the Beast"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 6,
+        "title": "Enter from Corrupted Expanse and defeat Oriana, the Fractured",
+        "note": "+2 Weapon Set Passive Points",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "simpleRead": "Simple Read: Advance across the fractured cathedral wings toward the Church of the Fractured to face Oriana."
+  },
+  "G6_6_1": {
+    "areaId": "G6_6_1",
+    "areaName": "Domain of the Beast",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 7,
+        "title": "Traverse the beast's interior to Nexus of Nightmare",
+        "note": "Grab waypoint",
+        "optional": false
+      }
+    ],
+    "townNpcs": []
+  },
+  "G6_6_2": {
+    "areaId": "G6_6_2",
+    "areaName": "Nexus of Nightmare",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [
+      "The Beast - Final campaign boss; talk to Doryani afterward for +2 Weapon Set Points and Atlas access"
+    ],
+    "notes": [],
+    "tasks": [
+      {
+        "order": 8,
+        "title": "Defeat The Beast and speak with Doryani in The Ziggurat Refuge",
+        "note": "+2 Weapon Set Passive Points; unlocks Endgame Atlas (-50% -> -60% Res Penalty)",
+        "optional": false
+      }
+    ],
+    "townNpcs": [],
+    "simpleRead": "Simple Read: Linear final gauntlet from Domain of the Beast straight into The Beast's arena."
+  },
+  "G6_town": {
+    "areaId": "G6_town",
+    "areaName": "All That Remains",
+    "act": 6,
+    "layoutClues": [],
+    "decisionSteps": [],
+    "pointsOfInterest": [],
+    "notes": [],
+    "tasks": [
+      {
         "order": 1,
-        "title": "Enter Scorched Farmlands",
-        "optional": false
-      },
-      {
-        "order": 17,
-        "title": "Talk to the Hodded One and Travel to Vastiri",
+        "title": "Speak with The Hooded One and enter Corrupted Expanse",
+        "note": "Act 6 town hub",
         "optional": false
       }
     ],
     "townNpcs": [
       {
-        "npc": "Hooded One",
-        "role": "Access to Travel between the Interludes"
+        "npc": "The Hooded One",
+        "role": "Act 6 Campaign Progression"
       },
       {
-        "npc": "Risu",
-        "role": "Quest Reward"
-      },
-      {
-        "npc": "Hilda",
-        "role": "Quest Reward"
-      }
-    ]
-  },
-  "P2_1": {
-    "areaId": "P2_1",
-    "areaName": "The Khari Crossing",
-    "act": 6,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 19,
-        "title": "Kill Akthi, the final Sting and Anundr, the Sandworm",
-        "optional": false
-      },
-      {
-        "order": 20,
-        "title": "Enter the Skullmaw Stariway and Collect Molten One's Gift",
-        "note": "+5% Maximum Life Perm Buff",
-        "optional": false
-      },
-      {
-        "order": 21,
-        "title": "Enter Pools of Khatal",
-        "optional": false
-      },
-      {
-        "order": 28,
-        "title": "Enter Galai Gates",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Gemcutter's Prism",
-      "priority": "Recommended"
-    }
-  },
-  "P2_2": {
-    "areaId": "P2_2",
-    "areaName": "Pools of Khatal",
-    "act": 6,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 22,
-        "title": "Enter Sel Khari Sanctuary",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Orb of Alcehmy"
-    }
-  },
-  "P2_3": {
-    "areaId": "P2_3",
-    "areaName": "Sel Khari Sanctuary",
-    "act": 6,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 23,
-        "title": "Collect Yoon's Barya and Rangeen's Barya (Drop from Random Enemies)",
-        "optional": true
-      },
-      {
-        "order": 24,
-        "title": "Place Yoon's Barya and Claim Reward",
-        "note": "Rewards Rare Ring Selection, Rare Amulet Selection or Rare Ring Selection",
-        "optional": true
-      },
-      {
-        "order": 25,
-        "title": "Place Rangeen's Barya and Claim Reward",
-        "note": "Rewards Rare Ring Selection, Rare Amulet Selection or Rare Ring Selection, but cannot choose same as on Yoon's.",
-        "optional": true
-      },
-      {
-        "order": 26,
-        "title": "Kill Elzarah, the Cobra Lord and talk to Jado",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Orb of Chance",
-      "priority": "Recommended"
-    }
-  },
-  "P2_5": {
-    "areaId": "P2_5",
-    "areaName": "The Galai Gates",
-    "act": 6,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 29,
-        "title": "Kiill Vornas, the Fell Flame and Enter Qimah",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Greater Orb of Augmentation"
-    }
-  },
-  "P2_6": {
-    "areaId": "P2_6",
-    "areaName": "Qimah",
-    "act": 6,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 30,
-        "title": "Take Perm Buff from Orbala's Pillar",
-        "optional": false
-      },
-      {
-        "order": 31,
-        "title": "Enter Qimah Reservoir",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Exalted Orb",
-      "priority": "Recommended"
-    }
-  },
-  "P2_7": {
-    "areaId": "P2_7",
-    "areaName": "Qimah Reservoir",
-    "act": 6,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 32,
-        "title": "Kill Rare Bloodbilge",
-        "note": "Drops a LvL 14 Uncut Skill Gem",
-        "optional": true
-      },
-      {
-        "order": 33,
-        "title": "Collect Vial of Sacred Water and fill Sacred Well twice",
-        "note": "Drops 1 rare Currency like Vaal Orb or Exalted Orb. I do not recommend to go out of your way for this",
-        "optional": true
-      },
-      {
-        "order": 34,
-        "title": "Kill Azmadi, the Faridun Prince",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Greater Orb of Transmutation"
-    }
-  },
-  "P2_Town": {
-    "areaId": "P2_Town",
-    "areaName": "The Khari Bazaar",
-    "act": 6,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 18,
-        "title": "Enter Khari Crossing",
-        "optional": false
-      },
-      {
-        "order": 27,
-        "title": "Enter Khari Crossing",
-        "note": "Take +2 Weapon Set & Passive Points from Risu",
-        "optional": false
-      },
-      {
-        "order": 35,
-        "title": "Talk to the Hooded One and Travel to Vaal",
-        "optional": false
-      }
-    ],
-    "townNpcs": [
-      {
-        "npc": "Hooded One",
-        "role": "Access to Travel between the Interludes"
-      },
-      {
-        "npc": "Risu",
-        "role": "Quest Reward"
-      },
-      {
-        "npc": "Hilda",
-        "role": "Quest Reward"
-      }
-    ]
-  },
-  "P3_1": {
-    "areaId": "P3_1",
-    "areaName": "Ashen Forest",
-    "act": 7,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 37,
-        "title": "Interact with Ancient Monument",
-        "note": "Drops a LvL 13 Uncut Skill Gem",
-        "optional": true
-      },
-      {
-        "order": 38,
-        "title": "Enter Kriar Village",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Rare Belt",
-      "priority": "Recommended, force if Belt is weak"
-    }
-  },
-  "P3_2": {
-    "areaId": "P3_2",
-    "areaName": "Kriar Village",
-    "act": 7,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 39,
-        "title": "Kill Lythara, The Wayward Spear and Collect Gemcrust Skull",
-        "note": "+40 Spirit and LvL 14 Uncut Spirit Gem",
-        "optional": false
-      },
-      {
-        "order": 40,
-        "title": "Enter Glacial Tarn",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Random Greater Rune"
-    }
-  },
-  "P3_3": {
-    "areaId": "P3_3",
-    "areaName": "Glacial Tarn",
-    "act": 7,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 41,
-        "title": "Kill Essence at Checkpoint",
-        "optional": true
-      },
-      {
-        "order": 42,
-        "title": "Enter Howling Caves",
-        "optional": false
-      },
-      {
-        "order": 44,
-        "title": "Kill Rakkar, the Frozen Talon and Enter Kriar Peaks",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Greater Orb of Augmentation"
-    }
-  },
-  "P3_4": {
-    "areaId": "P3_4",
-    "areaName": "Howling Caves",
-    "act": 7,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 43,
-        "title": "Kill Abominable Yeti and Collect Ice Tusks. Return to Glacial Tarn",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Chaos Orb",
-      "priority": "Recommended"
-    }
-  },
-  "P3_5": {
-    "areaId": "P3_5",
-    "areaName": "Kriar Peaks",
-    "act": 7,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 45,
-        "title": "Talk to Elder Madox and Take Random Unique",
-        "note": "Acts as a One time Nameless Seer",
-        "optional": true
-      },
-      {
-        "order": 46,
-        "title": "Enter Etched Ravine",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Greater Orb of Transmutation"
-    }
-  },
-  "P3_6": {
-    "areaId": "P3_6",
-    "areaName": "Etched Ravine",
-    "act": 7,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 47,
-        "title": "Kill Stomrgore, the Guardian and Enter Cuachic Vault",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Exalted Orb",
-      "priority": "Recommended"
-    }
-  },
-  "P3_7": {
-    "areaId": "P3_7",
-    "areaName": "The Cuachic Vault",
-    "act": 7,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 48,
-        "title": "Collect Small Soul Core and open Vaults",
-        "note": "Contain several Magic Wall Chests",
-        "optional": true
-      },
-      {
-        "order": 49,
-        "title": "Kill Zelina, Blood Priestess and Zolin, Blood Priest",
-        "optional": false
-      },
-      {
-        "order": 50,
-        "title": "Talk to Doryani",
-        "optional": false
-      }
-    ],
-    "townNpcs": [],
-    "leagueReward": {
-      "reward": "Vaal Orb"
-    }
-  },
-  "P3_Town": {
-    "areaId": "P3_Town",
-    "areaName": "The Glade",
-    "act": 7,
-    "layoutClues": [],
-    "decisionSteps": [],
-    "pointsOfInterest": [],
-    "notes": [],
-    "tasks": [
-      {
-        "order": 36,
-        "title": "Talk to Doryani and enter Ashen Forest",
-        "optional": false
-      },
-      {
-        "order": 51,
-        "title": "Collect Reward from Hilda and travel to Kingsmarch in Act 4",
-        "note": "+2 Weapon Set & Passive Points",
-        "optional": false
-      }
-    ],
-    "townNpcs": [
-      {
-        "npc": "Hooded One",
-        "role": "Access to Travel between the Interludes"
-      },
-      {
-        "npc": "Risu",
-        "role": "Quest Reward"
-      },
-      {
-        "npc": "Hilda",
-        "role": "Quest Reward"
+        "npc": "Doryani",
+        "role": "Endgame Atlas Transition & +2 Weapon Set Points"
       }
     ]
   },

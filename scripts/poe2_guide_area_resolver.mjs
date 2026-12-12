@@ -12,7 +12,6 @@ const EXPLICIT_ALIASES = {
   abandondendprison: ["G4_5_1"],
   abandondedprison: ["G4_5_1"],
   hallsoftehdead: ["G4_4_2"],
-  stoneofserle: ["P1_2"],
 };
 
 const SUBZONE_ATTACHMENTS = {
@@ -25,7 +24,8 @@ export const TOWN_IDS_BY_ACT = {
   2: ["G2_town"],
   3: ["G3_town"],
   4: ["G4_town"],
-  5: ["P1_Town", "P2_Town", "P3_Town"],
+  5: ["G5_town"],
+  6: ["G6_town"],
 };
 
 function normName(text) {
@@ -66,10 +66,7 @@ export function resolveZoneTargets(rawName, currentAct, byNorm) {
 
   const candidates = byNorm.get(key) ?? [];
   if (candidates.length === 0) return { areaIds: [], prefix: "" };
-  const actFiltered =
-    currentAct <= 4
-      ? candidates.filter((a) => a.act === currentAct)
-      : candidates.filter((a) => a.act >= 5 && a.act <= 7);
+  const actFiltered = candidates.filter((a) => a.act === currentAct);
   const chosen = actFiltered.length > 0 ? actFiltered : candidates;
   return { areaIds: chosen.map((a) => a.id), prefix: "" };
 }

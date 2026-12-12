@@ -49,8 +49,8 @@ describe("poe2_widgets_demo_and_i18n", () => {
       expect(bundle.jewellerTierLabel(5).length).toBeGreaterThan(3);
       expect(bundle.permanentBonusesCount(2, 26)).toBe("2/26");
       expect(bundle.resPenaltyBadge(-30)).toContain("-30%");
-      expect(bundle.stageSummary("Interlude 1", 55, "Monk")).toContain("Interlude 1");
-      expect(bundle.stageStepsTitle("Interlude 2")).toContain("Interlude 2");
+      expect(bundle.stageSummary("Act 5", 55, "Monk")).toContain("Act 5");
+      expect(bundle.stageStepsTitle("Act 6")).toContain("Act 6");
       expect(bundle.allStageStepsComplete("Act 3")).toContain("Act 3");
       expect(Object.keys(bundle.trialTiers).sort()).toEqual(["1", "2", "3", "4"]);
     }
@@ -90,6 +90,12 @@ describe("poe2_widgets_demo_and_i18n", () => {
     ).toBe("bow");
     expect(
       detectTwinkArchetype({ characterClass: "Sorceress", ascendancyName: "Stormweaver", linkGroups: [] }),
+    ).toBe("spell");
+    expect(
+      detectTwinkArchetype({ characterClass: "Duelist", ascendancyName: "Master at Arms", linkGroups: [] }),
+    ).toBe("melee");
+    expect(
+      detectTwinkArchetype({ characterClass: "Shadow", ascendancyName: "Infiltrator", linkGroups: [] }),
     ).toBe("spell");
 
     const timeline = buildTwinkGearTimeline({ snapshot: monkSnap, adapter: poe2GameAdapter });

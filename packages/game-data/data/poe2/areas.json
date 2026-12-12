@@ -1204,339 +1204,408 @@
     ],
     "crafting_recipes": []
   },
+  "G5_1": {
+    "id": "G5_1",
+    "name": "Oriath Harbour",
+    "map_name": null,
+    "act": 5,
+    "level": 54,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G4_town",
+      "G5_town"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_10": {
+    "id": "G5_10",
+    "name": "Fallen Estates",
+    "map_name": null,
+    "act": 5,
+    "level": 57,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_9",
+      "G5_11",
+      "G5_4"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_11": {
+    "id": "G5_11",
+    "name": "Estate of the High Templar",
+    "map_name": null,
+    "act": 5,
+    "level": 58,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_10",
+      "G5_12"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_12": {
+    "id": "G5_12",
+    "name": "The Undercroft",
+    "map_name": null,
+    "act": 5,
+    "level": 58,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_11",
+      "G5_13",
+      "G5_4"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_13": {
+    "id": "G5_13",
+    "name": "Cradle of the Nine",
+    "map_name": null,
+    "act": 5,
+    "level": 59,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_12",
+      "G5_14"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_14": {
+    "id": "G5_14",
+    "name": "The Procession Hall",
+    "map_name": null,
+    "act": 5,
+    "level": 59,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_13",
+      "G5_15"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_15": {
+    "id": "G5_15",
+    "name": "Noble Terraces",
+    "map_name": null,
+    "act": 5,
+    "level": 60,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_14",
+      "G5_16"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_16": {
+    "id": "G5_16",
+    "name": "Square of the Saviour",
+    "map_name": null,
+    "act": 5,
+    "level": 60,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_15"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_2": {
+    "id": "G5_2",
+    "name": "Slums of Theopolis",
+    "map_name": null,
+    "act": 5,
+    "level": 54,
+    "has_waypoint": false,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_town",
+      "G5_3_1"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_3_1": {
+    "id": "G5_3_1",
+    "name": "The Cisterns",
+    "map_name": null,
+    "act": 5,
+    "level": 55,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_2",
+      "G5_5"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_4": {
+    "id": "G5_4",
+    "name": "Den of Pleasure",
+    "map_name": null,
+    "act": 5,
+    "level": 59,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_10",
+      "G5_12"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_5": {
+    "id": "G5_5",
+    "name": "Plaza of Patrons",
+    "map_name": null,
+    "act": 5,
+    "level": 55,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_3_1",
+      "G5_6",
+      "G5_7"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_6": {
+    "id": "G5_6",
+    "name": "The Grand Arena",
+    "map_name": null,
+    "act": 5,
+    "level": 56,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_5"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_7": {
+    "id": "G5_7",
+    "name": "Eternal Pantheon",
+    "map_name": null,
+    "act": 5,
+    "level": 56,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_5",
+      "G5_8_1"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_8_1": {
+    "id": "G5_8_1",
+    "name": "The Hallowed Tombs",
+    "map_name": null,
+    "act": 5,
+    "level": 56,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_7",
+      "G5_9",
+      "G5_8_2"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_8_2": {
+    "id": "G5_8_2",
+    "name": "Blighted Crypt",
+    "map_name": null,
+    "act": 5,
+    "level": 58,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_8_1"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_9": {
+    "id": "G5_9",
+    "name": "Gardens of Cecilia",
+    "map_name": null,
+    "act": 5,
+    "level": 57,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G5_town",
+    "connection_ids": [
+      "G5_8_1",
+      "G5_10"
+    ],
+    "crafting_recipes": []
+  },
+  "G5_town": {
+    "id": "G5_town",
+    "name": "The Hideaway",
+    "map_name": "The Hideaway",
+    "act": 5,
+    "level": 60,
+    "has_waypoint": true,
+    "is_town_area": true,
+    "parent_town_area_id": null,
+    "connection_ids": [
+      "G5_1",
+      "G5_2"
+    ],
+    "crafting_recipes": []
+  },
+  "G6_1": {
+    "id": "G6_1",
+    "name": "Corrupted Expanse",
+    "map_name": null,
+    "act": 6,
+    "level": 61,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G6_town",
+    "connection_ids": [
+      "G6_town",
+      "G6_2",
+      "G6_3",
+      "G6_4",
+      "G6_5"
+    ],
+    "crafting_recipes": []
+  },
+  "G6_2": {
+    "id": "G6_2",
+    "name": "Asala's Dream",
+    "map_name": null,
+    "act": 6,
+    "level": 61,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G6_town",
+    "connection_ids": [
+      "G6_1"
+    ],
+    "crafting_recipes": []
+  },
+  "G6_3": {
+    "id": "G6_3",
+    "name": "Doryani's Dream",
+    "map_name": null,
+    "act": 6,
+    "level": 61,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G6_town",
+    "connection_ids": [
+      "G6_1"
+    ],
+    "crafting_recipes": []
+  },
+  "G6_4": {
+    "id": "G6_4",
+    "name": "Tavakai's Dream",
+    "map_name": null,
+    "act": 6,
+    "level": 61,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G6_town",
+    "connection_ids": [
+      "G6_1"
+    ],
+    "crafting_recipes": []
+  },
+  "G6_5": {
+    "id": "G6_5",
+    "name": "Oriana's Dream",
+    "map_name": null,
+    "act": 6,
+    "level": 63,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G6_town",
+    "connection_ids": [
+      "G6_1",
+      "G6_6_1"
+    ],
+    "crafting_recipes": []
+  },
+  "G6_6_1": {
+    "id": "G6_6_1",
+    "name": "Domain of the Beast",
+    "map_name": null,
+    "act": 6,
+    "level": 64,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G6_town",
+    "connection_ids": [
+      "G6_5",
+      "G6_6_2"
+    ],
+    "crafting_recipes": []
+  },
+  "G6_6_2": {
+    "id": "G6_6_2",
+    "name": "Nexus of Nightmare",
+    "map_name": null,
+    "act": 6,
+    "level": 64,
+    "has_waypoint": true,
+    "is_town_area": false,
+    "parent_town_area_id": "G6_town",
+    "connection_ids": [
+      "G6_6_1",
+      "G_Endgame_Town"
+    ],
+    "crafting_recipes": []
+  },
+  "G6_town": {
+    "id": "G6_town",
+    "name": "All That Remains",
+    "map_name": "All That Remains",
+    "act": 6,
+    "level": 64,
+    "has_waypoint": true,
+    "is_town_area": true,
+    "parent_town_area_id": null,
+    "connection_ids": [
+      "G5_16",
+      "G6_1"
+    ],
+    "crafting_recipes": []
+  },
   "G_Endgame_Town": {
     "id": "G_Endgame_Town",
     "name": "The Ziggurat Refuge",
     "map_name": "The Ziggurat Refuge",
-    "act": 8,
+    "act": 7,
     "level": 65,
     "has_waypoint": true,
     "is_town_area": true,
     "parent_town_area_id": null,
-    "connection_ids": [],
-    "crafting_recipes": []
-  },
-  "P1_1": {
-    "id": "P1_1",
-    "name": "Scorched Farmlands",
-    "map_name": null,
-    "act": 5,
-    "level": 54,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P1_Town",
     "connection_ids": [
-      "P1_Town",
-      "P1_2",
-      "P1_3"
-    ],
-    "crafting_recipes": []
-  },
-  "P1_2": {
-    "id": "P1_2",
-    "name": "Stones of Serle",
-    "map_name": null,
-    "act": 5,
-    "level": 54,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P1_Town",
-    "connection_ids": [
-      "P1_1"
-    ],
-    "crafting_recipes": []
-  },
-  "P1_3": {
-    "id": "P1_3",
-    "name": "The Blackwood",
-    "map_name": null,
-    "act": 5,
-    "level": 55,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P1_Town",
-    "connection_ids": [
-      "P1_1",
-      "P1_4"
-    ],
-    "crafting_recipes": []
-  },
-  "P1_4": {
-    "id": "P1_4",
-    "name": "Holten",
-    "map_name": null,
-    "act": 5,
-    "level": 55,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P1_Town",
-    "connection_ids": [
-      "P1_3",
-      "P1_5",
-      "P1_6"
-    ],
-    "crafting_recipes": []
-  },
-  "P1_5": {
-    "id": "P1_5",
-    "name": "Wolvenhold",
-    "map_name": null,
-    "act": 5,
-    "level": 56,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P1_Town",
-    "connection_ids": [
-      "P1_4"
-    ],
-    "crafting_recipes": []
-  },
-  "P1_6": {
-    "id": "P1_6",
-    "name": "Holten Estate",
-    "map_name": null,
-    "act": 5,
-    "level": 56,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P1_Town",
-    "connection_ids": [
-      "P1_4"
-    ],
-    "crafting_recipes": []
-  },
-  "P1_Town": {
-    "id": "P1_Town",
-    "name": "The Refuge",
-    "map_name": "The Refuge",
-    "act": 5,
-    "level": 64,
-    "has_waypoint": true,
-    "is_town_area": true,
-    "parent_town_area_id": null,
-    "connection_ids": [
-      "P1_1"
-    ],
-    "crafting_recipes": []
-  },
-  "P2_1": {
-    "id": "P2_1",
-    "name": "The Khari Crossing",
-    "map_name": null,
-    "act": 6,
-    "level": 54,
-    "has_waypoint": false,
-    "is_town_area": false,
-    "parent_town_area_id": "P2_Town",
-    "connection_ids": [
-      "P2_Town",
-      "P2_2",
-      "P2_5"
-    ],
-    "crafting_recipes": []
-  },
-  "P2_2": {
-    "id": "P2_2",
-    "name": "Pools of Khatal",
-    "map_name": null,
-    "act": 6,
-    "level": 55,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P2_Town",
-    "connection_ids": [
-      "P2_1",
-      "P2_3"
-    ],
-    "crafting_recipes": []
-  },
-  "P2_3": {
-    "id": "P2_3",
-    "name": "Sel Khari Sanctuary",
-    "map_name": null,
-    "act": 6,
-    "level": 55,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P2_Town",
-    "connection_ids": [
-      "P2_2"
-    ],
-    "crafting_recipes": []
-  },
-  "P2_5": {
-    "id": "P2_5",
-    "name": "The Galai Gates",
-    "map_name": null,
-    "act": 6,
-    "level": 56,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P2_Town",
-    "connection_ids": [
-      "P2_1",
-      "P2_6"
-    ],
-    "crafting_recipes": []
-  },
-  "P2_6": {
-    "id": "P2_6",
-    "name": "Qimah",
-    "map_name": null,
-    "act": 6,
-    "level": 56,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P2_Town",
-    "connection_ids": [
-      "P2_5",
-      "P2_7"
-    ],
-    "crafting_recipes": []
-  },
-  "P2_7": {
-    "id": "P2_7",
-    "name": "Qimah Reservoir",
-    "map_name": null,
-    "act": 6,
-    "level": 56,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P2_Town",
-    "connection_ids": [
-      "P2_6"
-    ],
-    "crafting_recipes": []
-  },
-  "P2_Town": {
-    "id": "P2_Town",
-    "name": "The Khari Bazaar",
-    "map_name": "The Khari Bazaar",
-    "act": 6,
-    "level": 64,
-    "has_waypoint": true,
-    "is_town_area": true,
-    "parent_town_area_id": null,
-    "connection_ids": [
-      "P2_1"
-    ],
-    "crafting_recipes": []
-  },
-  "P3_1": {
-    "id": "P3_1",
-    "name": "Ashen Forest",
-    "map_name": null,
-    "act": 7,
-    "level": 54,
-    "has_waypoint": false,
-    "is_town_area": false,
-    "parent_town_area_id": "P3_Town",
-    "connection_ids": [
-      "P3_Town",
-      "P3_2"
-    ],
-    "crafting_recipes": []
-  },
-  "P3_2": {
-    "id": "P3_2",
-    "name": "Kriar Village",
-    "map_name": null,
-    "act": 7,
-    "level": 54,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P3_Town",
-    "connection_ids": [
-      "P3_1",
-      "P3_3"
-    ],
-    "crafting_recipes": []
-  },
-  "P3_3": {
-    "id": "P3_3",
-    "name": "Glacial Tarn",
-    "map_name": null,
-    "act": 7,
-    "level": 55,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P3_Town",
-    "connection_ids": [
-      "P3_2",
-      "P3_4",
-      "P3_5"
-    ],
-    "crafting_recipes": []
-  },
-  "P3_4": {
-    "id": "P3_4",
-    "name": "Howling Caves",
-    "map_name": null,
-    "act": 7,
-    "level": 55,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P3_Town",
-    "connection_ids": [
-      "P3_3"
-    ],
-    "crafting_recipes": []
-  },
-  "P3_5": {
-    "id": "P3_5",
-    "name": "Kriar Peaks",
-    "map_name": null,
-    "act": 7,
-    "level": 56,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P3_Town",
-    "connection_ids": [
-      "P3_3",
-      "P3_6"
-    ],
-    "crafting_recipes": []
-  },
-  "P3_6": {
-    "id": "P3_6",
-    "name": "Etched Ravine",
-    "map_name": null,
-    "act": 7,
-    "level": 56,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P3_Town",
-    "connection_ids": [
-      "P3_5",
-      "P3_7"
-    ],
-    "crafting_recipes": []
-  },
-  "P3_7": {
-    "id": "P3_7",
-    "name": "The Cuachic Vault",
-    "map_name": null,
-    "act": 7,
-    "level": 56,
-    "has_waypoint": true,
-    "is_town_area": false,
-    "parent_town_area_id": "P3_Town",
-    "connection_ids": [
-      "P3_6"
-    ],
-    "crafting_recipes": []
-  },
-  "P3_Town": {
-    "id": "P3_Town",
-    "name": "The Glade",
-    "map_name": "The Glade",
-    "act": 7,
-    "level": 64,
-    "has_waypoint": true,
-    "is_town_area": true,
-    "parent_town_area_id": null,
-    "connection_ids": [
-      "P3_1"
+      "G6_6_2"
     ],
     "crafting_recipes": []
   },

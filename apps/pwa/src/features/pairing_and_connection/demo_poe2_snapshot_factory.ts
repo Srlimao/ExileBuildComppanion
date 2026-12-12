@@ -40,7 +40,7 @@ const DEMO_POE2_XML = `<PathOfBuilding2>
     </SkillSet>
   </Skills>
   <Tree activeSpec="1">
-    <Spec id="1" title="Act 2 Transition (Lv 24)" treeVersion="poe2_0_5" nodes="44683,10364,42857,20024,44223,7576,33866,52980,18970">
+    <Spec id="1" title="Act 2 Transition (Lv 24)" treeVersion="poe2_1_0" nodes="44683,10364,42857,20024,44223,7576,33866,52980,18970">
       <WeaponSet1 nodes="20024,44223"/>
       <WeaponSet2 nodes="7576,33866"/>
     </Spec>

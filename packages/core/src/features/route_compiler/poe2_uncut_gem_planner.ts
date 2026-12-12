@@ -7,9 +7,8 @@ function mapRequiredLevelToStageAct(requiredLevel: number): number {
   if (requiredLevel <= 28) return 2;
   if (requiredLevel <= 44) return 3;
   if (requiredLevel <= 53) return 4;
-  if (requiredLevel <= 57) return 5;
-  if (requiredLevel <= 61) return 6;
-  return 7;
+  if (requiredLevel <= 60) return 5;
+  return 6;
 }
 
 function formatUncutStepLabel(gem: GemDefinition): { title: string; npcName: string } {

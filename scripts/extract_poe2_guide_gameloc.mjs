@@ -11,8 +11,8 @@ const GUIDE_TONE = "concise gaming guide, Path of Exile 2 terminology";
 const pad2 = (n) => String(n).padStart(2, "0");
 const pad3 = (n) => String(n).padStart(3, "0");
 const slugNpc = (name) => name.replace(/[^A-Za-z0-9]+/g, "_").replace(/^_+|_+$/g, "") || "Npc";
-const stageLabel = (act) => (act <= 4 ? `Act ${act}` : `Interlude ${act - 4}`);
-const stageNamespace = (act) => (act <= 4 ? `PoE2.Act${act}` : `PoE2.Interlude${act - 4}`);
+const stageLabel = (act) => `Act ${act}`;
+const stageNamespace = (act) => `PoE2.Act${act}`;
 
 function contentSignature(entry) {
   return crypto

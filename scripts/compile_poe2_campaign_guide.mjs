@@ -208,7 +208,7 @@ export function compilePoe2CampaignGuide() {
   const guides = {};
   const unmatched = new Set();
 
-  const actSections = splitSectionsByHeading(md.split(/\r?\n/), /^##\s+(Act\s+\d+|Interludes)\s*$/);
+  const actSections = splitSectionsByHeading(md.split(/\r?\n/), /^##\s+(Act\s+\d+)\s*$/);
   for (const actSec of actSections) {
     const actMatch = /^Act\s+(\d+)$/i.exec(actSec.title);
     const currentAct = actMatch ? Number.parseInt(actMatch[1], 10) : 5;

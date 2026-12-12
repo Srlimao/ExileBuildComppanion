@@ -221,7 +221,7 @@ export function extractPoe2BuildFromJson(
     treeSpecs.push({
       id,
       title,
-      treeVersion: "poe2_0_5",
+      treeVersion: "poe2_1_0",
       minLevel: startLv,
       nodeIds,
       masteries: {},

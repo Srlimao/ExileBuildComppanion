@@ -64,7 +64,7 @@ const PT_BR_POE2: Poe2SurfaceMessages = {
   oauthPendingTitle: "Sync de personagem PoE 2 aguarda GGG OAuth 2.1",
   oauthPendingBody:
     "A GGG bloqueia consultas públicas sem OAuth no PoE 2. O monitoramento ao vivo via Client.txt e rastreamento heurístico permanecem 100% ativos.",
-  lootFilterLeagueBadge: (version) => `PoE 2 EA · NeverSink v${version}`,
+  lootFilterLeagueBadge: (version) => `PoE 2 1.0 · NeverSink v${version}`,
   filterFolderHint: "Documentos\\My Games\\Path of Exile 2",
   pobMismatchNotice: (detected, active) =>
     `Este código parece ser de ${detected}, mas a biblioteca ativa é ${active}. Troque no seletor do topo se quiser salvá-lo no outro jogo.`,
@@ -113,7 +113,7 @@ const PT_BR_POE2: Poe2SurfaceMessages = {
   trialTiers: {
     1: "1ª Provação · Sekhemas",
     2: "2ª Provação · Caos",
-    3: "3ª Provação · Piso 3 / 7 Salas",
+    3: "3ª Provação · Piso 3 / 10 Salas",
     4: "4ª Provação · Pináculo",
   },
   zoneLandmarksTitle: "Pontos de Referência da Zona",
@@ -151,7 +151,7 @@ const EN_POE2: Poe2SurfaceMessages = {
   oauthPendingTitle: "PoE 2 live character sync awaits GGG OAuth 2.1",
   oauthPendingBody:
     "GGG restricts unauthenticated PoE 2 character-window queries. Live Client.txt tailing and heuristic tracking remain 100% active.",
-  lootFilterLeagueBadge: (version) => `PoE 2 EA · NeverSink v${version}`,
+  lootFilterLeagueBadge: (version) => `PoE 2 1.0 · NeverSink v${version}`,
   filterFolderHint: "Documents\\My Games\\Path of Exile 2",
   pobMismatchNotice: (detected, active) =>
     `This PoB code appears to be for ${detected}, while the active library is ${active}. Switch game mode in the header if importing for the other game.`,
@@ -200,7 +200,7 @@ const EN_POE2: Poe2SurfaceMessages = {
   trialTiers: {
     1: "1st Trial · Sekhemas",
     2: "2nd Trial · Chaos",
-    3: "3rd Trial · Floor 3 / 7-Room",
+    3: "3rd Trial · Floor 3 / 10-Room",
     4: "4th Trial · Pinnacle",
   },
   zoneLandmarksTitle: "Zone Landmarks & Boss Tips",
