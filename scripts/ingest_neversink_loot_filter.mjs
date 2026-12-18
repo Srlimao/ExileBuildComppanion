@@ -2,9 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const NEVERSINK_VERSION = "8.21.0a";
+const NEVERSINK_VERSION = "8.21.2";
 const LEAGUE_NAME = "Umbra";
-const RELEASE_TITLE = "NeverSink's PoE Filter - version 8.21.0a - Atlas rework and Umbra league";
+const RELEASE_TITLE = "NeverSink's PoE Filter - version 8.21.2 - BaseType + Economy Update";
 const SOURCE_REPO = "https://github.com/NeverSinkDev/NeverSink-Filter";
 const RAW_BASE = "https://raw.githubusercontent.com/NeverSinkDev/NeverSink-Filter";
 

@@ -40,7 +40,7 @@ describe("loot_filter_types_and_ipc", () => {
 
   it("exposes baked NeverSink league metadata from @exile-hud/game-data", () => {
     expect(poe1LeagueStarterFilterMeta.leagueName).toBe("Umbra");
-    expect(poe1LeagueStarterFilterMeta.version).toBe("8.21.0a");
+    expect(poe1LeagueStarterFilterMeta.version).toBe("8.21.2");
     expect(poe1LeagueStarterFilterMeta.defaultPresetId).toBe("regular");
     expect(poe1LeagueStarterFilterMeta.presets.map((p) => p.id)).toEqual([
       "regular",

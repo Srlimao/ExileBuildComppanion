@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0a",
+  "version": "1.0.1a",
   "leagueName": "Conquerors of Wraeclast",
-  "releaseTitle": "NeverSink's PoE2 Filter - version 1.0.0a - Official Release Filters",
+  "releaseTitle": "NeverSink's PoE2 Filter - version 1.0.1a - Renamed currencies and added migration",
   "sourceRepo": "https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2",
   "defaultPresetId": "regular",
   "presets": [
@@ -9,15 +9,15 @@
       "id": "regular",
       "strictnessCode": "1-REGULAR",
       "targetFileName": "ExileHUD_PoE2_LeagueStart_Regular.filter",
-      "lineCount": 5637,
-      "byteSize": 289939
+      "lineCount": 5638,
+      "byteSize": 293242
     },
     {
       "id": "semi_strict",
       "strictnessCode": "2-SEMI-STRICT",
       "targetFileName": "ExileHUD_PoE2_LeagueStart_SemiStrict.filter",
-      "lineCount": 5637,
-      "byteSize": 289986
+      "lineCount": 5638,
+      "byteSize": 293289
     }
   ]
 }

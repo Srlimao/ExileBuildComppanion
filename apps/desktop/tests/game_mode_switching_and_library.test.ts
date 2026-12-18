@@ -84,7 +84,7 @@ describe("game_mode_switching_and_library", () => {
 
   it("exposes PoE 2 NeverSink starter filter metadata", () => {
     const meta = getLeagueStarterFilterMetaForGame("poe2");
-    expect(meta.version).toBe("1.0.0a");
+    expect(meta.version).toBe("1.0.1a");
     expect(meta.presets.map((p) => p.targetFileName)).toEqual([
       "ExileHUD_PoE2_LeagueStart_Regular.filter",
       "ExileHUD_PoE2_LeagueStart_SemiStrict.filter",

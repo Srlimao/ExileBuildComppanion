@@ -7101,15 +7101,6 @@
     "gem_kind": "support",
     "uncut_tier": 1
   },
-  "Metadata/Items/Gem/SupportGemCatharsis": {
-    "id": "Metadata/Items/Gem/SupportGemCatharsis",
-    "name": "Catharsis",
-    "primary_attribute": "intelligence",
-    "required_level": 1,
-    "is_support": true,
-    "gem_kind": "support",
-    "uncut_tier": 1
-  },
   "Metadata/Items/Gem/SupportGemDelayedGratification": {
     "id": "Metadata/Items/Gem/SupportGemDelayedGratification",
     "name": "Delayed Gratification",

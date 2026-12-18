@@ -1,7 +1,7 @@
 {
-  "version": "8.21.0a",
+  "version": "8.21.2",
   "leagueName": "Umbra",
-  "releaseTitle": "NeverSink's PoE Filter - version 8.21.0a - Atlas rework and Umbra league",
+  "releaseTitle": "NeverSink's PoE Filter - version 8.21.2 - BaseType + Economy Update",
   "sourceRepo": "https://github.com/NeverSinkDev/NeverSink-Filter",
   "defaultPresetId": "regular",
   "presets": [
@@ -9,15 +9,15 @@
       "id": "regular",
       "strictnessCode": "1-REGULAR",
       "targetFileName": "ExileHUD_LeagueStart_Regular.filter",
-      "lineCount": 11135,
-      "byteSize": 534483
+      "lineCount": 11007,
+      "byteSize": 534505
     },
     {
       "id": "semi_strict",
       "strictnessCode": "2-SEMI-STRICT",
       "targetFileName": "ExileHUD_LeagueStart_SemiStrict.filter",
-      "lineCount": 11135,
-      "byteSize": 534556
+      "lineCount": 11007,
+      "byteSize": 534599
     }
   ]
 }
